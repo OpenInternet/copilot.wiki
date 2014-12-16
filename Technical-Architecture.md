@@ -45,6 +45,7 @@ Contained within netfilter is the [iptables](http://www.netfilter.org/projects/i
 #### Research
 
   * [Usb-Adapters for AP's](http://forum.odroid.com/viewtopic.php?f=8&t=1055#p7410)
+  * [Seriously, the usb adapter really matters](http://archlinuxarm.org/forum/viewtopic.php?t=5840)
 
 ## Front-End Implementation
 
