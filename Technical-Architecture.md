@@ -42,7 +42,9 @@ Contained within netfilter is the [iptables](http://www.netfilter.org/projects/i
  
 ## TODO Wireless Access Point Implementation
 
-TODO 
+#### Research
+
+  * [Usb-Adapters for AP's](http://forum.odroid.com/viewtopic.php?f=8&t=1055#p7410)
 
 ## Front-End Implementation
 
