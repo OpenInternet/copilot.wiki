@@ -2,7 +2,7 @@
 
 # *DRAFT SURVEY*
 
-Output: understand the basics of the narrative do trainers want to tell with their censorship
+Output: understand the basics of the narrative trainers want to tell with their censorship
 
 
 ## Basic questions about trainings:
