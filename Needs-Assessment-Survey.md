@@ -29,7 +29,7 @@ are there tools that you train on
 
 example: if you can’t use facebook, then use X tool (e.g.: skype blocking, website - facebook, service - https, common vpn traffic; keyword blocking, advanced DPI detection of encrypted tunnels (VPN/Tor)
 
-[follow up interviews --- document their explanations further]
+(follow up interviews --- document their explanations further)
 
 7. Do you feel you are able to articulate the importance of circumvention tools in your trainings at a level where your trainees are able to ?
 
