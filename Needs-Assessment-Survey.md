@@ -83,20 +83,20 @@ Intro to copilot [HERE]
 
 23. What tools do you usually train on:
 
-Keepass 2/KeepassX
-AV (Avast, Avira)
-miniLock
-TrueCrypt 7.1.a 
-VPNs (Hotspot shield, Riseup)
-Tor
-PGP
-Adium
-Pidgin OTR 
-Cryptocat
-ChatSecure
- Ostel
-Red Phone
-Signal
- VPNs for Phone
-Orbot
-Orweb
+  - Keepass 2/KeepassX
+  - AV (Avast, Avira)
+  - miniLock
+  - TrueCrypt 7.1.a 
+  - VPNs (Hotspot shield, Riseup)
+  - Tor
+  - PGP
+  - Adium
+  - Pidgin OTR 
+  - Cryptocat
+  - ChatSecure
+  - Ostel
+  - Red Phone
+  - Signal
+  - VPNs for Phone
+  - Orbot
+  - Orweb
