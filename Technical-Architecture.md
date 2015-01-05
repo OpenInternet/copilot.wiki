@@ -1,4 +1,3 @@
-This is a rough mock-up of a proposed technical implementation plan for this tool.
 
 ## Core Components
 
@@ -11,6 +10,8 @@ The co-pilot needs to be easy for many trainees to use. As such, we have decided
 ### Configuration Interface
 
 The co-pilot will have a password protected administrative interface that will allow a trainer to customize the type of censorship that they are running on the device.
+
+![Image of proposed toolbar](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_internface.png)
 
 ### DPI
 
