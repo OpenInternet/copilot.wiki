@@ -11,21 +11,39 @@ The co-pilot needs to be easy for many trainees to use. As such, we have decided
 
 The co-pilot will have a password protected administrative interface that will allow a trainer to customize the type of censorship that they are running on the device.
 
-![Image of proposed toolbar](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_interface.png)
+![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_interface.png)
 
-### DPI
+### Censorship System
 
-The co-pilot needs to be able to conduct various levels of deep packet inspection in order to simulate a variety of hostile digital environments.
+A censorship system need to be put in to simulate a variety of censorship types.
 
-### Responses
+![Image of censorship system](https://raw.github.com/wiki/openinternet/co-pilot/images/censorship_system_overview.png)
 
-The co-pilot needs a range of digital censorship capabilities to easily show the impact of censorship.
+#### DPI System
 
-### Visualization
+The co-pilot needs to be able to conduct various levels of deep packet inspection in order to simulate a variety of hostile digital environments. This system would identify different types of traffic and route them to various censorship filters (chains) for manipulation.
 
-Ideally, the co-pilot should have a set of simple visualizations of the current network traffic and censorship occurring to allow trainers to provide multiple avenues of feedback.
+#### Traffic Filter
 
-## Networking Back-end Implementation
+The system need to read the traffic rules put in place by the trainer and use them to sort incoming user traffic.
+
+#### Censorship Filters
+
+The co-pilot needs a range of digital censorship capabilities to easily show the impact of censorship. There are a variety of types of censorship. They can be roughly split into the following categories.
+
+* Traffic Censor
+Blocking of traffic. This will "throw-away" (drop) all the traffic that is passed through it.
+ 
+* Traffic Throttler
+Slowing traffic. This will delay traffic by "dropping" some of the traffic to force the users device to assume that it is on a slower network than it actually is.
+
+* Traffic Spoofer
+Faking traffic responses. This will fake certain traffic responses. This will include providing [actual international block pages](https://github.com/citizenlab/blockpages). The types of traffic to be spoofed needs to be very carefully thought out during the needs assessment process. 
+
+* Pass Through
+No censorship at all. This will be used for all traffic not selected for some kind of censorship.
+
+## Networking Back-end Proposed Implementation
 
 The networking back-end consists of the following components.
 
