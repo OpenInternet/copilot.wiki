@@ -1,11 +1,10 @@
 
+
+![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/censorship_flow_overview.png)
+
 ## Core Components
 
 The Co-Pilot includes the following components.
-
-### Access Point
-
-The co-pilot needs to be easy for many trainees to use. As such, we have decided that the co-pilot should put out a wireless access point for students to connect to.
 
 ### Configuration Interface
 
@@ -42,6 +41,12 @@ Faking traffic responses. This will fake certain traffic responses. This will in
 
 * Pass Through
 No censorship at all. This will be used for all traffic not selected for some kind of censorship.
+
+### Access Point
+
+The co-pilot needs to be easy for many trainees to use. As such, we have decided that the co-pilot should put out a wireless access point for students to connect to.
+
+
 
 ## Networking Back-end Proposed Implementation
 
