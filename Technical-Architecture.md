@@ -11,7 +11,7 @@ The co-pilot needs to be easy for many trainees to use. As such, we have decided
 
 The co-pilot will have a password protected administrative interface that will allow a trainer to customize the type of censorship that they are running on the device.
 
-![Image of proposed toolbar](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_internface.png)
+![Image of proposed toolbar](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_interface.png)
 
 ### DPI
 
