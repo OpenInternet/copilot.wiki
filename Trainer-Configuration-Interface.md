@@ -5,15 +5,32 @@ The co-pilot will have a administrative interface that will allow a trainer to c
 
 ### Features:
 
-* password protected 
-* "Out of box" configuration interface
-  * Access Point Name
-  * Trainer Password
-  * User (Access Point) Password
-* Training "set-up" interface
-  * censorship profile creation
-  * Censorship profile enable/disable interface
-  * Censorship profile live granular customization
-  * Censorship profile switching
-  * Censorship "one off" granular configuration interface
-  * Censorship profile download/upload
+### Out of box" configuration interface
+
+  * Set/change access Point Name
+  * Set/change Trainer Password
+  * Set/change User (Access Point) Password
+
+### Training "set-up" interface
+
+  * Create profiles or Rules
+  * Enable/disable a profile or rule
+  * Download/upload Profiles
+  * Delete Profiles or Rules
+
+### Rule/Profile Creation Interface
+
+  * Customize Rule or Profile (Modify Target and/or Action)
+  * Add Rule
+  * Delete Rule
+  * Delete Profile
+  * Save Profile
+  * Start Profile
+
+### Active Profile/Rule Interface
+
+  * Start Profile
+  * Stop Profile
+  * Customize Rule or Profile (Modify Target and/or Action)
+  * Switch to another Profile or Rule
+  * Create new Profile or Rule
