@@ -1,0 +1,7 @@
+#### Co-Pilot to Netfilter Translation: 
+
+NOTE: when a term is defined using the co-pilot [glossary](https://github.com/OpenInternet/co-pilot/wiki/Glossary) it is italicized below.If it is a netfilter/iptables usage of the term it will not be italicized.
+
+All Co-Pilot rules with the same *Target* will be contained in a netfilter [user defined chain.](http://www.netfilter.org/documentation/HOWTO//packet-filtering-HOWTO-7.html#ss7.4) When a packet matches a [rule](http://www.netfilter.org/documentation/HOWTO//packet-filtering-HOWTO-7.html#ss7.2) whose *target* is a user-defined chain, the packet begins traversing the rules in that user-defined chain.
+
+If a chain doesn't decide the fate of the packet, then once traversal on that chain has finished, traversal resumes on the next rule in the current chain. This means that the first rule that blocks, discards, or forwards a packet on will be carried out without concern for any later rules. The Co-pilot interface must make sure that the interface provides a logical way to prevent incompatible rule sets that may cause inconsistent behavior. 
