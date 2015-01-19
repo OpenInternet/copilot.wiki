@@ -34,3 +34,8 @@ The co-pilot will have a administrative interface that will allow a trainer to c
   * Customize Rule or Profile (Modify Target and/or Action)
   * Switch to another Profile or Rule
   * Create new Profile or Rule
+
+### On-Page Help
+
+  * Each page will contain a help button that shows what each object does
+  * A live tutorial will exist that shows how to use the co-pilot (possibly)
