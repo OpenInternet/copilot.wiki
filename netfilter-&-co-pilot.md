@@ -11,6 +11,9 @@ If a chain doesn't decide the fate of the packet, then once traversal on that ch
 
 #### Adding and Removing Rules and Profiles
 
+The iptables package comes with two more tools that are very useful, specially if you are dealing with larger rule-sets. These two tools are called iptables-save and iptables-restore and are used to save and restore rule-sets to a specific file-format that looks quite a bit different from the standard shell code that you will see in the rest of this tutorial. 
+
+#### Using Ip-Tables Chains
 
 #### Technical Requirements translated to ip tables Rules:
 
