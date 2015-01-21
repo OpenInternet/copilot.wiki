@@ -11,7 +11,7 @@ If a chain doesn't decide the fate of the packet, then once traversal on that ch
 
 #### Adding and Removing Rules and Profiles
 
-The iptables package comes with two more tools that are very useful, specially if you are dealing with larger rule-sets. These two tools are called iptables-save and iptables-restore and are used to save and restore rule-sets to a specific file-format that looks quite a bit different from the standard shell code that you will see in the rest of this tutorial. 
+iptables-save and iptables-restore are used to save and restore rule-sets to a specific ip-tables file-format. One reason for using the iptables-save and iptables-restore commands is that they speed up the loading and saving of larger rule-sets considerably. As co-pilot rule sets grow in size to [accommodate regional censoship profiles](https://github.com/OpenInternet/co-pilot/issues/10) using these code bases as the saving and loading mechanisms will become more and more important.
 
 #### Using Ip-Tables Chains
 
