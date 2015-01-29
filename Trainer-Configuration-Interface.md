@@ -3,29 +3,54 @@ The co-pilot will have a administrative interface that will allow a trainer to c
 
 ![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_interface.png)
 
-### Features:
+### Interfaces:
 
-### Out of box" configuration interface
+### Password Page
 
-  * Set/change access Point Name
-  * Set/change Trainer Password
-  * Set/change User (Access Point) Password
+  * password text box
+  * confirm password text box
+  * Submit button
 
-### Training "set-up" interface
+### Main page
 
-  * Create profiles or Rules
-  * Enable/disable a profile or rule
-  * Download/upload Profiles
-  * Delete Profiles or Rules
+  * Configure Co-Pilot Button
+  * Create New Profile button
+  * Load Profile Button
 
-### Rule/Profile Creation Interface
+### configuration interface
 
-  * Customize Rule or Profile (Modify Target and/or Action)
-  * Add Rule
-  * Delete Rule
-  * Delete Profile
-  * Save Profile
-  * Start Profile
+  * Set/change access Point Name Text box
+  * Set/change User (Access Point) Password text box
+  * Confirm User (Access Point) Password text box
+  * Set/change Trainer Password text box
+  * Confirm Trainer Password text box
+  * Submit Button
+  * Cancel button
+
+### New Profile Creation Interface
+
+  * Customize Rule or Profile (Modify Target and/or Action dropdowns and text fields) Per rule
+  * Add Rule button
+  * Delete Rule button
+  * Delete Profile button
+  * Save Profile Button
+  * Enable/diable Profile Toggle
+
+### Save profile/rule page
+
+  * Name Text box
+  * Description Text box
+  * Save Profile Button
+  * Save Profile to USB button
+  * Cancel Button
+
+### Load profile Page
+
+  * Profile list
+    * profile name & profile "overview" text
+  * Load Profile
+  * Load Profiles from USB
+  * Cancel button
 
 ### Active Profile/Rule Interface
 
@@ -39,3 +64,7 @@ The co-pilot will have a administrative interface that will allow a trainer to c
 
   * Each page will contain a help button that shows what each object does
   * A live tutorial will exist that shows how to use the co-pilot (possibly)
+
+### Status Bar
+
+  * Ethernet not connected alert symbol and warning text
