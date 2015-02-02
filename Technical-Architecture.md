@@ -64,12 +64,7 @@ Netfilter is the core packet-filtering framework inside of linux. It is a set of
 
 Contained within netfilter is the [iptables](http://www.netfilter.org/projects/iptables/index.html) user-space firewall and packet filtering command line program. This tool allows /easy/ configurations of packet filtering rulesets. This tool provides us with a configuration tool that is /understood/ by network administrators everywhere. This well known configuration interface will allow for outside developers, administrators, IT people, and curious techies to quickly add to the project without having to learn a new software stack.
  
-## TODO Wireless Access Point Implementation
-
-#### Research
-
-  * [Usb-Adapters for AP's](http://forum.odroid.com/viewtopic.php?f=8&t=1055#p7410)
-  * [Seriously, the usb adapter really matters](http://archlinuxarm.org/forum/viewtopic.php?t=5840)
+## [Wireless Access Point Implementation](https://github.com/OpenInternet/co-pilot/issues/15)
 
 ## Front-End Implementation
 
