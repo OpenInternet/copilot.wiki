@@ -66,6 +66,8 @@ Contained within netfilter is the [iptables](http://www.netfilter.org/projects/i
  
 ## [Wireless Access Point Implementation](https://github.com/OpenInternet/co-pilot/issues/15)
 
+The co-pilot needs to be easy for many trainees to use. As such, we have decided that the co-pilot should put out a wireless access point for students to connect to.
+
 ## Front-End Implementation
 
 ### [ntopng](http://www.ntop.org/products/ntop/)
