@@ -52,14 +52,6 @@ The co-pilot will have a administrative interface that will allow a trainer to c
   * Load Profiles from USB
   * Cancel button
 
-### Active Profile/Rule Interface
-
-  * Start Profile
-  * Stop Profile
-  * Customize Rule or Profile (Modify Target and/or Action)
-  * Switch to another Profile or Rule
-  * Create new Profile or Rule
-
 ### On-Page Help
 
   * Each page will contain a help button that shows what each object does

@@ -8,7 +8,7 @@ Output: understand the basics of the narrative trainers want to tell with their 
 ## Basic questions about trainings:
 
 1. How many people do you normally have in the classroom for a hands-on training? 
-  * What is the ideal number people in these types of trainings?
+  * [ ]  What is the ideal number people in these types of trainings?
 
 2. What tools do you train on?
 are there tools that you train on 
@@ -16,8 +16,8 @@ are there tools that you train on
 3. how long does it take to train on this tool from start to finish?
 
 4. do you do hands-on training of tools you teach (y/n)
-  * if yes, which tools?
-  * if yes, how long do you spend on hands-on training?
+  * [ ]  if yes, which tools?
+  * [ ]  if yes, how long do you spend on hands-on training?
 
 5. how do you provide tools to trainees?
   - cd-roms
@@ -41,37 +41,37 @@ example: if you can’t use facebook, then use X tool (e.g.: skype blocking, web
 ## Post-training follow-up questions:
 
 10. Do you assess the confidence of a trainee in using a tool after a training?
-  * If so: How do you assess the confidence of a trainee in using a tool after a training? (Surveys? hidden services?)
+  * [ ]  If so: How do you assess the confidence of a trainee in using a tool after a training? (Surveys? hidden services?)
 
 11. Do you know if trainees can successfully use the tool after a training?
-  * If so: How do you know if trainees can successfully use the tool after a training?
+  * [ ]  If so: How do you know if trainees can successfully use the tool after a training?
 
 12. Do you assess if trainees can identify when they need to use circumvention tools.
-  * If so: How do you assess if trainees can identify when they need to use circumvention tools.
+  * [ ]  If so: How do you assess if trainees can identify when they need to use circumvention tools.
 
 ## Copilot specific:
 
 Intro to copilot [HERE]
 
 13. Would you consider using a tool like this to assess trainee’s ability to use a tool. (surveys behind firewall, surveys on hidden services)
-  * If not, why not? 
-  * If so, what would be the most important feature that you would need to use a tool in this manner.
+  * [ ]  If not, why not? 
+  * [ ]  If so, what would be the most important feature that you would need to use a tool in this manner.
 
 14. What would prevent you from using an environment like this for your trainings?
 
 15. What tools would benefit the most from an environment like this?
 
 16. Would you consider using a tool like this to increase participants understanding of a topic. (throttling, dns redirection, https blocking, application blocking/throttling)
-* If not, why not? 
-* If so, what would be the most important feature that you would need to use a tool in this manner.
+* [ ]  If not, why not? 
+* [ ]  If so, what would be the most important feature that you would need to use a tool in this manner.
 
 17. What would prevent you from using an environment like this for your trainings?
 
 18. What topics would benefit the most from an environment like this?
 
 19. Would you consider using a tool like this to provide a hands on training environment for using specific tools. (Blocking specific sites locally to allow users to experience success circumventing censorship with tools such as Tor)
-  * If not, why not? 
-  * If so, what would be the most important feature that you would need to use a tool in this manner.
+  * [ ]  If not, why not? 
+  * [ ]  If so, what would be the most important feature that you would need to use a tool in this manner.
 
 20. What would prevent you from using an environment like this for your trainings?
 
