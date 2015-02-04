@@ -1,0 +1,1313 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="710.1875"
+   height="345.65625"
+   id="svg17734"
+   version="1.1"
+   inkscape:version="0.48.5 r10040"
+   sodipodi:docname="config.svg">
+  <defs
+     id="defs17736" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="270.09375"
+     inkscape:cy="-10.027361"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1920"
+     inkscape:window-height="1041"
+     inkscape:window-x="1920"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata17739">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-104.90625,-405.25)">
+    <rect
+       style="fill:#ffffff;stroke:#000000;stroke-width:0.67362624;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect11071-2-7"
+       width="289.12878"
+       height="344.96716"
+       x="105.25246"
+       y="405.5929"
+       ry="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <path
+       d="m 387.18182,406.3464 7.6625,0 0,343.54317 -7.6625,0 0,-343.54317 z"
+       style="fill:#e7e7ea;fill-opacity:1;fill-rule:nonzero;stroke:#1d1d1b;stroke-width:0.48001006;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="path772"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g774"
+       transform="matrix(1.25,0,0,-0.66369642,388.05045,509.65964)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c -0.49,0 -0.886,1.627 -0.886,3.625 l 0,54.564 c 0,2.001 0.396,3.626 0.886,3.626 l 4.741,0 c 0.489,0 0.886,-1.625 0.886,-3.626 l 0,-54.564 C 5.627,1.627 5.23,0 4.741,0 L 0,0 z"
+         style="fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path776"
+         inkscape:connector-curvature="0" />
+    </g>
+    <rect
+       style="fill:#ffffff;stroke:#000000;stroke-width:0.67362624;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect11071-2-7-5"
+       width="289.12878"
+       height="344.96716"
+       x="525.25244"
+       y="405.5929"
+       ry="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <path
+       d="m 807.18185,406.3464 7.6625,0 0,343.54317 -7.6625,0 0,-343.54317 z"
+       style="fill:#e7e7ea;fill-opacity:1;fill-rule:nonzero;stroke:#1d1d1b;stroke-width:0.48001006;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="path772-8"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g774-4"
+       transform="matrix(1.25,0,0,-0.66369642,808.05045,509.65964)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c -0.49,0 -0.886,1.627 -0.886,3.625 l 0,54.564 c 0,2.001 0.396,3.626 0.886,3.626 l 4.741,0 c 0.489,0 0.886,-1.625 0.886,-3.626 l 0,-54.564 C 5.627,1.627 5.23,0 4.741,0 L 0,0 z"
+         style="fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path776-6"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 548.60559,475.80927 162.20375,0 0,-18.66125 -162.20375,0 0,18.66125 z m 162.5625,0.49375 -162.91999,0 0,-19.65 162.91999,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-1"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="602.52209"
+       y="448.77039"
+       id="text10522-7"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-9"
+         x="602.52209"
+         y="448.77039">ACCESS POINT NAME</tspan></text>
+    <path
+       d="m 548.60559,535.80925 162.20375,0 0,-18.66125 -162.20375,0 0,18.66125 z m 162.5625,0.49375 -162.91999,0 0,-19.65 162.91999,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-08"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="549.64124"
+       y="508.77039"
+       id="text10522-9-1-10"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-9"
+         x="549.64124"
+         y="508.77039">ACCESS POINT PASSWORD</tspan></text>
+    <path
+       d="m 548.60559,575.80924 162.20375,0 0,-18.66125 -162.20375,0 0,18.66125 z m 162.5625,0.49375 -162.91999,0 0,-19.65 162.91999,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-3-9"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="549.15784"
+       y="548.77039"
+       id="text10522-9-1-1-9"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-7-5"
+         x="549.15784"
+         y="548.77039">CONFIRM PASSWORD</tspan></text>
+    <path
+       d="m 548.60559,635.80924 162.20375,0 0,-18.66125 -162.20375,0 0,18.66125 z m 162.5625,0.49375 -162.91999,0 0,-19.65 162.91999,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-0-6"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="549.74866"
+       y="608.77039"
+       id="text10522-9-1-5-0"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-5-8"
+         x="549.74866"
+         y="608.77039">TRAINER PASSWORD</tspan></text>
+    <path
+       d="m 548.60559,675.80927 162.20375,0 0,-18.6613 -162.20375,0 0,18.6613 z m 162.5625,0.4937 -162.91999,0 0,-19.65 162.91999,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-3-1-4"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="549.15784"
+       y="648.77039"
+       id="text10522-9-1-1-0-6"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-7-0-9"
+         x="549.15784"
+         y="648.77039">CONFIRM PASSWORD</tspan></text>
+    <g
+       id="g13121-4"
+       transform="translate(221.89201,-328.89723)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <g
+         transform="matrix(1.25,0,0,-1.25,406.41046,1052.8056)"
+         id="g3340-8">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3342-1"
+           style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c 0,-0.501 -0.407,-0.908 -0.908,-0.908 l -59.935,0 c -0.501,0 -0.908,0.407 -0.908,0.908 l 0,16.346 c 0,0.501 0.407,0.908 0.908,0.908 l 59.935,0 C -0.407,17.254 0,16.847 0,16.346 L 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,357.18309,1043.8031)"
+         id="g3344-8">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3346-8"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,0 0.86,-0.217 C 0.68,-0.924 0.355,-1.462 -0.113,-1.834 -0.582,-2.205 -1.155,-2.39 -1.831,-2.39 c -0.701,0 -1.271,0.143 -1.709,0.429 -0.44,0.284 -0.773,0.697 -1.002,1.238 -0.23,0.541 -0.344,1.122 -0.344,1.743 0,0.676 0.129,1.267 0.388,1.772 0.258,0.503 0.626,0.887 1.103,1.147 0.478,0.263 1.003,0.393 1.577,0.393 0.65,0 1.197,-0.165 1.641,-0.497 C 0.266,3.505 0.575,3.039 0.75,2.439 l -0.848,-0.2 C -0.249,2.712 -0.467,3.057 -0.754,3.272 -1.04,3.488 -1.401,3.596 -1.836,3.596 -2.335,3.596 -2.752,3.477 -3.088,3.237 -3.424,2.998 -3.66,2.676 -3.795,2.272 -3.931,1.87 -4,1.453 -4,1.024 c 0,-0.552 0.081,-1.035 0.242,-1.448 0.161,-0.411 0.412,-0.72 0.752,-0.924 0.339,-0.204 0.707,-0.306 1.104,-0.306 0.482,0 0.889,0.139 1.224,0.417 0.334,0.278 0.56,0.69 0.678,1.237" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,363.21346,1042.578)"
+         id="g3348-8">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3350-3"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c -0.29,-0.118 -0.725,-0.219 -1.304,-0.302 -0.328,-0.047 -0.56,-0.1 -0.696,-0.159 -0.135,-0.06 -0.241,-0.146 -0.314,-0.26 -0.074,-0.113 -0.111,-0.239 -0.111,-0.379 0,-0.212 0.08,-0.39 0.241,-0.532 0.161,-0.142 0.397,-0.213 0.707,-0.213 0.308,0 0.581,0.068 0.821,0.201 0.239,0.135 0.415,0.32 0.528,0.553 C -0.042,-0.911 0,-0.645 0,-0.293 L 0,0 z m 0.066,-1.783 c -0.295,-0.251 -0.579,-0.428 -0.853,-0.532 -0.274,-0.103 -0.567,-0.155 -0.88,-0.155 -0.517,0 -0.916,0.126 -1.193,0.38 -0.278,0.252 -0.417,0.575 -0.417,0.968 0,0.23 0.052,0.442 0.158,0.631 0.105,0.192 0.242,0.345 0.411,0.46 0.171,0.115 0.362,0.202 0.575,0.261 0.157,0.042 0.393,0.082 0.71,0.12 0.645,0.077 1.119,0.169 1.423,0.275 0.003,0.109 0.004,0.179 0.004,0.208 0,0.326 -0.075,0.555 -0.226,0.688 -0.204,0.18 -0.507,0.27 -0.909,0.27 -0.375,0 -0.652,-0.065 -0.831,-0.198 C -2.141,1.462 -2.273,1.23 -2.359,0.896 l -0.78,0.106 c 0.071,0.334 0.188,0.604 0.35,0.81 0.163,0.205 0.397,0.363 0.705,0.473 0.308,0.112 0.664,0.167 1.069,0.167 0.401,0 0.728,-0.047 0.979,-0.142 C 0.215,2.215 0.401,2.096 0.519,1.954 0.637,1.81 0.72,1.629 0.767,1.41 0.794,1.274 0.807,1.028 0.807,0.674 l 0,-1.065 c 0,-0.742 0.017,-1.211 0.05,-1.407 0.035,-0.197 0.102,-0.386 0.203,-0.566 l -0.834,0 c -0.082,0.166 -0.136,0.36 -0.16,0.581" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,365.76834,1045.5987)"
+         id="g3352-9">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3354-0"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0,4.709 0.719,0 0,-0.669 C 1.064,4.557 1.563,4.815 2.217,4.815 2.501,4.815 2.762,4.764 3,4.663 3.238,4.56 3.416,4.427 3.534,4.261 3.652,4.096 3.735,3.899 3.783,3.671 3.812,3.523 3.827,3.266 3.827,2.896 l 0,-2.896 -0.798,0 0,2.865 C 3.029,3.19 2.998,3.433 2.936,3.594 2.874,3.755 2.764,3.884 2.605,3.98 2.447,4.076 2.262,4.124 2.049,4.124 1.709,4.124 1.416,4.016 1.168,3.8 0.922,3.584 0.798,3.175 0.798,2.572 L 0.798,0 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,375.92271,1043.3756)"
+         id="g3356-5">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3358-6"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0.785,-0.102 c -0.086,-0.541 -0.306,-0.965 -0.659,-1.27 -0.353,-0.307 -0.787,-0.46 -1.301,-0.46 -0.645,0 -1.163,0.212 -1.554,0.632 -0.392,0.422 -0.588,1.025 -0.588,1.812 0,0.508 0.085,0.953 0.253,1.334 0.168,0.382 0.425,0.667 0.769,0.859 0.345,0.19 0.719,0.285 1.124,0.285 0.512,0 0.93,-0.129 1.255,-0.388 C 0.41,2.444 0.618,2.077 0.709,1.601 L -0.066,1.481 C -0.14,1.797 -0.271,2.035 -0.459,2.195 -0.646,2.354 -0.874,2.434 -1.14,2.434 -1.542,2.434 -1.869,2.291 -2.12,2.001 -2.371,1.714 -2.497,1.257 -2.497,0.634 c 0,-0.632 0.122,-1.092 0.364,-1.379 0.242,-0.286 0.559,-0.43 0.949,-0.43 0.313,0 0.575,0.096 0.785,0.288 C -0.189,-0.694 -0.056,-0.399 0,0" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,378.51121,1042.0231)"
+         id="g3360-1">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3362-9"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,0 2.629,0 C 2.594,0.396 2.494,0.693 2.328,0.891 2.073,1.199 1.744,1.352 1.339,1.352 0.973,1.352 0.664,1.23 0.414,0.984 0.165,0.739 0.026,0.411 0,0 M 2.621,-1.291 3.445,-1.393 C 3.315,-1.874 3.074,-2.248 2.722,-2.514 2.37,-2.78 1.921,-2.914 1.375,-2.914 c -0.689,0 -1.236,0.213 -1.639,0.637 -0.404,0.424 -0.605,1.019 -0.605,1.785 0,0.792 0.204,1.407 0.612,1.844 C 0.15,1.79 0.68,2.008 1.33,2.008 1.96,2.008 2.474,1.794 2.873,1.366 3.272,0.937 3.472,0.334 3.472,-0.443 3.472,-0.491 3.47,-0.562 3.467,-0.656 l -3.511,0 c 0.029,-0.517 0.175,-0.914 0.439,-1.189 0.263,-0.275 0.591,-0.412 0.984,-0.412 0.292,0 0.542,0.077 0.749,0.231 0.207,0.153 0.371,0.399 0.493,0.735" />
+      </g>
+      <path
+         inkscape:connector-curvature="0"
+         id="path3364-5"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="m 384.04821,1038.5268 0.9975,0 0,8.125 -0.9975,0 0,-8.125 z" />
+      <g
+         transform="matrix(1.25,0,0,-1.25,486.41046,1052.8056)"
+         id="g3166-4">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3168-7"
+           style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c 0,-0.501 -0.407,-0.908 -0.908,-0.908 l -59.935,0 c -0.501,0 -0.908,0.407 -0.908,0.908 l 0,16.346 c 0,0.501 0.407,0.908 0.908,0.908 l 59.935,0 C -0.407,17.254 0,16.847 0,16.346 L 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,430.88559,1044.0418)"
+         id="g3170-4">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3172-5"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,0 0.812,0.071 C 0.85,-0.254 0.939,-0.521 1.08,-0.73 c 0.14,-0.207 0.358,-0.376 0.654,-0.505 0.295,-0.128 0.628,-0.193 0.997,-0.193 0.329,0 0.619,0.049 0.87,0.147 0.251,0.097 0.438,0.231 0.56,0.4 0.123,0.171 0.185,0.356 0.185,0.557 0,0.204 -0.06,0.383 -0.178,0.534 C 4.05,0.363 3.855,0.49 3.583,0.594 3.408,0.663 3.022,0.768 2.426,0.911 1.829,1.054 1.41,1.19 1.171,1.317 0.86,1.479 0.629,1.681 0.477,1.922 0.325,2.163 0.249,2.433 0.249,2.731 c 0,0.329 0.092,0.635 0.279,0.92 0.186,0.286 0.458,0.502 0.816,0.65 0.357,0.148 0.755,0.222 1.192,0.222 0.482,0 0.907,-0.077 1.276,-0.233 C 4.179,4.135 4.462,3.906 4.66,3.605 4.858,3.303 4.964,2.962 4.979,2.581 L 4.155,2.519 C 4.11,2.929 3.96,3.24 3.705,3.45 3.449,3.66 3.071,3.765 2.572,3.765 2.051,3.765 1.673,3.669 1.435,3.479 1.196,3.288 1.078,3.058 1.078,2.789 1.078,2.556 1.162,2.363 1.33,2.212 1.496,2.062 1.928,1.908 2.627,1.75 3.327,1.591 3.806,1.453 4.066,1.334 4.445,1.16 4.724,0.939 4.904,0.671 5.084,0.404 5.175,0.096 5.175,-0.253 5.175,-0.599 5.075,-0.925 4.877,-1.23 4.68,-1.537 4.395,-1.774 4.024,-1.945 3.653,-2.114 3.235,-2.199 2.771,-2.199 2.184,-2.199 1.69,-2.113 1.293,-1.942 0.895,-1.771 0.583,-1.513 0.356,-1.168 0.131,-0.824 0.012,-0.435 0,0" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,442.55296,1045.4662)"
+         id="g3174-5">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3176-7"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0,0.691 c -0.366,-0.531 -0.865,-0.797 -1.495,-0.797 -0.277,0 -0.537,0.053 -0.778,0.159 -0.24,0.107 -0.419,0.24 -0.536,0.401 -0.117,0.161 -0.199,0.359 -0.246,0.592 -0.033,0.157 -0.049,0.406 -0.049,0.746 l 0,2.917 0.798,0 0,-2.612 c 0,-0.416 0.016,-0.698 0.049,-0.842 0.05,-0.211 0.157,-0.376 0.319,-0.494 0.163,-0.121 0.364,-0.18 0.603,-0.18 0.24,0 0.464,0.061 0.674,0.183 0.21,0.124 0.358,0.29 0.445,0.502 0.088,0.212 0.132,0.518 0.132,0.92 l 0,2.523 0.798,0 L 0.714,0 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,445.91734,1043.5987)"
+         id="g3178-7">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3180-6"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c 0,-0.564 0.077,-0.973 0.23,-1.224 0.251,-0.41 0.592,-0.616 1.02,-0.616 0.349,0 0.65,0.152 0.905,0.454 0.254,0.303 0.381,0.755 0.381,1.355 0,0.615 -0.121,1.069 -0.366,1.362 C 1.927,1.623 1.632,1.77 1.286,1.77 0.937,1.77 0.636,1.618 0.381,1.315 0.127,1.012 0,0.574 0,0 m 0.009,-2.39 -0.741,0 0,6.501 0.798,0 0,-2.319 C 0.403,2.215 0.833,2.426 1.357,2.426 1.647,2.426 1.921,2.367 2.179,2.25 2.438,2.134 2.65,1.97 2.817,1.759 2.985,1.547 3.115,1.292 3.21,0.994 3.305,0.695 3.352,0.375 3.352,0.036 c 0,-0.807 -0.2,-1.431 -0.599,-1.871 -0.399,-0.441 -0.878,-0.661 -1.436,-0.661 -0.556,0 -0.992,0.232 -1.308,0.696 l 0,-0.59 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,451.32134,1045.5987)"
+         id="g3182-6">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3184-6"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0,4.709 0.714,0 0,-0.661 C 0.862,4.279 1.058,4.464 1.304,4.604 1.549,4.745 1.829,4.815 2.142,4.815 2.49,4.815 2.776,4.743 3,4.598 3.223,4.454 3.38,4.25 3.472,3.991 3.844,4.541 4.33,4.815 4.926,4.815 5.394,4.815 5.753,4.686 6.003,4.427 6.254,4.169 6.38,3.771 6.38,3.232 L 6.38,0 5.587,0 l 0,2.966 C 5.587,3.286 5.561,3.515 5.51,3.655 5.458,3.796 5.363,3.909 5.228,3.995 5.092,4.081 4.933,4.124 4.749,4.124 4.418,4.124 4.143,4.014 3.924,3.794 3.705,3.573 3.596,3.221 3.596,2.736 l 0,-2.736 -0.798,0 0,3.06 C 2.798,3.414 2.733,3.68 2.603,3.857 2.472,4.035 2.259,4.124 1.964,4.124 1.74,4.124 1.531,4.064 1.342,3.946 1.15,3.828 1.013,3.655 0.927,3.427 0.841,3.2 0.798,2.872 0.798,2.443 L 0.798,0 0,0 z" />
+      </g>
+      <path
+         inkscape:connector-curvature="0"
+         id="path3186-4"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="m 460.78196,1040.7655 0.9975,0 0,5.8863 -0.9975,0 0,-5.8863 z m 0,-2.2387 0.9975,0 0,1.1475 -0.9975,0 0,-1.1475 z" />
+      <g
+         transform="matrix(1.25,0,0,-1.25,465.47721,1045.6293)"
+         id="g3188-4">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3190-9"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0.115,-0.705 c -0.224,-0.047 -0.426,-0.071 -0.603,-0.071 -0.29,0 -0.514,0.046 -0.674,0.137 -0.159,0.092 -0.272,0.212 -0.337,0.361 -0.064,0.15 -0.097,0.464 -0.097,0.943 l 0,2.71 -0.586,0 0,0.62 0.586,0 0,1.166 0.793,0.479 0,-1.645 0.803,0 0,-0.62 -0.803,0 0,-2.754 c 0,-0.228 0.014,-0.374 0.042,-0.439 0.029,-0.065 0.074,-0.118 0.138,-0.156 0.063,-0.038 0.155,-0.057 0.272,-0.057 0.089,0 0.206,0.01 0.351,0.031" />
+      </g>
+    </g>
+    <g
+       id="g2252-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,548.3785,432.39997)"
+       style="fill:#b3b3b3"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c -0.545,0 -0.988,0.443 -0.988,0.989 l 0,27.67 c 0,0.545 0.443,0.988 0.988,0.988 l 260.18,0 c 0.545,0 0.987,-0.443 0.987,-0.988 l 0,-27.67 C 261.167,0.443 260.725,0 260.18,0 L 0,0 z"
+         style="fill:#b3b3b3;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2254-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2260-3"
+       transform="matrix(0.70983609,0,0,-0.70983609,564.82121,421.87753)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-4.539 -3.677,-8.215 -8.215,-8.215 -4.537,0 -8.216,3.676 -8.216,8.215 0,4.537 3.679,8.215 8.216,8.215 C -3.677,8.215 0,4.537 0,0"
+         style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2262-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2264-6"
+       transform="matrix(0.70983609,0,0,-0.70983609,572.90944,423.85661)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,5.659 4.196,0 0,-0.957 -3.053,0 0,-1.255 2.841,0 0,-0.953 -2.841,0 0,-1.54 3.162,0 L 4.305,0 0,0 z"
+         style="fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2266-1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2268-3"
+       transform="matrix(0.70983609,0,0,-0.70983609,577.38368,423.85661)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 -1.084,0 0,4.1 1.007,0 0,-0.583 c 0.172,0.275 0.327,0.457 0.466,0.544 0.137,0.088 0.293,0.131 0.468,0.131 0.247,0 0.485,-0.067 0.715,-0.204 L 1.235,3.042 C 1.053,3.16 0.883,3.22 0.727,3.22 0.574,3.22 0.446,3.178 0.34,3.094 0.234,3.01 0.152,2.859 0.091,2.641 0.03,2.422 0,1.963 0,1.267 L 0,0 z"
+         style="fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2270-7"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2272-6"
+       transform="matrix(0.70983609,0,0,-0.70983609,579.56798,423.85661)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 -1.084,0 0,4.1 1.007,0 0,-0.583 c 0.172,0.275 0.327,0.457 0.466,0.544 0.137,0.088 0.293,0.131 0.468,0.131 0.247,0 0.485,-0.067 0.715,-0.204 L 1.235,3.042 C 1.053,3.16 0.883,3.22 0.727,3.22 0.574,3.22 0.446,3.178 0.34,3.094 0.234,3.01 0.152,2.859 0.091,2.641 0.03,2.422 0,1.963 0,1.267 L 0,0 z"
+         style="fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2274-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2276-9"
+       transform="matrix(0.70983609,0,0,-0.70983609,581.62572,422.40162)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.406 0.097,-0.718 0.29,-0.934 0.193,-0.216 0.431,-0.324 0.713,-0.324 0.284,0 0.521,0.108 0.713,0.324 0.192,0.216 0.288,0.53 0.288,0.942 0,0.401 -0.096,0.71 -0.288,0.927 C 1.524,1.15 1.287,1.258 1.003,1.258 0.721,1.258 0.483,1.15 0.29,0.935 0.097,0.718 0,0.407 0,0 m -1.112,0.058 c 0,0.36 0.09,0.709 0.267,1.046 0.178,0.337 0.428,0.595 0.755,0.772 0.325,0.178 0.689,0.267 1.09,0.267 0.621,0 1.129,-0.202 1.524,-0.605 0.397,-0.402 0.595,-0.911 0.595,-1.526 0,-0.62 -0.2,-1.135 -0.6,-1.542 -0.4,-0.408 -0.904,-0.612 -1.511,-0.612 -0.376,0 -0.735,0.085 -1.075,0.255 -0.341,0.169 -0.6,0.418 -0.778,0.747 -0.177,0.328 -0.267,0.727 -0.267,1.198"
+         style="fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2278-3"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2280-3"
+       transform="matrix(0.70983609,0,0,-0.70983609,585.17973,423.85661)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 -1.084,0 0,4.1 1.007,0 0,-0.583 c 0.173,0.275 0.327,0.457 0.466,0.544 0.137,0.088 0.293,0.131 0.468,0.131 0.247,0 0.486,-0.067 0.715,-0.204 L 1.236,3.042 C 1.053,3.16 0.883,3.22 0.727,3.22 0.574,3.22 0.446,3.178 0.341,3.094 0.234,3.01 0.152,2.859 0.091,2.641 0.03,2.422 0,1.963 0,1.267 L 0,0 z"
+         style="fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2282-0"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 586.76061,423.0863 0.77017,0 0,0.77017 -0.77017,0 0,-0.77017 z m 0.16752,-0.26548 -0.19946,-2.03865 0,-0.94266 0.83193,0 0,0.94266 -0.19734,2.03865 -0.43513,0 z"
+       style="fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2284-3"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2286-8"
+       transform="matrix(0.70983609,0,0,-0.70983609,589.89837,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,5.188 0.687,0 0,-4.576 2.555,0 L 3.242,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2288-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2290-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,593.01845,422.52257)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.481 0.105,-0.842 0.315,-1.082 0.21,-0.239 0.475,-0.358 0.793,-0.358 0.315,0 0.579,0.12 0.789,0.36 0.21,0.241 0.314,0.608 0.314,1.101 0,0.465 -0.105,0.817 -0.316,1.056 C 1.684,1.316 1.422,1.437 1.108,1.437 0.79,1.437 0.525,1.317 0.315,1.079 0.105,0.841 0,0.481 0,0 m -0.654,0 c 0,0.696 0.193,1.211 0.58,1.546 0.323,0.279 0.717,0.418 1.182,0.418 0.516,0 0.938,-0.17 1.267,-0.508 C 2.703,1.117 2.867,0.65 2.867,0.053 2.867,-0.431 2.793,-0.812 2.649,-1.088 2.504,-1.366 2.292,-1.581 2.015,-1.734 1.738,-1.887 1.436,-1.964 1.108,-1.964 c -0.526,0 -0.951,0.169 -1.275,0.506 -0.325,0.337 -0.487,0.823 -0.487,1.458"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2292-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2294-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,595.57777,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.573,0 0,-0.57 C 0.72,3.455 0.855,3.631 0.979,3.716 1.102,3.801 1.238,3.843 1.387,3.843 1.602,3.843 1.82,3.774 2.042,3.638 L 1.822,3.047 C 1.667,3.139 1.511,3.185 1.355,3.185 1.216,3.185 1.091,3.143 0.98,3.059 0.869,2.976 0.79,2.859 0.744,2.71 0.672,2.484 0.637,2.237 0.637,1.968 L 0.637,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2296-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2298-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,597.63756,422.26646)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="M 0,0 2.098,0 C 2.07,0.316 1.989,0.553 1.857,0.711 1.654,0.957 1.391,1.079 1.069,1.079 0.775,1.079 0.53,0.981 0.331,0.786 0.131,0.59 0.021,0.328 0,0 M 2.091,-1.03 2.749,-1.111 C 2.646,-1.496 2.453,-1.794 2.172,-2.006 1.892,-2.219 1.533,-2.325 1.096,-2.325 c -0.549,0 -0.985,0.169 -1.306,0.508 -0.323,0.338 -0.484,0.813 -0.484,1.424 0,0.632 0.163,1.123 0.489,1.472 0.325,0.349 0.747,0.524 1.267,0.524 0.501,0 0.912,-0.171 1.23,-0.513 0.319,-0.342 0.479,-0.823 0.479,-1.444 0,-0.038 -10e-4,-0.094 -0.004,-0.169 l -2.803,0 c 0.023,-0.414 0.14,-0.73 0.35,-0.949 0.211,-0.219 0.472,-0.329 0.786,-0.329 0.233,0 0.433,0.061 0.598,0.184 0.165,0.122 0.296,0.318 0.393,0.587"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2300-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2302-5"
+       transform="matrix(0.70983609,0,0,-0.70983609,600.15697,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.57,0 0,-0.527 c 0.117,0.184 0.274,0.332 0.471,0.444 0.195,0.112 0.418,0.168 0.668,0.168 0.278,0 0.507,-0.058 0.685,-0.173 0.178,-0.116 0.304,-0.277 0.377,-0.485 0.297,0.439 0.684,0.658 1.16,0.658 0.373,0 0.66,-0.103 0.861,-0.31 0.2,-0.206 0.3,-0.524 0.3,-0.953 l 0,-2.58 -0.633,0 0,2.367 C 4.459,2.622 4.437,2.806 4.396,2.918 4.355,3.03 4.281,3.12 4.172,3.188 4.063,3.257 3.936,3.292 3.79,3.292 3.525,3.292 3.306,3.203 3.132,3.027 2.957,2.852 2.87,2.571 2.87,2.184 L 2.87,0 2.233,0 l 0,2.442 C 2.233,2.725 2.181,2.938 2.077,3.079 1.974,3.22 1.803,3.292 1.567,3.292 1.388,3.292 1.222,3.244 1.071,3.149 0.918,3.055 0.808,2.917 0.74,2.735 0.671,2.554 0.637,2.292 0.637,1.95 L 0.637,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2304-1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 605.87365,421.1889 0.45219,0 0,2.66757 -0.45219,0 0,-2.66757 z m 0,-1.01506 0.45219,0 0,0.5196 -0.45219,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2306-7"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2308-9"
+       transform="matrix(0.70983609,0,0,-0.70983609,607.42381,422.53779)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.483 0.098,-0.841 0.293,-1.072 0.196,-0.231 0.433,-0.347 0.711,-0.347 0.284,0 0.526,0.12 0.728,0.359 0.201,0.24 0.302,0.611 0.302,1.113 0,0.479 -0.098,0.838 -0.295,1.076 C 1.542,1.367 1.307,1.486 1.033,1.486 0.762,1.486 0.521,1.359 0.312,1.106 0.104,0.852 0,0.483 0,0 m -0.577,-3.298 0,5.198 0.58,0 0,-0.488 C 0.14,1.603 0.295,1.746 0.467,1.842 0.639,1.937 0.848,1.985 1.093,1.985 1.414,1.985 1.697,1.903 1.942,1.737 2.187,1.572 2.373,1.339 2.499,1.039 2.623,0.738 2.686,0.408 2.686,0.049 2.686,-0.335 2.616,-0.681 2.479,-0.989 2.34,-1.297 2.14,-1.533 1.877,-1.697 1.614,-1.861 1.337,-1.943 1.047,-1.943 c -0.212,0 -0.403,0.045 -0.571,0.135 -0.169,0.089 -0.308,0.203 -0.416,0.339 l 0,-1.829 -0.637,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2310-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2312-6"
+       transform="matrix(0.70983609,0,0,-0.70983609,609.69404,423.06017)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.63,0.099 c 0.035,-0.252 0.134,-0.446 0.295,-0.58 0.161,-0.135 0.388,-0.202 0.678,-0.202 0.292,0 0.509,0.059 0.651,0.179 0.142,0.119 0.212,0.258 0.212,0.419 0,0.144 -0.062,0.257 -0.187,0.339 C 2.192,0.311 1.974,0.383 1.627,0.471 1.161,0.588 0.837,0.69 0.656,0.776 0.476,0.863 0.339,0.982 0.246,1.134 c -0.094,0.152 -0.14,0.32 -0.14,0.504 0,0.168 0.039,0.322 0.115,0.466 0.076,0.142 0.181,0.261 0.313,0.355 0.1,0.073 0.234,0.135 0.405,0.186 0.171,0.051 0.355,0.076 0.55,0.076 0.295,0 0.555,-0.042 0.778,-0.127 C 2.49,2.509 2.654,2.394 2.76,2.249 2.866,2.104 2.939,1.909 2.98,1.667 L 2.357,1.582 C 2.328,1.775 2.246,1.926 2.111,2.035 1.975,2.143 1.784,2.197 1.536,2.197 1.243,2.197 1.035,2.149 0.909,2.052 0.784,1.955 0.722,1.842 0.722,1.712 0.722,1.63 0.748,1.556 0.799,1.49 0.851,1.421 0.933,1.365 1.043,1.32 1.108,1.296 1.295,1.242 1.606,1.157 2.057,1.037 2.371,0.938 2.549,0.861 2.728,0.785 2.868,0.673 2.969,0.527 3.07,0.38 3.121,0.199 3.121,-0.018 3.121,-0.23 3.059,-0.43 2.935,-0.618 2.812,-0.805 2.632,-0.95 2.398,-1.053 2.165,-1.155 1.901,-1.207 1.606,-1.207 1.118,-1.207 0.746,-1.105 0.49,-0.902 0.234,-0.7 0.07,-0.399 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2314-3"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2316-4"
+       transform="matrix(0.70983609,0,0,-0.70983609,614.19537,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,0.552 c -0.292,-0.425 -0.69,-0.637 -1.193,-0.637 -0.222,0 -0.429,0.043 -0.621,0.127 C -2.005,0.127 -2.148,0.234 -2.242,0.363 -2.335,0.491 -2.4,0.649 -2.438,0.835 -2.464,0.96 -2.477,1.159 -2.477,1.43 l 0,2.328 0.637,0 0,-2.084 c 0,-0.333 0.013,-0.557 0.039,-0.672 0.04,-0.168 0.124,-0.299 0.255,-0.395 0.129,-0.096 0.29,-0.143 0.481,-0.143 0.19,0 0.37,0.049 0.537,0.147 0.168,0.097 0.286,0.231 0.356,0.4 0.069,0.168 0.104,0.413 0.104,0.734 l 0,2.013 0.638,0 L 0.57,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2318-3"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2320-7"
+       transform="matrix(0.70983609,0,0,-0.70983609,615.30759,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.57,0 0,-0.527 c 0.117,0.184 0.274,0.332 0.471,0.444 0.196,0.112 0.418,0.168 0.668,0.168 0.278,0 0.507,-0.058 0.685,-0.173 0.178,-0.116 0.304,-0.277 0.377,-0.485 0.297,0.439 0.684,0.658 1.16,0.658 0.373,0 0.66,-0.103 0.861,-0.31 0.2,-0.206 0.3,-0.524 0.3,-0.953 l 0,-2.58 -0.633,0 0,2.367 C 4.459,2.622 4.437,2.806 4.396,2.918 4.355,3.03 4.281,3.12 4.172,3.188 4.063,3.257 3.936,3.292 3.79,3.292 3.526,3.292 3.307,3.203 3.132,3.027 2.957,2.852 2.87,2.571 2.87,2.184 L 2.87,0 2.233,0 l 0,2.442 C 2.233,2.725 2.181,2.938 2.077,3.079 1.974,3.22 1.804,3.292 1.567,3.292 1.388,3.292 1.222,3.244 1.071,3.149 0.918,3.055 0.808,2.917 0.74,2.735 0.671,2.554 0.637,2.292 0.637,1.95 L 0.637,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2322-7"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2324-0"
+       transform="matrix(0.70983609,0,0,-0.70983609,621.32314,422.5253)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.481 0.102,-0.841 0.305,-1.079 0.202,-0.238 0.442,-0.358 0.717,-0.358 0.28,0 0.516,0.114 0.71,0.342 0.195,0.227 0.292,0.575 0.292,1.042 0,0.514 -0.098,0.891 -0.297,1.132 C 1.529,1.32 1.285,1.44 0.995,1.44 0.711,1.44 0.475,1.325 0.286,1.094 0.096,0.862 0,0.498 0,0 m 2.014,-1.875 0,0.474 C 1.776,-1.773 1.425,-1.96 0.963,-1.96 c -0.299,0 -0.575,0.083 -0.826,0.248 -0.252,0.165 -0.446,0.395 -0.584,0.691 -0.138,0.296 -0.207,0.637 -0.207,1.021 0,0.375 0.062,0.716 0.187,1.021 0.126,0.306 0.313,0.54 0.563,0.702 0.25,0.163 0.53,0.245 0.839,0.245 0.226,0 0.428,-0.048 0.605,-0.144 0.177,-0.095 0.32,-0.22 0.431,-0.373 l 0,1.862 0.634,0 0,-5.188 -0.591,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2326-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2328-0"
+       transform="matrix(0.70983609,0,0,-0.70983609,624.17947,422.52257)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.481 0.105,-0.842 0.315,-1.082 0.21,-0.239 0.475,-0.358 0.793,-0.358 0.316,0 0.579,0.12 0.789,0.36 0.21,0.241 0.315,0.608 0.315,1.101 0,0.465 -0.106,0.817 -0.317,1.056 C 1.684,1.316 1.422,1.437 1.108,1.437 0.79,1.437 0.525,1.317 0.315,1.079 0.105,0.841 0,0.481 0,0 m -0.654,0 c 0,0.696 0.193,1.211 0.58,1.546 0.323,0.279 0.717,0.418 1.182,0.418 0.516,0 0.939,-0.17 1.267,-0.508 C 2.703,1.117 2.867,0.65 2.867,0.053 2.867,-0.431 2.794,-0.812 2.649,-1.088 2.504,-1.366 2.293,-1.581 2.016,-1.734 c -0.278,-0.153 -0.58,-0.23 -0.908,-0.23 -0.526,0 -0.951,0.169 -1.275,0.506 -0.325,0.337 -0.487,0.823 -0.487,1.458"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2330-6"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 626.73363,420.17384 0.45213,0 0,3.68263 -0.45213,0 0,-3.68263 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2332-2"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2334-8"
+       transform="matrix(0.70983609,0,0,-0.70983609,628.183,422.52257)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.481 0.105,-0.842 0.315,-1.082 0.21,-0.239 0.475,-0.358 0.793,-0.358 0.315,0 0.579,0.12 0.789,0.36 0.21,0.241 0.314,0.608 0.314,1.101 0,0.465 -0.105,0.817 -0.316,1.056 C 1.684,1.316 1.422,1.437 1.108,1.437 0.79,1.437 0.525,1.317 0.315,1.079 0.105,0.841 0,0.481 0,0 m -0.654,0 c 0,0.696 0.193,1.211 0.58,1.546 0.323,0.279 0.717,0.418 1.182,0.418 0.516,0 0.938,-0.17 1.267,-0.508 C 2.703,1.117 2.867,0.65 2.867,0.053 2.867,-0.431 2.793,-0.812 2.649,-1.088 2.504,-1.366 2.292,-1.581 2.015,-1.734 1.738,-1.887 1.436,-1.964 1.108,-1.964 c -0.526,0 -0.951,0.169 -1.276,0.506 -0.324,0.337 -0.486,0.823 -0.486,1.458"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2336-1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2338-4"
+       transform="matrix(0.70983609,0,0,-0.70983609,630.74307,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.573,0 0,-0.57 c 0.146,0.267 0.282,0.443 0.406,0.528 0.123,0.085 0.259,0.127 0.408,0.127 0.215,0 0.433,-0.069 0.655,-0.205 L 1.822,3.047 C 1.667,3.139 1.511,3.185 1.355,3.185 1.216,3.185 1.091,3.143 0.98,3.059 0.869,2.976 0.79,2.859 0.744,2.71 0.672,2.484 0.637,2.237 0.637,1.968 L 0.637,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2340-2"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2342-4"
+       transform="matrix(0.70983609,0,0,-0.70983609,633.70961,423.06017)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.63,0.099 c 0.035,-0.252 0.134,-0.446 0.295,-0.58 0.161,-0.135 0.388,-0.202 0.678,-0.202 0.292,0 0.509,0.059 0.651,0.179 0.142,0.119 0.212,0.258 0.212,0.419 0,0.144 -0.062,0.257 -0.187,0.339 C 2.192,0.311 1.974,0.383 1.627,0.471 1.16,0.588 0.837,0.69 0.656,0.776 0.476,0.863 0.338,0.982 0.246,1.134 c -0.094,0.152 -0.14,0.32 -0.14,0.504 0,0.168 0.038,0.322 0.115,0.466 0.076,0.142 0.181,0.261 0.313,0.355 0.099,0.073 0.234,0.135 0.405,0.186 0.171,0.051 0.355,0.076 0.55,0.076 0.295,0 0.555,-0.042 0.778,-0.127 C 2.489,2.509 2.653,2.394 2.76,2.249 2.866,2.104 2.939,1.909 2.98,1.667 L 2.356,1.582 C 2.328,1.775 2.246,1.926 2.111,2.035 1.975,2.143 1.784,2.197 1.536,2.197 1.243,2.197 1.035,2.149 0.909,2.052 0.784,1.955 0.722,1.842 0.722,1.712 0.722,1.63 0.748,1.556 0.799,1.49 0.851,1.421 0.933,1.365 1.043,1.32 1.108,1.296 1.295,1.242 1.606,1.157 2.057,1.037 2.371,0.938 2.549,0.861 2.728,0.785 2.867,0.673 2.969,0.527 3.07,0.38 3.121,0.199 3.121,-0.018 3.121,-0.23 3.059,-0.43 2.935,-0.618 2.811,-0.805 2.632,-0.95 2.398,-1.053 2.165,-1.155 1.901,-1.207 1.606,-1.207 1.118,-1.207 0.746,-1.105 0.49,-0.902 0.234,-0.7 0.07,-0.399 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2344-4"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 636.46406,421.1889 0.45214,0 0,2.66757 -0.45214,0 0,-2.66757 z m 0,-1.01506 0.45214,0 0,0.5196 -0.45214,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2346-7"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2348-5"
+       transform="matrix(0.70983609,0,0,-0.70983609,638.59249,423.45217)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.092,-0.562 c -0.179,-0.039 -0.34,-0.057 -0.482,-0.057 -0.231,0 -0.41,0.036 -0.537,0.11 -0.128,0.072 -0.218,0.169 -0.269,0.288 -0.052,0.119 -0.078,0.37 -0.078,0.752 l 0,2.162 -0.467,0 0,0.495 0.467,0 0,0.931 0.633,0.382 0,-1.313 0.641,0 0,-0.495 -0.641,0 0,-2.197 c 0,-0.182 0.012,-0.299 0.034,-0.35 0.022,-0.053 0.059,-0.094 0.109,-0.125 0.051,-0.03 0.123,-0.045 0.218,-0.045 0.071,0 0.164,0.007 0.28,0.024"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2350-1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2352-9"
+       transform="matrix(0.70983609,0,0,-0.70983609,642.16632,422.51775)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c -0.231,-0.094 -0.578,-0.174 -1.041,-0.24 -0.262,-0.038 -0.446,-0.081 -0.555,-0.128 -0.109,-0.047 -0.192,-0.116 -0.251,-0.207 -0.059,-0.091 -0.089,-0.192 -0.089,-0.302 0,-0.17 0.065,-0.312 0.193,-0.425 0.129,-0.114 0.318,-0.17 0.564,-0.17 0.246,0 0.464,0.054 0.656,0.161 0.19,0.107 0.331,0.254 0.42,0.441 C -0.034,-0.727 0,-0.514 0,-0.233 L 0,0 z M 0.053,-1.422 C -0.183,-1.623 -0.41,-1.764 -0.628,-1.847 -0.846,-1.93 -1.081,-1.971 -1.33,-1.971 c -0.413,0 -0.73,0.101 -0.952,0.303 -0.222,0.201 -0.333,0.459 -0.333,0.773 0,0.184 0.042,0.352 0.126,0.504 0.084,0.152 0.194,0.274 0.329,0.366 0.136,0.092 0.288,0.162 0.458,0.209 0.125,0.033 0.314,0.065 0.566,0.096 0.514,0.061 0.893,0.134 1.136,0.219 0.002,0.087 0.003,0.143 0.003,0.166 0,0.26 -0.059,0.443 -0.18,0.549 C -0.34,1.358 -0.582,1.43 -0.902,1.43 -1.202,1.43 -1.423,1.377 -1.565,1.272 -1.708,1.167 -1.814,0.981 -1.883,0.715 L -2.505,0.8 c 0.056,0.266 0.15,0.482 0.279,0.646 0.13,0.164 0.317,0.29 0.563,0.378 0.246,0.089 0.53,0.133 0.852,0.133 0.321,0 0.582,-0.038 0.783,-0.113 C 0.172,1.768 0.32,1.673 0.415,1.559 0.509,1.444 0.575,1.3 0.612,1.125 0.634,1.017 0.645,0.821 0.645,0.538 l 0,-0.85 c 0,-0.592 0.013,-0.966 0.04,-1.123 0.027,-0.157 0.081,-0.307 0.161,-0.451 l -0.665,0 C 0.115,-1.754 0.072,-1.6 0.053,-1.422"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2354-0"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2356-3"
+       transform="matrix(0.70983609,0,0,-0.70983609,643.32426,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.569,0 0,-0.527 C 0.687,3.415 0.844,3.563 1.04,3.675 1.236,3.787 1.459,3.843 1.708,3.843 1.987,3.843 2.216,3.785 2.393,3.67 2.571,3.554 2.697,3.393 2.77,3.185 c 0.298,0.439 0.685,0.658 1.161,0.658 0.373,0 0.659,-0.103 0.86,-0.31 0.201,-0.206 0.3,-0.524 0.3,-0.953 l 0,-2.58 -0.633,0 0,2.367 C 4.458,2.622 4.437,2.806 4.396,2.918 4.355,3.03 4.28,3.12 4.171,3.188 4.063,3.257 3.936,3.292 3.789,3.292 3.525,3.292 3.306,3.203 3.131,3.027 2.957,2.852 2.869,2.571 2.869,2.184 l 0,-2.184 -0.636,0 0,2.442 C 2.233,2.725 2.18,2.938 2.077,3.079 1.973,3.22 1.803,3.292 1.567,3.292 1.388,3.292 1.222,3.244 1.07,3.149 0.918,3.055 0.808,2.917 0.74,2.735 0.671,2.554 0.636,2.292 0.636,1.95 L 0.636,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2358-8"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2360-4"
+       transform="matrix(0.70983609,0,0,-0.70983609,647.95137,422.26646)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="M 0,0 2.099,0 C 2.07,0.316 1.99,0.553 1.858,0.711 1.654,0.957 1.392,1.079 1.069,1.079 0.775,1.079 0.53,0.981 0.331,0.786 0.131,0.59 0.021,0.328 0,0 M 2.091,-1.03 2.749,-1.111 C 2.646,-1.496 2.453,-1.794 2.172,-2.006 1.892,-2.219 1.533,-2.325 1.097,-2.325 c -0.55,0 -0.986,0.169 -1.307,0.508 -0.323,0.338 -0.483,0.813 -0.483,1.424 0,0.632 0.162,1.123 0.488,1.472 0.326,0.349 0.747,0.524 1.267,0.524 0.501,0 0.913,-0.171 1.231,-0.513 0.318,-0.342 0.478,-0.823 0.478,-1.444 0,-0.038 -10e-4,-0.094 -0.004,-0.169 l -2.803,0 c 0.024,-0.414 0.14,-0.73 0.351,-0.949 0.21,-0.219 0.471,-0.329 0.785,-0.329 0.233,0 0.433,0.061 0.598,0.184 0.165,0.122 0.296,0.318 0.393,0.587"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2362-4"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2364-5"
+       transform="matrix(0.70983609,0,0,-0.70983609,651.45756,423.45217)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.092,-0.562 c -0.179,-0.039 -0.34,-0.057 -0.482,-0.057 -0.231,0 -0.41,0.036 -0.537,0.11 -0.128,0.072 -0.218,0.169 -0.269,0.288 -0.052,0.119 -0.078,0.37 -0.078,0.752 l 0,2.162 -0.467,0 0,0.495 0.467,0 0,0.931 0.633,0.382 0,-1.313 0.641,0 0,-0.495 -0.641,0 0,-2.197 c 0,-0.182 0.012,-0.299 0.034,-0.35 0.022,-0.053 0.059,-0.094 0.109,-0.125 0.051,-0.03 0.123,-0.045 0.218,-0.045 0.072,0 0.164,0.007 0.28,0.024"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2366-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2368-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,652.01731,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,0.726 0.726,0 0,-0.726 c 0,-0.266 -0.047,-0.481 -0.142,-0.646 -0.093,-0.164 -0.243,-0.29 -0.449,-0.38 l -0.177,0.273 c 0.135,0.058 0.234,0.145 0.297,0.259 C 0.319,-0.379 0.354,-0.215 0.361,0 L 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2370-7"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2372-1"
+       transform="matrix(0.70983609,0,0,-0.70983609,656.49853,422.87959)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.626,-0.081 c -0.068,-0.432 -0.244,-0.77 -0.525,-1.014 -0.282,-0.244 -0.628,-0.366 -1.038,-0.366 -0.515,0 -0.929,0.168 -1.241,0.504 -0.312,0.336 -0.468,0.818 -0.468,1.446 0,0.405 0.066,0.761 0.201,1.065 0.134,0.304 0.339,0.532 0.614,0.684 0.275,0.153 0.573,0.229 0.897,0.229 0.408,0 0.742,-0.104 1.001,-0.31 C 0.326,1.951 0.493,1.658 0.566,1.277 L -0.053,1.182 c -0.059,0.253 -0.163,0.442 -0.313,0.569 -0.15,0.128 -0.331,0.192 -0.543,0.192 -0.321,0 -0.582,-0.115 -0.783,-0.345 -0.2,-0.23 -0.3,-0.594 -0.3,-1.092 0,-0.505 0.096,-0.871 0.29,-1.1 0.193,-0.229 0.446,-0.343 0.757,-0.343 0.25,0 0.459,0.076 0.627,0.23 C -0.151,-0.554 -0.044,-0.318 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2374-0"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2376-0"
+       transform="matrix(0.70983609,0,0,-0.70983609,657.62632,422.52257)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.481 0.105,-0.842 0.315,-1.082 0.21,-0.239 0.475,-0.358 0.793,-0.358 0.315,0 0.579,0.12 0.788,0.36 0.211,0.241 0.315,0.608 0.315,1.101 0,0.465 -0.105,0.817 -0.316,1.056 C 1.684,1.316 1.421,1.437 1.108,1.437 0.79,1.437 0.525,1.317 0.315,1.079 0.105,0.841 0,0.481 0,0 m -0.654,0 c 0,0.696 0.193,1.211 0.58,1.546 0.323,0.279 0.717,0.418 1.182,0.418 0.516,0 0.938,-0.17 1.267,-0.508 C 2.703,1.117 2.867,0.65 2.867,0.053 2.867,-0.431 2.793,-0.812 2.649,-1.088 2.504,-1.366 2.292,-1.581 2.015,-1.734 1.738,-1.887 1.436,-1.964 1.108,-1.964 c -0.526,0 -0.951,0.169 -1.276,0.506 -0.324,0.337 -0.486,0.823 -0.486,1.458"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2378-7"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2380-6"
+       transform="matrix(0.70983609,0,0,-0.70983609,660.19081,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.573,0 0,-0.534 C 0.85,3.637 1.248,3.843 1.77,3.843 1.996,3.843 2.204,3.803 2.393,3.721 2.583,3.64 2.726,3.533 2.82,3.401 2.915,3.269 2.981,3.112 3.018,2.93 3.042,2.812 3.054,2.606 3.054,2.311 l 0,-2.311 -0.637,0 0,2.286 C 2.417,2.545 2.392,2.74 2.342,2.868 2.292,2.997 2.205,3.099 2.079,3.176 1.952,3.252 1.804,3.292 1.635,3.292 1.364,3.292 1.129,3.205 0.932,3.033 0.735,2.861 0.636,2.534 0.636,2.053 L 0.636,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2382-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2384-7"
+       transform="matrix(0.70983609,0,0,-0.70983609,662.8711,423.06017)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.63,0.099 c 0.035,-0.252 0.134,-0.446 0.295,-0.58 0.161,-0.135 0.388,-0.202 0.678,-0.202 0.292,0 0.51,0.059 0.651,0.179 0.142,0.119 0.212,0.258 0.212,0.419 0,0.144 -0.062,0.257 -0.187,0.339 C 2.192,0.311 1.975,0.383 1.628,0.471 1.161,0.588 0.837,0.69 0.656,0.776 0.476,0.863 0.339,0.982 0.246,1.134 c -0.094,0.152 -0.14,0.32 -0.14,0.504 0,0.168 0.039,0.322 0.115,0.466 0.077,0.142 0.181,0.261 0.313,0.355 0.1,0.073 0.235,0.135 0.405,0.186 0.172,0.051 0.355,0.076 0.551,0.076 0.295,0 0.554,-0.042 0.777,-0.127 C 2.49,2.509 2.654,2.394 2.76,2.249 2.866,2.104 2.939,1.909 2.98,1.667 L 2.357,1.582 C 2.328,1.775 2.246,1.926 2.111,2.035 1.975,2.143 1.784,2.197 1.536,2.197 1.244,2.197 1.035,2.149 0.909,2.052 0.784,1.955 0.722,1.842 0.722,1.712 0.722,1.63 0.748,1.556 0.799,1.49 0.851,1.421 0.933,1.365 1.044,1.32 1.108,1.296 1.295,1.242 1.606,1.157 2.058,1.037 2.371,0.938 2.549,0.861 2.728,0.785 2.868,0.673 2.969,0.527 3.07,0.38 3.121,0.199 3.121,-0.018 3.121,-0.23 3.059,-0.43 2.936,-0.618 2.812,-0.805 2.632,-0.95 2.399,-1.053 2.165,-1.155 1.901,-1.207 1.606,-1.207 1.118,-1.207 0.746,-1.105 0.49,-0.902 0.234,-0.7 0.07,-0.399 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2386-6"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2388-5"
+       transform="matrix(0.70983609,0,0,-0.70983609,665.96587,422.26646)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="M 0,0 2.098,0 C 2.07,0.316 1.99,0.553 1.858,0.711 1.654,0.957 1.392,1.079 1.069,1.079 0.775,1.079 0.53,0.981 0.331,0.786 0.131,0.59 0.021,0.328 0,0 M 2.091,-1.03 2.749,-1.111 C 2.646,-1.496 2.453,-1.794 2.172,-2.006 1.892,-2.219 1.533,-2.325 1.096,-2.325 c -0.549,0 -0.985,0.169 -1.306,0.508 -0.323,0.338 -0.483,0.813 -0.483,1.424 0,0.632 0.162,1.123 0.488,1.472 0.326,0.349 0.747,0.524 1.267,0.524 0.501,0 0.913,-0.171 1.23,-0.513 0.319,-0.342 0.479,-0.823 0.479,-1.444 0,-0.038 -10e-4,-0.094 -0.004,-0.169 l -2.803,0 c 0.023,-0.414 0.14,-0.73 0.35,-0.949 0.211,-0.219 0.472,-0.329 0.786,-0.329 0.233,0 0.433,0.061 0.598,0.184 0.165,0.122 0.296,0.318 0.393,0.587"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2390-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2392-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,670.22562,422.87959)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.626,-0.081 c -0.068,-0.432 -0.244,-0.77 -0.525,-1.014 -0.282,-0.244 -0.629,-0.366 -1.039,-0.366 -0.514,0 -0.928,0.168 -1.24,0.504 -0.313,0.336 -0.468,0.818 -0.468,1.446 0,0.405 0.066,0.761 0.201,1.065 0.134,0.304 0.339,0.532 0.614,0.684 0.274,0.153 0.573,0.229 0.897,0.229 0.408,0 0.742,-0.104 1.001,-0.31 0.259,-0.206 0.426,-0.499 0.499,-0.88 l -0.62,-0.095 c -0.058,0.253 -0.163,0.442 -0.312,0.569 -0.15,0.128 -0.331,0.192 -0.543,0.192 -0.321,0 -0.582,-0.115 -0.783,-0.345 -0.201,-0.23 -0.3,-0.594 -0.3,-1.092 0,-0.505 0.096,-0.871 0.289,-1.1 0.194,-0.229 0.447,-0.343 0.758,-0.343 0.25,0 0.459,0.076 0.627,0.23 C -0.151,-0.554 -0.044,-0.318 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2394-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2396-8"
+       transform="matrix(0.70983609,0,0,-0.70983609,672.04422,423.45217)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.092,-0.562 c -0.179,-0.039 -0.34,-0.057 -0.482,-0.057 -0.231,0 -0.41,0.036 -0.537,0.11 -0.128,0.072 -0.218,0.169 -0.269,0.288 -0.052,0.119 -0.078,0.37 -0.078,0.752 l 0,2.162 -0.467,0 0,0.495 0.467,0 0,0.931 0.633,0.382 0,-1.313 0.641,0 0,-0.495 -0.641,0 0,-2.197 c 0,-0.182 0.012,-0.299 0.034,-0.35 0.022,-0.053 0.059,-0.094 0.109,-0.125 0.051,-0.03 0.123,-0.045 0.218,-0.045 0.072,0 0.164,0.007 0.28,0.024"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2398-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2400-3"
+       transform="matrix(0.70983609,0,0,-0.70983609,672.82822,422.26646)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="M 0,0 2.098,0 C 2.07,0.316 1.989,0.553 1.857,0.711 1.654,0.957 1.391,1.079 1.068,1.079 0.775,1.079 0.53,0.981 0.331,0.786 0.131,0.59 0.021,0.328 0,0 M 2.091,-1.03 2.749,-1.111 C 2.646,-1.496 2.453,-1.794 2.172,-2.006 1.892,-2.219 1.533,-2.325 1.096,-2.325 c -0.549,0 -0.985,0.169 -1.306,0.508 -0.323,0.338 -0.484,0.813 -0.484,1.424 0,0.632 0.163,1.123 0.489,1.472 0.325,0.349 0.747,0.524 1.267,0.524 0.501,0 0.912,-0.171 1.23,-0.513 0.319,-0.342 0.479,-0.823 0.479,-1.444 0,-0.038 -10e-4,-0.094 -0.004,-0.169 l -2.803,0 c 0.023,-0.414 0.14,-0.73 0.35,-0.949 0.211,-0.219 0.472,-0.329 0.786,-0.329 0.233,0 0.433,0.061 0.598,0.184 0.165,0.122 0.296,0.318 0.393,0.587"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2402-2"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2404-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,676.33402,423.45217)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.092,-0.562 c -0.179,-0.039 -0.34,-0.057 -0.482,-0.057 -0.23,0 -0.409,0.036 -0.537,0.11 -0.127,0.072 -0.218,0.169 -0.269,0.288 -0.052,0.119 -0.077,0.37 -0.077,0.752 l 0,2.162 -0.468,0 0,0.495 0.468,0 0,0.931 0.632,0.382 0,-1.313 0.641,0 0,-0.495 -0.641,0 0,-2.197 c 0,-0.182 0.012,-0.299 0.034,-0.35 0.023,-0.053 0.059,-0.094 0.109,-0.125 0.052,-0.03 0.123,-0.045 0.218,-0.045 0.072,0 0.164,0.007 0.28,0.024"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2406-0"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2408-9"
+       transform="matrix(0.70983609,0,0,-0.70983609,678.52457,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,0.552 c -0.292,-0.425 -0.689,-0.637 -1.192,-0.637 -0.223,0 -0.429,0.043 -0.622,0.127 C -2.005,0.127 -2.148,0.234 -2.242,0.363 -2.335,0.491 -2.4,0.649 -2.438,0.835 -2.464,0.96 -2.477,1.159 -2.477,1.43 l 0,2.328 0.637,0 0,-2.084 c 0,-0.333 0.013,-0.557 0.039,-0.672 0.04,-0.168 0.124,-0.299 0.255,-0.395 0.13,-0.096 0.29,-0.143 0.481,-0.143 0.191,0 0.37,0.049 0.538,0.147 0.167,0.097 0.286,0.231 0.355,0.4 0.069,0.168 0.105,0.413 0.105,0.734 l 0,2.013 0.637,0 L 0.57,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2410-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2412-1"
+       transform="matrix(0.70983609,0,0,-0.70983609,679.63192,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.573,0 0,-0.57 C 0.72,3.455 0.855,3.631 0.979,3.716 1.102,3.801 1.238,3.843 1.387,3.843 1.602,3.843 1.82,3.774 2.042,3.638 L 1.822,3.047 C 1.667,3.139 1.511,3.185 1.355,3.185 1.216,3.185 1.091,3.143 0.98,3.059 0.869,2.976 0.79,2.859 0.744,2.71 0.672,2.484 0.637,2.237 0.637,1.968 L 0.637,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2414-8"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2416-9"
+       transform="matrix(0.70983609,0,0,-0.70983609,684.48226,422.51775)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c -0.231,-0.094 -0.578,-0.174 -1.041,-0.24 -0.262,-0.038 -0.446,-0.081 -0.555,-0.128 -0.109,-0.047 -0.193,-0.116 -0.251,-0.207 -0.059,-0.091 -0.089,-0.192 -0.089,-0.302 0,-0.17 0.065,-0.312 0.193,-0.425 0.128,-0.114 0.317,-0.17 0.564,-0.17 0.246,0 0.464,0.054 0.656,0.161 0.19,0.107 0.331,0.254 0.42,0.441 C -0.034,-0.727 0,-0.514 0,-0.233 L 0,0 z M 0.053,-1.422 C -0.183,-1.623 -0.41,-1.764 -0.628,-1.847 -0.846,-1.93 -1.081,-1.971 -1.33,-1.971 c -0.413,0 -0.731,0.101 -0.952,0.303 -0.222,0.201 -0.333,0.459 -0.333,0.773 0,0.184 0.042,0.352 0.126,0.504 0.084,0.152 0.194,0.274 0.329,0.366 0.136,0.092 0.288,0.162 0.458,0.209 0.125,0.033 0.314,0.065 0.566,0.096 0.514,0.061 0.893,0.134 1.136,0.219 0.002,0.087 0.003,0.143 0.003,0.166 0,0.26 -0.06,0.443 -0.18,0.549 C -0.34,1.358 -0.582,1.43 -0.902,1.43 -1.202,1.43 -1.423,1.377 -1.565,1.272 -1.708,1.167 -1.814,0.981 -1.883,0.715 L -2.505,0.8 c 0.056,0.266 0.15,0.482 0.279,0.646 0.13,0.164 0.317,0.29 0.563,0.378 0.246,0.089 0.53,0.133 0.852,0.133 0.321,0 0.582,-0.038 0.783,-0.113 C 0.172,1.768 0.32,1.673 0.414,1.559 0.509,1.444 0.575,1.3 0.612,1.125 0.633,1.017 0.644,0.821 0.644,0.538 l 0,-0.85 c 0,-0.592 0.014,-0.966 0.041,-1.123 0.027,-0.157 0.081,-0.307 0.161,-0.451 l -0.665,0 C 0.115,-1.754 0.072,-1.6 0.053,-1.422"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2418-7"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2420-6"
+       transform="matrix(0.70983609,0,0,-0.70983609,685.94179,422.5253)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.481 0.102,-0.841 0.305,-1.079 0.202,-0.238 0.442,-0.358 0.717,-0.358 0.28,0 0.516,0.114 0.71,0.342 0.195,0.227 0.292,0.575 0.292,1.042 0,0.514 -0.098,0.891 -0.297,1.132 C 1.529,1.32 1.285,1.44 0.995,1.44 0.711,1.44 0.475,1.325 0.285,1.094 0.096,0.862 0,0.498 0,0 m 2.014,-1.875 0,0.474 C 1.776,-1.773 1.425,-1.96 0.963,-1.96 c -0.3,0 -0.575,0.083 -0.827,0.248 -0.251,0.165 -0.445,0.395 -0.583,0.691 -0.138,0.296 -0.207,0.637 -0.207,1.021 0,0.375 0.062,0.716 0.187,1.021 0.126,0.306 0.313,0.54 0.563,0.702 0.25,0.163 0.53,0.245 0.838,0.245 0.227,0 0.429,-0.048 0.606,-0.144 0.177,-0.095 0.32,-0.22 0.431,-0.373 l 0,1.862 0.634,0 0,-5.188 -0.591,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2422-3"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 688.50356,421.1889 0.45214,0 0,2.66757 -0.45214,0 0,-2.66757 z m 0,-1.01506 0.45214,0 0,0.5196 -0.45214,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2424-1"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2426-3"
+       transform="matrix(0.70983609,0,0,-0.70983609,690.05356,422.53779)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.483 0.098,-0.841 0.293,-1.072 0.196,-0.231 0.434,-0.347 0.711,-0.347 0.284,0 0.527,0.12 0.728,0.359 0.202,0.24 0.302,0.611 0.302,1.113 0,0.479 -0.098,0.838 -0.295,1.076 C 1.542,1.367 1.307,1.486 1.033,1.486 0.762,1.486 0.521,1.359 0.313,1.106 0.104,0.852 0,0.483 0,0 m -0.577,-3.298 0,5.198 0.58,0 0,-0.488 c 0.137,0.191 0.292,0.334 0.464,0.43 0.172,0.095 0.381,0.143 0.627,0.143 0.32,0 0.603,-0.082 0.848,-0.248 C 2.188,1.572 2.373,1.339 2.499,1.039 2.624,0.738 2.686,0.408 2.686,0.049 2.686,-0.335 2.616,-0.681 2.479,-0.989 2.341,-1.297 2.14,-1.533 1.877,-1.697 1.614,-1.861 1.337,-1.943 1.047,-1.943 c -0.212,0 -0.402,0.045 -0.571,0.135 -0.168,0.089 -0.308,0.203 -0.416,0.339 l 0,-1.829 -0.637,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2428-1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 692.50771,421.1889 0.45145,0 0,2.66757 -0.45145,0 0,-2.66757 z m 0,-1.01506 0.45145,0 0,0.5196 -0.45145,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2430-5"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2432-0"
+       transform="matrix(0.70983609,0,0,-0.70983609,693.46712,423.06017)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.63,0.099 c 0.035,-0.252 0.134,-0.446 0.295,-0.58 0.161,-0.135 0.388,-0.202 0.678,-0.202 0.292,0 0.51,0.059 0.651,0.179 0.142,0.119 0.212,0.258 0.212,0.419 0,0.144 -0.062,0.257 -0.187,0.339 C 2.192,0.311 1.975,0.383 1.628,0.471 1.161,0.588 0.837,0.69 0.656,0.776 0.476,0.863 0.339,0.982 0.246,1.134 c -0.094,0.152 -0.14,0.32 -0.14,0.504 0,0.168 0.039,0.322 0.115,0.466 0.077,0.142 0.181,0.261 0.313,0.355 0.1,0.073 0.235,0.135 0.405,0.186 0.172,0.051 0.355,0.076 0.551,0.076 0.295,0 0.554,-0.042 0.777,-0.127 C 2.49,2.509 2.654,2.394 2.76,2.249 2.866,2.104 2.939,1.909 2.98,1.667 L 2.357,1.582 C 2.328,1.775 2.247,1.926 2.111,2.035 1.976,2.143 1.784,2.197 1.536,2.197 1.244,2.197 1.035,2.149 0.909,2.052 0.784,1.955 0.722,1.842 0.722,1.712 0.722,1.63 0.748,1.556 0.8,1.49 0.852,1.421 0.933,1.365 1.044,1.32 1.108,1.296 1.295,1.242 1.606,1.157 2.058,1.037 2.371,0.938 2.549,0.861 2.728,0.785 2.868,0.673 2.969,0.527 3.07,0.38 3.121,0.199 3.121,-0.018 3.121,-0.23 3.059,-0.43 2.936,-0.618 2.812,-0.805 2.632,-0.95 2.399,-1.053 2.165,-1.155 1.901,-1.207 1.606,-1.207 1.118,-1.207 0.746,-1.105 0.49,-0.902 0.234,-0.7 0.07,-0.399 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2434-2"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 696.22299,421.1889 0.45146,0 0,2.66757 -0.45146,0 0,-2.66757 z m 0,-1.01506 0.45146,0 0,0.5196 -0.45146,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2436-8"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2438-1"
+       transform="matrix(0.70983609,0,0,-0.70983609,699.10396,422.87959)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.625,-0.081 c -0.067,-0.432 -0.243,-0.77 -0.524,-1.014 -0.282,-0.244 -0.629,-0.366 -1.039,-0.366 -0.515,0 -0.928,0.168 -1.24,0.504 -0.313,0.336 -0.469,0.818 -0.469,1.446 0,0.405 0.067,0.761 0.202,1.065 0.134,0.304 0.339,0.532 0.614,0.684 0.274,0.153 0.573,0.229 0.896,0.229 0.409,0 0.742,-0.104 1.001,-0.31 0.26,-0.206 0.427,-0.499 0.5,-0.88 l -0.62,-0.095 c -0.059,0.253 -0.163,0.442 -0.313,0.569 -0.15,0.128 -0.33,0.192 -0.543,0.192 -0.32,0 -0.582,-0.115 -0.782,-0.345 -0.201,-0.23 -0.301,-0.594 -0.301,-1.092 0,-0.505 0.097,-0.871 0.29,-1.1 0.194,-0.229 0.447,-0.343 0.758,-0.343 0.25,0 0.459,0.076 0.627,0.23 C -0.152,-0.554 -0.045,-0.318 0,0"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2440-1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 699.93759,421.1889 0.45146,0 0,2.66757 -0.45146,0 0,-2.66757 z m 0,-1.01506 0.45146,0 0,0.5196 -0.45146,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2442-4"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2444-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,701.07776,423.85661)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0,3.758 0.573,0 0,-0.534 C 0.85,3.637 1.248,3.843 1.77,3.843 1.996,3.843 2.204,3.803 2.394,3.721 2.583,3.64 2.726,3.533 2.821,3.401 2.915,3.269 2.981,3.112 3.019,2.93 3.042,2.812 3.054,2.606 3.054,2.311 l 0,-2.311 -0.637,0 0,2.286 C 2.417,2.545 2.392,2.74 2.343,2.868 2.293,2.997 2.206,3.099 2.079,3.176 1.952,3.252 1.804,3.292 1.635,3.292 1.364,3.292 1.129,3.205 0.933,3.033 0.735,2.861 0.637,2.534 0.637,2.053 L 0.637,0 0,0 z"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2446-8"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2448-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,704.22983,422.47476)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 c 0,-0.494 0.098,-0.853 0.294,-1.08 0.195,-0.226 0.441,-0.339 0.736,-0.339 0.293,0 0.538,0.112 0.736,0.337 0.198,0.226 0.297,0.579 0.297,1.061 0,0.459 -0.102,0.806 -0.306,1.04 C 1.553,1.252 1.307,1.369 1.02,1.369 0.736,1.369 0.496,1.254 0.297,1.024 0.1,0.794 0,0.453 0,0 m -0.527,-2.258 0.62,-0.092 c 0.025,-0.191 0.096,-0.33 0.215,-0.418 0.158,-0.118 0.374,-0.176 0.648,-0.176 0.294,0 0.522,0.058 0.682,0.176 0.161,0.119 0.269,0.284 0.326,0.496 0.034,0.13 0.049,0.402 0.046,0.817 -0.278,-0.328 -0.625,-0.492 -1.04,-0.492 -0.517,0 -0.917,0.187 -1.2,0.559 -0.283,0.373 -0.424,0.821 -0.424,1.342 0,0.358 0.065,0.689 0.194,0.992 0.13,0.303 0.318,0.537 0.564,0.702 0.247,0.166 0.537,0.248 0.869,0.248 0.444,0 0.81,-0.179 1.098,-0.538 l 0,0.453 0.587,0 0,-3.248 c 0,-0.585 -0.06,-1 -0.179,-1.244 C 2.359,-2.925 2.171,-3.118 1.913,-3.259 1.654,-3.401 1.337,-3.472 0.959,-3.472 c -0.448,0 -0.81,0.101 -1.086,0.303 -0.276,0.202 -0.41,0.505 -0.4,0.911"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2450-9"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g2452-8"
+       transform="matrix(0.70983609,0,0,-0.70983609,708.57022,422.26646)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="M 0,0 2.099,0 C 2.07,0.316 1.99,0.553 1.858,0.711 1.655,0.957 1.392,1.079 1.069,1.079 0.775,1.079 0.531,0.981 0.331,0.786 0.131,0.59 0.021,0.328 0,0 M 2.091,-1.03 2.749,-1.111 C 2.646,-1.496 2.453,-1.794 2.172,-2.006 1.892,-2.219 1.533,-2.325 1.097,-2.325 c -0.55,0 -0.986,0.169 -1.307,0.508 -0.323,0.338 -0.483,0.813 -0.483,1.424 0,0.632 0.162,1.123 0.488,1.472 0.326,0.349 0.747,0.524 1.267,0.524 0.501,0 0.913,-0.171 1.231,-0.513 0.318,-0.342 0.478,-0.823 0.478,-1.444 0,-0.038 -10e-4,-0.094 -0.004,-0.169 l -2.803,0 c 0.024,-0.414 0.14,-0.73 0.351,-0.949 0.21,-0.219 0.471,-0.329 0.785,-0.329 0.233,0 0.433,0.061 0.598,0.184 0.165,0.122 0.296,0.318 0.393,0.587"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2454-5"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 711.07986,420.17384 0.45219,0 0,3.68263 -0.45219,0 0,-3.68263 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2456-9"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <path
+       d="m 712.23547,421.1889 0.4522,0 0,2.66757 -0.4522,0 0,-2.66757 z m 0,-1.01506 0.4522,0 0,0.5196 -0.4522,0 0,-0.5196 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2458-8"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2460-2"
+       transform="matrix(0.70983609,0,0,-0.70983609,714.36265,423.45217)"
+       style="fill:#4d4d4d"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="m 0,0 0.092,-0.562 c -0.179,-0.039 -0.34,-0.057 -0.482,-0.057 -0.231,0 -0.41,0.036 -0.537,0.11 -0.128,0.072 -0.218,0.169 -0.269,0.288 -0.052,0.119 -0.078,0.37 -0.078,0.752 l 0,2.162 -0.467,0 0,0.495 0.467,0 0,0.931 0.633,0.382 0,-1.313 0.641,0 0,-0.495 -0.641,0 0,-2.197 c 0,-0.182 0.012,-0.299 0.034,-0.35 0.022,-0.053 0.059,-0.094 0.109,-0.125 0.051,-0.03 0.123,-0.045 0.218,-0.045 0.072,0 0.164,0.007 0.28,0.024"
+         style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2462-4"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       d="m 714.93285,423.34184 0.51534,0 0,0.51534 -0.51534,0 0,-0.51534 z"
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path2464-0"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g2466-6"
+       transform="matrix(0.70983609,0,0,-0.70983609,562.82785,419.71168)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         d="M 0,0 -2.165,2.165 -5.407,-1.078 -8.649,2.165 -10.813,0 l 3.241,-3.242 -3.241,-3.242 2.164,-2.164 3.242,3.242 3.242,-3.242 L 0,-6.484 -3.243,-3.242 0,0 z"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path2468-4"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       style="fill:#e6e6e6;fill-opacity:1;stroke:#cccccc;stroke-width:1.30957341;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 548.95325,526.30778 0,-9.16701 80.86615,0 80.86616,0 0,9.16701 0,9.16702 -80.86616,0 -80.86615,0 0,-9.16702 z"
+       id="path13894"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <path
+       style="fill:#e6e6e6;fill-opacity:1;stroke:#cccccc;stroke-width:1.30957341;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 548.95325,566.57716 0,-8.83962 80.86615,0 80.86616,0 0,8.83962 0,8.83962 -80.86616,0 -80.86615,0 0,-8.83962 z"
+       id="path13896"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <path
+       d="m 128.6056,475.80927 162.20374,0 0,-18.66125 -162.20374,0 0,18.66125 z m 162.56249,0.49375 -162.91998,0 0,-19.65 162.91998,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="182.52208"
+       y="448.77039"
+       id="text10522"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524"
+         x="182.52208"
+         y="448.77039">ACCESS POINT NAME</tspan></text>
+    <path
+       d="m 128.6056,535.80925 162.20374,0 0,-18.66125 -162.20374,0 0,18.66125 z m 162.56249,0.49375 -162.91998,0 0,-19.65 162.91998,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="129.64122"
+       y="508.77039"
+       id="text10522-9-1"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2"
+         x="129.64122"
+         y="508.77039">ACCESS POINT PASSWORD</tspan></text>
+    <path
+       d="m 128.6056,575.80924 162.20374,0 0,-18.66125 -162.20374,0 0,18.66125 z m 162.56249,0.49375 -162.91998,0 0,-19.65 162.91998,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-3"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="129.15782"
+       y="548.77039"
+       id="text10522-9-1-1"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-7"
+         x="129.15782"
+         y="548.77039">CONFIRM PASSWORD</tspan></text>
+    <path
+       d="m 128.6056,635.80924 162.20374,0 0,-18.66125 -162.20374,0 0,18.66125 z m 162.56249,0.49375 -162.91998,0 0,-19.65 162.91998,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-0"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="129.74864"
+       y="608.77039"
+       id="text10522-9-1-5"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-5"
+         x="129.74864"
+         y="608.77039">TRAINER PASSWORD</tspan></text>
+    <path
+       d="m 128.6056,675.80927 162.20374,0 0,-18.6613 -162.20374,0 0,18.6613 z m 162.56249,0.4937 -162.91998,0 0,-19.65 162.91998,0 0,19.65 z"
+       style="fill:#262423;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path1646-6-5-3-1"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="129.15782"
+       y="648.77039"
+       id="text10522-9-1-1-0"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         id="tspan10524-4-2-7-0"
+         x="129.15782"
+         y="648.77039">CONFIRM PASSWORD</tspan></text>
+    <g
+       id="g13121"
+       transform="translate(-198.10799,-328.89723)"
+       inkscape:export-filename="/home/s2e/work/projects/co-pilot/UI/config.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <g
+         transform="matrix(1.25,0,0,-1.25,406.41046,1052.8056)"
+         id="g3340">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3342"
+           style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c 0,-0.501 -0.407,-0.908 -0.908,-0.908 l -59.935,0 c -0.501,0 -0.908,0.407 -0.908,0.908 l 0,16.346 c 0,0.501 0.407,0.908 0.908,0.908 l 59.935,0 C -0.407,17.254 0,16.847 0,16.346 L 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,357.18309,1043.8031)"
+         id="g3344">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3346"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,0 0.86,-0.217 C 0.68,-0.924 0.355,-1.462 -0.113,-1.834 -0.582,-2.205 -1.155,-2.39 -1.831,-2.39 c -0.701,0 -1.271,0.143 -1.709,0.429 -0.44,0.284 -0.773,0.697 -1.002,1.238 -0.23,0.541 -0.344,1.122 -0.344,1.743 0,0.676 0.129,1.267 0.388,1.772 0.258,0.503 0.626,0.887 1.103,1.147 0.478,0.263 1.003,0.393 1.577,0.393 0.65,0 1.197,-0.165 1.641,-0.497 C 0.266,3.505 0.575,3.039 0.75,2.439 l -0.848,-0.2 C -0.249,2.712 -0.467,3.057 -0.754,3.272 -1.04,3.488 -1.401,3.596 -1.836,3.596 -2.335,3.596 -2.752,3.477 -3.088,3.237 -3.424,2.998 -3.66,2.676 -3.795,2.272 -3.931,1.87 -4,1.453 -4,1.024 c 0,-0.552 0.081,-1.035 0.242,-1.448 0.161,-0.411 0.412,-0.72 0.752,-0.924 0.339,-0.204 0.707,-0.306 1.104,-0.306 0.482,0 0.889,0.139 1.224,0.417 0.334,0.278 0.56,0.69 0.678,1.237" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,363.21346,1042.578)"
+         id="g3348">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3350"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c -0.29,-0.118 -0.725,-0.219 -1.304,-0.302 -0.328,-0.047 -0.56,-0.1 -0.696,-0.159 -0.135,-0.06 -0.241,-0.146 -0.314,-0.26 -0.074,-0.113 -0.111,-0.239 -0.111,-0.379 0,-0.212 0.08,-0.39 0.241,-0.532 0.161,-0.142 0.397,-0.213 0.707,-0.213 0.308,0 0.581,0.068 0.821,0.201 0.239,0.135 0.415,0.32 0.528,0.553 C -0.042,-0.911 0,-0.645 0,-0.293 L 0,0 z m 0.066,-1.783 c -0.295,-0.251 -0.579,-0.428 -0.853,-0.532 -0.274,-0.103 -0.567,-0.155 -0.88,-0.155 -0.517,0 -0.916,0.126 -1.193,0.38 -0.278,0.252 -0.417,0.575 -0.417,0.968 0,0.23 0.052,0.442 0.158,0.631 0.105,0.192 0.242,0.345 0.411,0.46 0.171,0.115 0.362,0.202 0.575,0.261 0.157,0.042 0.393,0.082 0.71,0.12 0.645,0.077 1.119,0.169 1.423,0.275 0.003,0.109 0.004,0.179 0.004,0.208 0,0.326 -0.075,0.555 -0.226,0.688 -0.204,0.18 -0.507,0.27 -0.909,0.27 -0.375,0 -0.652,-0.065 -0.831,-0.198 C -2.141,1.462 -2.273,1.23 -2.359,0.896 l -0.78,0.106 c 0.071,0.334 0.188,0.604 0.35,0.81 0.163,0.205 0.397,0.363 0.705,0.473 0.308,0.112 0.664,0.167 1.069,0.167 0.401,0 0.728,-0.047 0.979,-0.142 C 0.215,2.215 0.401,2.096 0.519,1.954 0.637,1.81 0.72,1.629 0.767,1.41 0.794,1.274 0.807,1.028 0.807,0.674 l 0,-1.065 c 0,-0.742 0.017,-1.211 0.05,-1.407 0.035,-0.197 0.102,-0.386 0.203,-0.566 l -0.834,0 c -0.082,0.166 -0.136,0.36 -0.16,0.581" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,365.76834,1045.5987)"
+         id="g3352">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3354"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0,4.709 0.719,0 0,-0.669 C 1.064,4.557 1.563,4.815 2.217,4.815 2.501,4.815 2.762,4.764 3,4.663 3.238,4.56 3.416,4.427 3.534,4.261 3.652,4.096 3.735,3.899 3.783,3.671 3.812,3.523 3.827,3.266 3.827,2.896 l 0,-2.896 -0.798,0 0,2.865 C 3.029,3.19 2.998,3.433 2.936,3.594 2.874,3.755 2.764,3.884 2.605,3.98 2.447,4.076 2.262,4.124 2.049,4.124 1.709,4.124 1.416,4.016 1.168,3.8 0.922,3.584 0.798,3.175 0.798,2.572 L 0.798,0 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,375.92271,1043.3756)"
+         id="g3356">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3358"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0.785,-0.102 c -0.086,-0.541 -0.306,-0.965 -0.659,-1.27 -0.353,-0.307 -0.787,-0.46 -1.301,-0.46 -0.645,0 -1.163,0.212 -1.554,0.632 -0.392,0.422 -0.588,1.025 -0.588,1.812 0,0.508 0.085,0.953 0.253,1.334 0.168,0.382 0.425,0.667 0.769,0.859 0.345,0.19 0.719,0.285 1.124,0.285 0.512,0 0.93,-0.129 1.255,-0.388 C 0.41,2.444 0.618,2.077 0.709,1.601 L -0.066,1.481 C -0.14,1.797 -0.271,2.035 -0.459,2.195 -0.646,2.354 -0.874,2.434 -1.14,2.434 -1.542,2.434 -1.869,2.291 -2.12,2.001 -2.371,1.714 -2.497,1.257 -2.497,0.634 c 0,-0.632 0.122,-1.092 0.364,-1.379 0.242,-0.286 0.559,-0.43 0.949,-0.43 0.313,0 0.575,0.096 0.785,0.288 C -0.189,-0.694 -0.056,-0.399 0,0" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,378.51121,1042.0231)"
+         id="g3360">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3362"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,0 2.629,0 C 2.594,0.396 2.494,0.693 2.328,0.891 2.073,1.199 1.744,1.352 1.339,1.352 0.973,1.352 0.664,1.23 0.414,0.984 0.165,0.739 0.026,0.411 0,0 M 2.621,-1.291 3.445,-1.393 C 3.315,-1.874 3.074,-2.248 2.722,-2.514 2.37,-2.78 1.921,-2.914 1.375,-2.914 c -0.689,0 -1.236,0.213 -1.639,0.637 -0.404,0.424 -0.605,1.019 -0.605,1.785 0,0.792 0.204,1.407 0.612,1.844 C 0.15,1.79 0.68,2.008 1.33,2.008 1.96,2.008 2.474,1.794 2.873,1.366 3.272,0.937 3.472,0.334 3.472,-0.443 3.472,-0.491 3.47,-0.562 3.467,-0.656 l -3.511,0 c 0.029,-0.517 0.175,-0.914 0.439,-1.189 0.263,-0.275 0.591,-0.412 0.984,-0.412 0.292,0 0.542,0.077 0.749,0.231 0.207,0.153 0.371,0.399 0.493,0.735" />
+      </g>
+      <path
+         inkscape:connector-curvature="0"
+         id="path3364"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="m 384.04821,1038.5268 0.9975,0 0,8.125 -0.9975,0 0,-8.125 z" />
+      <g
+         transform="matrix(1.25,0,0,-1.25,486.41046,1052.8056)"
+         id="g3166">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3168"
+           style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c 0,-0.501 -0.407,-0.908 -0.908,-0.908 l -59.935,0 c -0.501,0 -0.908,0.407 -0.908,0.908 l 0,16.346 c 0,0.501 0.407,0.908 0.908,0.908 l 59.935,0 C -0.407,17.254 0,16.847 0,16.346 L 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,430.88559,1044.0418)"
+         id="g3170">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3172"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,0 0.812,0.071 C 0.85,-0.254 0.939,-0.521 1.08,-0.73 c 0.14,-0.207 0.358,-0.376 0.654,-0.505 0.295,-0.128 0.628,-0.193 0.997,-0.193 0.329,0 0.619,0.049 0.87,0.147 0.251,0.097 0.438,0.231 0.56,0.4 0.123,0.171 0.185,0.356 0.185,0.557 0,0.204 -0.06,0.383 -0.178,0.534 C 4.05,0.363 3.855,0.49 3.583,0.594 3.408,0.663 3.022,0.768 2.426,0.911 1.829,1.054 1.41,1.19 1.171,1.317 0.86,1.479 0.629,1.681 0.477,1.922 0.325,2.163 0.249,2.433 0.249,2.731 c 0,0.329 0.092,0.635 0.279,0.92 0.186,0.286 0.458,0.502 0.816,0.65 0.357,0.148 0.755,0.222 1.192,0.222 0.482,0 0.907,-0.077 1.276,-0.233 C 4.179,4.135 4.462,3.906 4.66,3.605 4.858,3.303 4.964,2.962 4.979,2.581 L 4.155,2.519 C 4.11,2.929 3.96,3.24 3.705,3.45 3.449,3.66 3.071,3.765 2.572,3.765 2.051,3.765 1.673,3.669 1.435,3.479 1.196,3.288 1.078,3.058 1.078,2.789 1.078,2.556 1.162,2.363 1.33,2.212 1.496,2.062 1.928,1.908 2.627,1.75 3.327,1.591 3.806,1.453 4.066,1.334 4.445,1.16 4.724,0.939 4.904,0.671 5.084,0.404 5.175,0.096 5.175,-0.253 5.175,-0.599 5.075,-0.925 4.877,-1.23 4.68,-1.537 4.395,-1.774 4.024,-1.945 3.653,-2.114 3.235,-2.199 2.771,-2.199 2.184,-2.199 1.69,-2.113 1.293,-1.942 0.895,-1.771 0.583,-1.513 0.356,-1.168 0.131,-0.824 0.012,-0.435 0,0" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,442.55296,1045.4662)"
+         id="g3174">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3176"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0,0.691 c -0.366,-0.531 -0.865,-0.797 -1.495,-0.797 -0.277,0 -0.537,0.053 -0.778,0.159 -0.24,0.107 -0.419,0.24 -0.536,0.401 -0.117,0.161 -0.199,0.359 -0.246,0.592 -0.033,0.157 -0.049,0.406 -0.049,0.746 l 0,2.917 0.798,0 0,-2.612 c 0,-0.416 0.016,-0.698 0.049,-0.842 0.05,-0.211 0.157,-0.376 0.319,-0.494 0.163,-0.121 0.364,-0.18 0.603,-0.18 0.24,0 0.464,0.061 0.674,0.183 0.21,0.124 0.358,0.29 0.445,0.502 0.088,0.212 0.132,0.518 0.132,0.92 l 0,2.523 0.798,0 L 0.714,0 0,0 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,445.91734,1043.5987)"
+         id="g3178">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3180"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 c 0,-0.564 0.077,-0.973 0.23,-1.224 0.251,-0.41 0.592,-0.616 1.02,-0.616 0.349,0 0.65,0.152 0.905,0.454 0.254,0.303 0.381,0.755 0.381,1.355 0,0.615 -0.121,1.069 -0.366,1.362 C 1.927,1.623 1.632,1.77 1.286,1.77 0.937,1.77 0.636,1.618 0.381,1.315 0.127,1.012 0,0.574 0,0 m 0.009,-2.39 -0.741,0 0,6.501 0.798,0 0,-2.319 C 0.403,2.215 0.833,2.426 1.357,2.426 1.647,2.426 1.921,2.367 2.179,2.25 2.438,2.134 2.65,1.97 2.817,1.759 2.985,1.547 3.115,1.292 3.21,0.994 3.305,0.695 3.352,0.375 3.352,0.036 c 0,-0.807 -0.2,-1.431 -0.599,-1.871 -0.399,-0.441 -0.878,-0.661 -1.436,-0.661 -0.556,0 -0.992,0.232 -1.308,0.696 l 0,-0.59 z" />
+      </g>
+      <g
+         transform="matrix(1.25,0,0,-1.25,451.32134,1045.5987)"
+         id="g3182">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3184"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0,4.709 0.714,0 0,-0.661 C 0.862,4.279 1.058,4.464 1.304,4.604 1.549,4.745 1.829,4.815 2.142,4.815 2.49,4.815 2.776,4.743 3,4.598 3.223,4.454 3.38,4.25 3.472,3.991 3.844,4.541 4.33,4.815 4.926,4.815 5.394,4.815 5.753,4.686 6.003,4.427 6.254,4.169 6.38,3.771 6.38,3.232 L 6.38,0 5.587,0 l 0,2.966 C 5.587,3.286 5.561,3.515 5.51,3.655 5.458,3.796 5.363,3.909 5.228,3.995 5.092,4.081 4.933,4.124 4.749,4.124 4.418,4.124 4.143,4.014 3.924,3.794 3.705,3.573 3.596,3.221 3.596,2.736 l 0,-2.736 -0.798,0 0,3.06 C 2.798,3.414 2.733,3.68 2.603,3.857 2.472,4.035 2.259,4.124 1.964,4.124 1.74,4.124 1.531,4.064 1.342,3.946 1.15,3.828 1.013,3.655 0.927,3.427 0.841,3.2 0.798,2.872 0.798,2.443 L 0.798,0 0,0 z" />
+      </g>
+      <path
+         inkscape:connector-curvature="0"
+         id="path3186"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="m 460.78196,1040.7655 0.9975,0 0,5.8863 -0.9975,0 0,-5.8863 z m 0,-2.2387 0.9975,0 0,1.1475 -0.9975,0 0,-1.1475 z" />
+      <g
+         transform="matrix(1.25,0,0,-1.25,465.47721,1045.6293)"
+         id="g3188">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3190"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 0,0 0.115,-0.705 c -0.224,-0.047 -0.426,-0.071 -0.603,-0.071 -0.29,0 -0.514,0.046 -0.674,0.137 -0.159,0.092 -0.272,0.212 -0.337,0.361 -0.064,0.15 -0.097,0.464 -0.097,0.943 l 0,2.71 -0.586,0 0,0.62 0.586,0 0,1.166 0.793,0.479 0,-1.645 0.803,0 0,-0.62 -0.803,0 0,-2.754 c 0,-0.228 0.014,-0.374 0.042,-0.439 0.029,-0.065 0.074,-0.118 0.138,-0.156 0.063,-0.038 0.155,-0.057 0.272,-0.057 0.089,0 0.206,0.01 0.351,0.031" />
+      </g>
+    </g>
+  </g>
+</svg>
