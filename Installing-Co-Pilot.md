@@ -13,19 +13,16 @@ Co-Pilot is installed on an ODROID-U3 (current testing device) in __________ ste
 6. Turn on your ODROID-U3.
 
 7. On your personal computer, download the "co-pilot-ansible" repository using git.
-
 ```
 git clone --recursive https://github.com/OpenInternet/co-pilot-ansible.git
 ```
 
 8. On your personal computer, install ansible.
-
 ```
 sudo apt-get install ansible
 ```
 
 9. On your personal computer, run the co-pilot-ansible installation script.
-
 ```
 cd co-pilot-ansible
 ./setup-co-pilot
