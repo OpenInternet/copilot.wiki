@@ -1,8 +1,14 @@
-Co-Pilot is installed on an ODROID-U3 (current testing device) in the following way.
+## Co-Pilot installation on an ODROID-U3 (current testing device)
+
+
+Installation is currently only working on a ODROID-U3 device. 
+### Installing the underlying system.
 
 * Download a [pre-built Kali-Linux ARM build](https://www.kali.org/downloads/) for your device or build your own Kali-Linux image using the [Kali-Arm Build scripts](https://github.com/offensive-security/kali-arm-build-scripts) on a existing Kali device.
 
 * [Load your Kali-Linux image onto an SD-card.](http://odroid.us/mediawiki/index.php?title=Step-by-step_Ubuntu_SD_Card_Setup) and plug it into your ODROID-U3.
+
+### Installing and Configuring the Co-Pilot system
 
 * On your personal computer, start [sharing your wireless internet connection over your ethernet connection](https://help.ubuntu.com/community/Internet/ConnectionSharing).
 
