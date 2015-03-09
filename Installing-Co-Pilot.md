@@ -1,4 +1,4 @@
-Co-Pilot is installed on an ODROID-U3 (current testing device) in __________ steps.
+Co-Pilot is installed on an ODROID-U3 (current testing device) in the following way.
 
 * Download a [pre-built Kali-Linux ARM build](https://www.kali.org/downloads/) for your device or build your own Kali-Linux image using the [Kali-Arm Build scripts](https://github.com/offensive-security/kali-arm-build-scripts) on a existing Kali device.
 
