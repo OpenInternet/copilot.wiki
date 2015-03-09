@@ -25,18 +25,18 @@ environments.
 
 ### High level overview of the results.
 
-### Trainer Interface Features 
+#### Trainer Interface Features 
  
 * Quick & Easy Setup Interface 
 * Censorship Profile Sharing 
 
-### Censorship  Features 
+#### Censorship  Features 
 
 * Configurable to a variety of different environments 
 * Domain name system (DNS) filtering and redirection 
 * Uniform Resource Locator filtering 
 
-### Hardware Considerations 
+#### Hardware Considerations 
 
 * Open‐Source 
 * Sub 100$ device 
