@@ -1,7 +1,9 @@
 ## Co-Pilot installation on an ODROID-U3 (current testing device)
 
+Co-Pilot is still in its **ALPHA stages**. Installation does not create a working device.
 
 Installation is currently only working on a ODROID-U3 device. 
+
 ### Installing the underlying system.
 
 * Download a [pre-built Kali-Linux ARM build](https://www.kali.org/downloads/) for your device or build your own Kali-Linux image using the [Kali-Arm Build scripts](https://github.com/offensive-security/kali-arm-build-scripts) on a existing Kali device.
