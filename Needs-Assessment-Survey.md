@@ -1,6 +1,6 @@
 ### Introduction 
 
-The  Co‐Pilot team conducted an initial needs assessment to ensure the prototype addresses the core issues  digital security trainers face in the field. The survey was sent to 30 members of the digital security  training community and 20 responses were received. **[The full text of the needs assessment survey can be downloaded here.]((https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)**
+The  Co‐Pilot team conducted an initial needs assessment to ensure the prototype addresses the core issues  digital security trainers face in the field. The survey was sent to 30 members of the digital security  training community and 20 responses were received. **[The full text of the needs assessment survey can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)**
  
 The main goals of the survey were two‐fold: 
   1. to better understand the current environment trainers work in with their participants; 
