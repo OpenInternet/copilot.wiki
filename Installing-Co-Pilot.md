@@ -28,4 +28,4 @@ cd co-pilot-ansible
 ./setup-co-pilot
 ```
 
-*. Once this has completed, restart the ODROID-U3.
+* Once this has completed, restart the ODROID-U3.
