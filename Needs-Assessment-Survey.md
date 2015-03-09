@@ -1,102 +1,45 @@
-<<insert needs assessment survey questions here>>
+### Introduction 
 
-# *DRAFT SURVEY*
+The  Co‐Pilot team conducted an initial needs assessment to ensure the prototype addresses the core issues  digital security trainers face in the field. The survey was sent to 30 members of the digital security  training community and 20 responses were received. 
+ 
+The main goals of the survey were two‐fold: 
+  1. to better understand the current environment trainers work in with their participants; 
+  2. to collect and receive feedback from trainers regarding what they would like to see in a training aid such as Co‐Pilot. 
+ 
+The  feedback  collected from the training community  will directly  impact  the  design  and creation of  the Co‐Pilot. The initial questions in the survey not only provided background information for the Co‐Pilot project, but also gave the developer valuable information in the back‐end infrastructure design.  The information also provided an overview of the current training environment and highlighted specific issues trainers face in the field. 
 
-Output: understand the basics of the narrative trainers want to tell with their censorship
+### Overview of Main Findings	
+ 
+The trainers who completed the survey had a variety of important features for Co‐Pilot, but two 
+themes stood out.  Co‐Pilot must be.... 
+ 
+#### Easy to setup and use. 
 
+When asked what would cause a trainer to use, or not use a tool like co‐pilot the 
+majority wrote that "ease of setup and use" was critical. 
+ 
+#### Configurable to a variety of different environments. 
 
-## Basic questions about trainings:
+Trainers want to be able to create,  and switch between, custom censorship 
+environments. 
 
-1. How many people do you normally have in the classroom for a hands-on training? 
-  * [ ]  What is the ideal number people in these types of trainings?
+### High level overview of the results.
 
-2. What tools do you train on?
-are there tools that you train on 
+### Trainer Interface Features 
+ 
+* Quick & Easy Setup Interface 
+* Censorship Profile Sharing 
 
-3. how long does it take to train on this tool from start to finish?
+### Censorship  Features 
 
-4. do you do hands-on training of tools you teach (y/n)
-  * [ ]  if yes, which tools?
-  * [ ]  if yes, how long do you spend on hands-on training?
+* Configurable to a variety of different environments 
+* Domain name system (DNS) filtering and redirection 
+* Uniform Resource Locator filtering 
 
-5. how do you provide tools to trainees?
-  - cd-roms
-  - usbs
-  - cloud service
-  - capture portal
+### Hardware Considerations 
 
-6. which of these circumvention threats do you most often use in your training in order to demonstrate and get point across (how do you explain it)
-
-example: if you can’t use facebook, then use X tool (e.g.: skype blocking, website - facebook, service - https, common vpn traffic; keyword blocking, advanced DPI detection of encrypted tunnels (VPN/Tor)
-
-(follow up interviews --- document their explanations further)
-
-7. Do you feel you are able to articulate the importance of circumvention tools in your trainings at a level where your trainees are able to ?
-
-8. What are the challenges to expressing the importance of these circumvention tools?
-
-9. How long do you spend on explaining the concept of circumvention?
-
-
-## Post-training follow-up questions:
-
-10. Do you assess the confidence of a trainee in using a tool after a training?
-  * [ ]  If so: How do you assess the confidence of a trainee in using a tool after a training? (Surveys? hidden services?)
-
-11. Do you know if trainees can successfully use the tool after a training?
-  * [ ]  If so: How do you know if trainees can successfully use the tool after a training?
-
-12. Do you assess if trainees can identify when they need to use circumvention tools.
-  * [ ]  If so: How do you assess if trainees can identify when they need to use circumvention tools.
-
-## Copilot specific:
-
-Intro to copilot [HERE]
-
-13. Would you consider using a tool like this to assess trainee’s ability to use a tool. (surveys behind firewall, surveys on hidden services)
-  * [ ]  If not, why not? 
-  * [ ]  If so, what would be the most important feature that you would need to use a tool in this manner.
-
-14. What would prevent you from using an environment like this for your trainings?
-
-15. What tools would benefit the most from an environment like this?
-
-16. Would you consider using a tool like this to increase participants understanding of a topic. (throttling, dns redirection, https blocking, application blocking/throttling)
-* [ ]  If not, why not? 
-* [ ]  If so, what would be the most important feature that you would need to use a tool in this manner.
-
-17. What would prevent you from using an environment like this for your trainings?
-
-18. What topics would benefit the most from an environment like this?
-
-19. Would you consider using a tool like this to provide a hands on training environment for using specific tools. (Blocking specific sites locally to allow users to experience success circumventing censorship with tools such as Tor)
-  * [ ]  If not, why not? 
-  * [ ]  If so, what would be the most important feature that you would need to use a tool in this manner.
-
-20. What would prevent you from using an environment like this for your trainings?
-
-21. What tools would benefit the most from an environment like this?
-
-22. Of all the trainings you do, where could you see a tool like this being the most valuable?
-[Example: “It would be most valuable with US-based journalists who do not see censorship as an issue whatsoever” or “It would be the most valuable when training on how to distinguish censorship from connectivity issues.”]
-
-
-23. What tools do you usually train on:
-
-  - Keepass 2/KeepassX
-  - AV (Avast, Avira)
-  - miniLock
-  - TrueCrypt 7.1.a 
-  - VPNs (Hotspot shield, Riseup)
-  - Tor
-  - PGP
-  - Adium
-  - Pidgin OTR 
-  - Cryptocat
-  - ChatSecure
-  - Ostel
-  - Red Phone
-  - Signal
-  - VPNs for Phone
-  - Orbot
-  - Orweb
+* Open‐Source 
+* Sub 100$ device 
+* Not Suspicious Looking 
+* Pocket Sized 
+* Light Weight
