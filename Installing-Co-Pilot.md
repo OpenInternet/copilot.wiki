@@ -14,10 +14,11 @@ Installation is currently only working on a ODROID-U3 device.
 
 ### Installing and Configuring the Co-Pilot system
 
-* On your personal computer, install ansible.
+* On your personal computer, install ansible and sshpass
 
 ```
-sudo apt-get install ansible
+sudo apt-get install ansible 
+sudo apt-get install sshpass
 ```
 
 * On your personal computer, start [sharing your wireless internet connection over your ethernet connection](https://help.ubuntu.com/community/Internet/ConnectionSharing).
