@@ -10,6 +10,8 @@ Installation is currently only working on a ODROID-U3 device.
 
 * [Load your Kali-Linux image onto an SD-card.](http://odroid.us/mediawiki/index.php?title=Step-by-step_Ubuntu_SD_Card_Setup) and plug it into your ODROID-U3.
 
+* [Enable SSH on your Co-Pilot Device.](http://www.drchaos.com/enable-ssh-on-kali-linux/)
+
 ### Installing and Configuring the Co-Pilot system
 
 * On your personal computer, start [sharing your wireless internet connection over your ethernet connection](https://help.ubuntu.com/community/Internet/ConnectionSharing).
