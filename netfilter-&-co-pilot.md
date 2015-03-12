@@ -4,10 +4,9 @@ NOTE: when a term is defined using the co-pilot [glossary](https://github.com/Op
 
 All Co-Pilot rules with the same *Target* will be contained in a netfilter [user defined chain.](http://www.netfilter.org/documentation/HOWTO//packet-filtering-HOWTO-7.html#ss7.4) When a packet matches a [rule](http://www.netfilter.org/documentation/HOWTO//packet-filtering-HOWTO-7.html#ss7.2) whose *target* is a user-defined chain, the packet begins traversing the rules in that user-defined chain.
 
-If a chain doesn't decide the fate of the packet, then once traversal on that chain has finished, traversal resumes on the next rule in the current chain. This means that the first rule that blocks, discards, or forwards a packet on will be carried out without concern for any later rules. The Co-pilot interface must make sure that the interface provides a logical way to prevent incompatible rule sets that may cause inconsistent behavior. 
-
 ![All possible IP tables paths](https://raw.github.com/wiki/openinternet/co-pilot/images/all_possible_iptables_paths.png)
 
+If a chain doesn't decide the fate of the packet, then once traversal on that chain has finished, traversal resumes on the next rule in the current chain. This means that the first rule that blocks, discards, or forwards a packet on will be carried out without concern for any later rules. The Co-pilot interface must make sure that the interface provides a logical way to prevent incompatible rule sets that may cause inconsistent behavior. 
 
 
 ### Using Ip-Tables
