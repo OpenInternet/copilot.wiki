@@ -10,12 +10,17 @@ Installation is currently only working on a ODROID-U3 device.
 
 * [Load your Kali-Linux image onto an SD-card.](http://odroid.us/mediawiki/index.php?title=Step-by-step_Ubuntu_SD_Card_Setup) and plug it into your ODROID-U3.
 
-* Enable password only login on your Co-Pilot Device.
+* Enable password only SSH access to your Co-Pilot Device.
 
 ```
+#Install the ssh server
 apt-get install openssh-server
+# Make ssh survive reboots
+# remove run levels for SSH
 update-rc.d -f ssh remove
+# load the default SSH run level
 update-rc.d -f ssh defaults
+# Add password only ssh login to your device
 echo "PasswordAuthentication yes" >> /etc/ssh/sshd_config
 ```
 
