@@ -6,6 +6,9 @@ All Co-Pilot rules with the same *Target* will be contained in a netfilter [user
 
 If a chain doesn't decide the fate of the packet, then once traversal on that chain has finished, traversal resumes on the next rule in the current chain. This means that the first rule that blocks, discards, or forwards a packet on will be carried out without concern for any later rules. The Co-pilot interface must make sure that the interface provides a logical way to prevent incompatible rule sets that may cause inconsistent behavior. 
 
+![All possible IP tables paths](https://raw.github.com/wiki/openinternet/co-pilot/images/all_possible_iptables_paths.png)
+
+
 
 ### Using Ip-Tables
 
@@ -13,18 +16,21 @@ If a chain doesn't decide the fate of the packet, then once traversal on that ch
 
 iptables-save and iptables-restore are used to save and restore rule-sets to a specific ip-tables file-format. One reason for using the iptables-save and iptables-restore commands is that they speed up the loading and saving of larger rule-sets considerably. As co-pilot rule sets grow in size to [accommodate regional censoship profiles](https://github.com/OpenInternet/co-pilot/issues/10) using these code bases as the saving and loading mechanisms will become more and more important.
 
-#### Using Ip-Tables Chains
+#### URL based blocking
 
-#### Technical Requirements translated to ip tables Rules:
+![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/url_block_basic.png)
 
-* URL based blocking / throttling
+#### DNS based blocking (with blockpages)
 
+![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/blockpages.png)
 
+#### HTTPS based blocking
 
-* DNS based blocking / throttling
-* HTTPS based blocking / throttling
-* DNS redirection
-* Application based blocking / throttling
+![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/http_block_basic.png)
+
+#### DNS redirection
+
+#### Application based blocking
 
 
 
