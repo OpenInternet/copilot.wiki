@@ -1,3 +1,5 @@
+### CANCELED:iptables work has been canceled in favor of [more sustainable solutions](https://github.com/OpenInternet/co-pilot/issues/30)
+
 #### Co-Pilot to Netfilter Translation: 
 
 NOTE: when a term is defined using the co-pilot [glossary](https://github.com/OpenInternet/co-pilot/wiki/Glossary) it is italicized below.If it is a netfilter/iptables usage of the term it will not be italicized.
