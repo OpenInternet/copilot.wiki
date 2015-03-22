@@ -61,35 +61,11 @@ No censorship at all. This will be used for all traffic not selected for some ki
 ### Access Point
 
 The co-pilot needs to be easy for many trainees to use. As such, we have decided that the co-pilot should put out a wireless access point for students to connect to.
-
-
-
-## Networking Back-end Proposed Implementation
-
-The networking back-end consists of the following components.
-
-### [nDPI](http://www.ntop.org/products/ndpi/):
-
-The open source deep packet inspection (DPI) standard used to be OpenDPI. Sadly, that project was [discontinued]((http://lastsummer.de/bye-bye-opendpi/). Luckily, since then another project has taken its place. [nDPI](http://www.ntop.org/products/ndpi/) is a open-source deep packet inspection library that identifies a wide range of protocols (including Tor, Skype, IPSEC, SSL, SSH, OpenVPN, FaceBook, Twitter, DropBox, Gmail, YouTube, NetFlix, IRC, World of Warcraft, etc, etc, etc.) This library will act as our core DPI implementation.
-
-### [netfilter](http://www.netfilter.org/)
-
-Netfilter is the core packet-filtering framework inside of linux. It is a set of kernal level software that controls network monitoring, filtering, and mangling. Netfilter also has a plug-in system which allows for greater network manipulation than the default settings. There currently exists a [nDPI netfilter extension](https://github.com/lefoyer/ndpi-netfilter) that we will be using to add DPI capabilities into the co-pilot networking stack. Within the core netfilter library are a majority (if not all) the possible "Responses" that we aim to create (throttling, blocking, spoofing, etc.)
-
-### [iptables](http://www.netfilter.org/projects/iptables/index.html)
-
-Contained within netfilter is the [iptables](http://www.netfilter.org/projects/iptables/index.html) user-space firewall and packet filtering command line program. This tool allows /easy/ configurations of packet filtering rulesets. This tool provides us with a configuration tool that is /understood/ by network administrators everywhere. This well known configuration interface will allow for outside developers, administrators, IT people, and curious techies to quickly add to the project without having to learn a new software stack.
  
 ## [Wireless Access Point Implementation](https://github.com/OpenInternet/co-pilot/issues/15)
 
-The co-pilot needs to be easy for many trainees to use. As such, we have decided that the co-pilot should put out a wireless access point for students to connect to.
+The access point was initialized and made configurable through the use of the [create_ap](https://github.com/OpenInternet/create_ap) program. The access point is initially started using an [init script.](https://github.com/OpenInternet/co-pilot_installation/blob/706644a1c258f10289e0756a0521203b998389de/templates/create_ap.init) When this init script runs it [looks for a configuration file](https://github.com/OpenInternet/co-pilot_installation/blob/706644a1c258f10289e0756a0521203b998389de/templates/create_ap.init#L35-L39), if that file exists it will run the command from that file. Co-pilot [creates this configuration file](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/models.py#L104-L111) and restarts create_ap when it changes the ap settings.
 
-## Front-End Implementation
+### Configuration Interface
 
-### [ntopng](http://www.ntop.org/products/ntop/)
-
-ntopng is a network traffic interface that shows network usage. It has built in compatibility with nDPI and will allow us to easily show a variety of networking conditions.
-
-### TODO Configuration Interface
-
-We should build a simple in-house configuration interface for trainers that builds off of ntopng.
+The current user interface is being implemented using [flask](http://flask.pocoo.org/). This work is being done in the [main co-pilot respository](https://github.com/OpenInternet/co-pilot).
