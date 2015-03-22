@@ -10,13 +10,29 @@ The Co-Pilot includes the following components.
 
 The co-pilot will have a password protected administrative interface that will allow a trainer to customize the type of censorship that they are running on the device.
 
+The current user interface is being implemented using [flask](http://flask.pocoo.org/). This work is being done in the [main co-pilot respository](https://github.com/OpenInternet/co-pilot).
+
+Currently implemented user interface elements are:
+* [main menu](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/admin.py#L12-L26)
+* [login page](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/admin.py#L12-L26)
+* [Initial configuration](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L13-L28)
+* [Admin configuration](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L32-L52)
+* [new profile](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L16-L41)
+* [load profile](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L97-L103)
+* [edit profile](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L44-L70)
+* [profile applied](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L74-L88)
+
 ![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_interface.png)
 
 ### Censorship System
 
 A censorship system need to be put in to simulate a variety of censorship types.
 
-![Image of censorship system](https://raw.github.com/wiki/openinternet/co-pilot/images/censorship_system_overview.png)
+#### DNS Based Censorship
+
+In the latest co-pilot prototype DNS based blocking is provided by  running [dnschef](https://thesprawl.org/projects/dnschef/) persistantly using a [init script](https://github.com/OpenInternet/co-pilot_installation/blob/706644a1c258f10289e0756a0521203b998389de/templates/chef.conf) and then having it [check](https://github.com/OpenInternet/co-pilot_installation/blob/706644a1c258f10289e0756a0521203b998389de/templates/chef.conf#L33-L36) for a [external configuration file](https://thesprawl.org/projects/dnschef/#external-definitions-file) when restarting. This allows co-pilot to [set a dns blocking profile and then restart dnschef to initialize it.](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/models.py#L160-L174)
+
+![Image of censorship system](https://raw.github.com/wiki/openinternet/co-pilot/images/dnschef.png)
 
 #### DPI System
 
