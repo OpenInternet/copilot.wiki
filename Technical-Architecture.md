@@ -12,7 +12,7 @@ The co-pilot will have a password protected administrative interface that will a
 
 The current user interface is being implemented using [flask](http://flask.pocoo.org/). This work is being done in the [main co-pilot respository](https://github.com/OpenInternet/co-pilot).
 
-![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/AP.config.png)
+![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/ap.config.png)
 
 Currently implemented user interface elements are:
 * [main menu](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/admin.py#L12-L26)
