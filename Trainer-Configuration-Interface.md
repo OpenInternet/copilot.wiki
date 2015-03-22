@@ -1,4 +1,4 @@
-The co-pilot will have a administrative interface that will allow a trainer to customize the type of censorship that they are running on the device.
+The co-pilot will have a administrative interface that will allow a trainer to customize the type of censorship that they are running on the device. The current user interface is being implemented using [flask](http://flask.pocoo.org/). This lightweight framework will allow us to quickly modify the front end and add back-end functionality. This work is being done in the [main co-pilot respository](https://github.com/OpenInternet/co-pilot).
 
 
 ![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/trainer_config_interface.png)
