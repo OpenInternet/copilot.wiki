@@ -1,6 +1,6 @@
 ## Pages
 
-### Welcome 
+### Welcome to Co-Pilot
 
 This is the first page displayed when you connect to the local IP address in order to begin setting up Co-Pilot.
 
