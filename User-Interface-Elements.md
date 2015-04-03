@@ -2,6 +2,12 @@
 
 ### Welcome 
 
+This is the first page displayed when you connect to the local IP address in order to begin setting up Co-Pilot.
+
+Current Text:
+Welcome to Co-Pilot
+Once you have answered the following questions you will be ready to use Co-Pilot.
+
 ### Setup Trainer Password
 
 ### Access Point Name and PW Setup
