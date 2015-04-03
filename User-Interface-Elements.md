@@ -1,18 +1,18 @@
 ## Pages
 
-### Welcome Page (1)
+### Welcome 
 
-### Trainer Password Page (2)
+### Setup Trainer Password
 
-### Access Point Name and PW Setup (3)
+### Access Point Name and PW Setup
 
-### Create First Rule (4) 
+### Create First Rule
 
-### Create Profile (5)
+### Create Profile
 
-### Reset Page (6)
+### Reset Page
 
-### Login Page (7)
+### Login
 
 ### Menu
 
@@ -59,9 +59,6 @@
 
 
 [HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/admin_config.html)
-
-
-
 
 ### Log-In Page
 
