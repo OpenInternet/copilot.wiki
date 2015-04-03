@@ -1,18 +1,18 @@
 ## Pages
 
-### Initial Configuration
+### Welcome Page (1)
 
-[Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L13-L28)
+### Trainer Password Page (2)
 
+### Access Point Name and PW Setup (3)
 
-[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/initial_config.html)
+### Create First Rule (4) 
 
-### Admin Configuration
+### Create Profile (5)
 
-[Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L32-L52)
+### Reset Page (6)
 
-
-[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/admin_config.html)
+### Login Page (7)
 
 ### Menu
 
@@ -35,7 +35,6 @@
 
 ### Save Profile
 
-
 ### Currently Applied Profile
 
 [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L74-L88)
@@ -47,6 +46,22 @@
 [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L97-L103)
 
 [HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/profile_load.html)
+### Initial Configuration
+
+[Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L13-L28)
+
+
+[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/initial_config.html)
+
+### Admin Configuration
+
+[Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L32-L52)
+
+
+[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/admin_config.html)
+
+
+
 
 ### Log-In Page
 
