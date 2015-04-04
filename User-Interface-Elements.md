@@ -3,8 +3,7 @@
 ### Welcome to Co-Pilot
 
 This is the first page displayed when you connect to the local IP address in order to begin setting up Co-Pilot.
-
-Current Text:
+![](file:///C:/Users/mdeblois/Documents/Projects/GX1486-PV_Knight%20Foundation/Wire%20Frames/Wire%20Frames_01/slide_01_welcome%20to%20copilot.PNG)
 
 ### Setup Trainer Password
 
