@@ -14,7 +14,7 @@
 
 ## Create AP
 With no plugins activated
-### On Device 
+#### On Device 
 * Run ```supervisorctl status``` to check that create_ap is online
 
 #### With Client
