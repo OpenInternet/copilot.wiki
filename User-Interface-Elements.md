@@ -11,6 +11,7 @@
 * [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L13-L28)
 
 * [HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/initial_config.html)
+
 ### Login
 
 Once Co-Pilot has been set-up, this is the login interface the trainer will see once connecting to the local IP.
