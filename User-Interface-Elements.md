@@ -54,19 +54,18 @@ This page allows trainers to load previously saved profiles from their local dri
 
 The admin configuration page allows the trainer to change the access point name and password, as well as the trainer password.
 
-
 ![Image of settings](https://raw.github.com/wiki/openinternet/co-pilot/images/settings.png)
 ![Image of settings](https://raw.github.com/wiki/openinternet/co-pilot/images/settings_popup.png)
 
-[Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L32-L52)
+* [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L32-L52)
 
-[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/admin_config.html)
+* [HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/admin_config.html)
 
 ### Log-In Page
 
-[Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/admin.py#L12-L26)
+* [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/admin.py#L12-L26)
 
-[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/login.html)
+* [HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/login.html)
 
 #### Error
 
@@ -88,4 +87,4 @@ An info page that gives the current status of the co-pilot device.
 
 #### Not found (404)
 
-[HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/404.html)
+* [HTML/jinja2 Template](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/templates/404.html)
