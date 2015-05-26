@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="300"
+   height="149.36958"
+   id="svg5033"
+   version="1.1"
+   inkscape:version="0.48.5 r10040"
+   sodipodi:docname="profile_load.svg">
+  <defs
+     id="defs5035">
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16249">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16251" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16253" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16255" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16257" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16259" />
+    </filter>
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16237">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16239" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16241" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16243" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16245" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16247" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.905751"
+     inkscape:cx="198.66628"
+     inkscape:cy="42.561897"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1920"
+     inkscape:window-height="1014"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5038">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-214.31493,-285.53501)">
+    <rect
+       style="color:#000000;fill:#fafafa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect3317-74"
+       width="197.09097"
+       height="149.10704"
+       x="316.95438"
+       y="285.62177"
+       ry="2.4024217"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;filter:url(#filter16237);enable-background:accumulate"
+       id="rect3319-59"
+       width="584.31085"
+       height="346.67322"
+       x="-986.16388"
+       y="-746.237"
+       ry="8.6073484"
+       transform="matrix(0.30722604,0,0,0.30722604,628.73329,550.95642)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#eeeeef;fill-opacity:0.94117647;fill-rule:nonzero;stroke:none;stroke-width:1.97251916;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect3317-8-7"
+       width="85.205307"
+       height="149.10704"
+       x="214.31493"
+       y="285.79755"
+       ry="2.4024217"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;filter:url(#filter16249);enable-background:accumulate"
+       id="rect3319-1-14"
+       width="240.32495"
+       height="348.41446"
+       x="-1330.3973"
+       y="-752.63873"
+       ry="8.6505814"
+       transform="matrix(0.30722604,0,0,0.30722604,628.73329,550.95642)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:5.53006887px;font-style:normal;font-weight:bold;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#002e62;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans Bold"
+       x="236.36687"
+       y="311.05219"
+       id="text15021-2"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5"
+         x="236.36687"
+         y="311.05219">My Profile</tspan></text>
+    <path
+       inkscape:connector-curvature="0"
+       d="m 226.82738,302.21232 c -3.7775,0 -6.82681,3.0494 -6.82681,6.82692 0,3.76229 3.04931,6.82681 6.82681,6.82681 3.77753,0 6.82684,-3.06452 6.82684,-6.82681 0,-3.77752 -3.04931,-6.82692 -6.82684,-6.82692 l 0,0 z m 0,10.92297 c -2.26044,0 -4.09609,-1.83568 -4.09609,-4.09605 0,-2.26048 1.83565,-4.09616 4.09609,-4.09616 2.26045,0 4.09609,1.83568 4.09609,4.09616 0,2.26037 -1.83564,4.09605 -4.09609,4.09605 l 0,0 z m -1.47155,-7.02405 c -0.95575,0.48551 -1.63844,1.41086 -1.77497,2.51831 h 1.21364 c 0.0305,-1.00128 0.24273,-1.86592 0.56133,-2.51831 l 0,0 z m 1.47155,6.06824 c 0.47031,0 1.10746,-1.03152 1.21367,-2.73066 h -2.42733 c 0.10621,1.69914 0.74336,2.73066 1.21366,2.73066 l 0,0 z m -3.24652,-2.73066 c 0.15171,1.1378 0.86472,2.0935 1.88114,2.56379 -0.36408,-0.63717 -0.6068,-1.51704 -0.6675,-2.56379 h -1.21364 z m 4.71807,-3.33758 c 0.31859,0.65239 0.53098,1.51703 0.57651,2.51831 h 1.19849 c -0.13653,-1.10745 -0.81922,-2.0328 -1.775,-2.51831 l 0,0 z m -1.47155,-0.34888 c -0.48544,0 -1.13782,1.0771 -1.21366,2.86719 h 2.42733 c -0.0758,-1.79009 -0.72819,-2.86719 -1.21367,-2.86719 l 0,0 z m 1.36537,6.23512 c 1.00126,-0.47028 1.72947,-1.41086 1.88118,-2.56389 h -1.21366 c -0.0607,1.04686 -0.28824,1.94185 -0.66752,2.56389 z"
+       id="path15207-0"
+       style="fill:#fbb033;fill-opacity:1"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:connector-curvature="0"
+       style="color:#000000;fill:#002e62;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.97251916;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       d="m 216.83353,285.53501 c -1.33277,0 -2.40352,1.04223 -2.40352,2.33967 l 0,11.3 85.32483,0 0,-11.3 c 0,-1.29744 -1.07072,-2.33967 -2.40349,-2.33967 z"
+       id="rect3317-8-0-3"
+       sodipodi:nodetypes="ssccsss"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:5.53006887px;font-style:normal;font-weight:bold;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#002e62;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans Bold"
+       x="338.64624"
+       y="311.05219"
+       id="text15021-1-3"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan15023-7-8"
+         x="338.64624"
+         y="311.05219">My Profile</tspan></text>
+    <path
+       inkscape:connector-curvature="0"
+       d="m 329.10677,302.21232 c -3.77751,0 -6.82682,3.0494 -6.82682,6.82692 0,3.76229 3.04931,6.82681 6.82682,6.82681 3.77752,0 6.82683,-3.06452 6.82683,-6.82681 0,-3.77752 -3.04931,-6.82692 -6.82683,-6.82692 l 0,0 z m 0,10.92297 c -2.26045,0 -4.0961,-1.83568 -4.0961,-4.09605 0,-2.26048 1.83565,-4.09616 4.0961,-4.09616 2.26044,0 4.09609,1.83568 4.09609,4.09616 0,2.26037 -1.83565,4.09605 -4.09609,4.09605 l 0,0 z m -1.47155,-7.02405 c -0.95576,0.48551 -1.63844,1.41086 -1.77497,2.51831 h 1.21363 c 0.0305,-1.00128 0.24274,-1.86592 0.56134,-2.51831 l 0,0 z m 1.47155,6.06824 c 0.47029,0 1.10745,-1.03152 1.21366,-2.73066 h -2.42733 c 0.1062,1.69914 0.74336,2.73066 1.21367,2.73066 l 0,0 z m -3.24652,-2.73066 c 0.1517,1.1378 0.86471,2.0935 1.88114,2.56379 -0.3641,-0.63717 -0.6068,-1.51704 -0.66751,-2.56379 h -1.21363 z m 4.71807,-3.33758 c 0.31859,0.65239 0.53097,1.51703 0.5765,2.51831 h 1.1985 c -0.13654,-1.10745 -0.81922,-2.0328 -1.775,-2.51831 l 0,0 z m -1.47155,-0.34888 c -0.48545,0 -1.13782,1.0771 -1.21367,2.86719 h 2.42733 c -0.0758,-1.79009 -0.72819,-2.86719 -1.21366,-2.86719 l 0,0 z m 1.36537,6.23512 c 1.00124,-0.47028 1.72946,-1.41086 1.88118,-2.56389 h -1.21367 c -0.0607,1.04686 -0.28825,1.94185 -0.66751,2.56389 z"
+       id="path15207-3-4"
+       style="fill:#fbb033;fill-opacity:1"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:connector-curvature="0"
+       style="color:#000000;fill:#002e62;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.97251916;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       d="m 319.1129,285.53501 c -1.33277,0 -2.40352,1.04223 -2.40352,2.33967 l 0,11.3 197.60555,0 0,-11.3 c 0,-1.29744 -1.07072,-2.33967 -2.40349,-2.33967 z"
+       id="rect3317-8-0-0-3"
+       sodipodi:nodetypes="ssccsss"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <g
+       id="g15324-81"
+       transform="matrix(0.30722604,0,0,0.30722604,561.05184,374.84906)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-08"
+         d="m -1115.2678,-277.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-4"
+         d="m -1115.2678,-257.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-0-9"
+         d="m -1115.2678,-267.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    </g>
+    <g
+       transform="matrix(0.30722604,0,0,0.30722604,664.58597,374.84906)"
+       id="g15324-8-7"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-4-2"
+         d="m -1115.2678,-277.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-5-5"
+         d="m -1115.2678,-257.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-0-8-8"
+         d="m -1115.2678,-267.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    </g>
+    <path
+       inkscape:connector-curvature="0"
+       d="m 228.42781,372.77047 c -2.5598,0 -4.62617,2.0664 -4.62617,4.6262 0,2.55979 2.06637,4.62619 4.62617,4.62619 2.5598,0 4.62619,-2.0664 4.62619,-4.62619 0,-2.5598 -2.06639,-4.6262 -4.62619,-4.6262 l 0,0 z m 2.45701,5.20193 h -1.88129 v 1.87095 c 0,0.31874 -0.25703,0.57573 -0.57572,0.57573 -0.31869,0 -0.57571,-0.25699 -0.57571,-0.57573 v -1.87095 h -1.8813 c -0.31865,0 -0.5757,-0.25699 -0.5757,-0.57573 0,-0.31874 0.25705,-0.57573 0.5757,-0.57573 h 1.87104 v -1.88125 c 0,-0.31874 0.25699,-0.57573 0.57568,-0.57573 0.31872,0 0.57572,0.25699 0.57572,0.57573 v 1.87096 h 1.871 c 0.31871,0 0.57571,0.25709 0.57571,0.57573 0,0.31874 -0.23647,0.58602 -0.55513,0.58602 z"
+       id="path17333"
+       style="fill:#72afb7;fill-opacity:1"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 228.42781,326.1402 c -2.5598,0 -4.62617,2.0663 -4.62617,4.62609 0,2.5599 2.06637,4.6262 4.62617,4.6262 2.5598,0 4.62619,-2.0663 4.62619,-4.6262 0,-2.55979 -2.06639,-4.62609 -4.62619,-4.62609 l 0,0 z m 2.45701,5.20182 h -4.91402 c -0.31869,0 -0.5757,-0.25699 -0.5757,-0.57573 0,-0.31863 0.25701,-0.57562 0.5757,-0.57562 h 4.90376 c 0.31869,0 0.57569,0.25699 0.57569,0.57562 0,0.31874 -0.24674,0.57573 -0.56543,0.57573 z"
+       id="path17487"
+       style="fill:#f25d23;fill-opacity:1"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.20746768;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530"
+       width="32.953331"
+       height="9.9362431"
+       x="235.30144"
+       y="326.04709"
+       ry="1.6560355"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.34023762px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="249.39604"
+       y="333.43271"
+       id="text17532"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan17534"
+         x="249.39604"
+         y="333.43271">BLOCK</tspan></text>
+    <path
+       sodipodi:type="star"
+       style="color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path17536"
+       sodipodi:sides="3"
+       sodipodi:cx="-1534.6362"
+       sodipodi:cy="-780.51984"
+       sodipodi:r1="18.689751"
+       sodipodi:r2="9.3448753"
+       sodipodi:arg1="1.5707963"
+       sodipodi:arg2="2.6179939"
+       inkscape:flatsided="false"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m -1534.6362,-761.83009 -8.0929,-14.01731 -8.0929,-14.01731 16.1858,0 16.1858,0 -8.0929,14.01731 z"
+       inkscape:transform-center-y="0.65575011"
+       transform="matrix(0.09232356,0,0,0.14033784,406.53181,440.19132)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.20746768;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-8"
+       width="32.953331"
+       height="9.9362431"
+       x="235.30144"
+       y="338.33609"
+       ry="1.6560355"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.34023762px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="249.39604"
+       y="345.72171"
+       id="text17532-9"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan17534-9"
+         x="249.39604"
+         y="345.72171">DNS</tspan></text>
+    <path
+       sodipodi:type="star"
+       style="color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path17536-4"
+       sodipodi:sides="3"
+       sodipodi:cx="-1534.6362"
+       sodipodi:cy="-780.51984"
+       sodipodi:r1="18.689751"
+       sodipodi:r2="9.3448753"
+       sodipodi:arg1="1.5707963"
+       sodipodi:arg2="2.6179939"
+       inkscape:flatsided="false"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m -1534.6362,-761.83009 -8.0929,-14.01731 -8.0929,-14.01731 16.1858,0 16.1858,0 -8.0929,14.01731 z"
+       inkscape:transform-center-y="0.65569143"
+       transform="matrix(0.09232356,0,0,0.14033784,406.53181,452.4803)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.2704519;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-8-1"
+       width="55.99876"
+       height="9.9362431"
+       x="235.30144"
+       y="350.62509"
+       ry="1.6560355"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;stroke:#eeeeee;stroke-width:0.30722603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 219.98948,366.99734 74.00772,0"
+       id="path17625"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 334.3027,350.03574 c -2.55981,0 -4.62618,2.0664 -4.62618,4.62619 0,2.5598 2.06637,4.6262 4.62618,4.6262 2.55981,0 4.62618,-2.0664 4.62618,-4.6262 0,-2.55979 -2.06637,-4.62619 -4.62618,-4.62619 z m 2.45701,5.20192 -1.8813,0 0,1.87096 c 0,0.31874 -0.25702,0.57573 -0.57571,0.57573 -0.31868,0 -0.57571,-0.25699 -0.57571,-0.57573 l 0,-1.87096 -1.88129,0 c -0.31866,0 -0.57572,-0.25699 -0.57572,-0.57573 0,-0.31874 0.25706,-0.57572 0.57572,-0.57572 l 1.87103,0 0,-1.88125 c 0,-0.31874 0.25699,-0.57573 0.57568,-0.57573 0.31871,0 0.57571,0.25699 0.57571,0.57573 l 0,1.87095 1.87101,0 c 0.31872,0 0.57571,0.2571 0.57571,0.57573 0,0.31874 -0.23647,0.58602 -0.55513,0.58602 z"
+       id="path17333-7"
+       style="fill:#72afb7;fill-opacity:1"
+       sodipodi:nodetypes="csssccscssscssscssscsss"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 334.3027,327.98354 c -2.55981,0 -4.62618,2.06629 -4.62618,4.62619 0,2.5598 2.06637,4.62609 4.62618,4.62609 2.55981,0 4.62618,-2.06629 4.62618,-4.62609 0,-2.5599 -2.06637,-4.62619 -4.62618,-4.62619 z m 2.45701,5.20182 -4.91401,0 c -0.31869,0 -0.57572,-0.25699 -0.57572,-0.57563 0,-0.31874 0.25703,-0.57572 0.57572,-0.57572 l 4.90375,0 c 0.31869,0 0.57568,0.25698 0.57568,0.57572 0,0.31864 -0.24673,0.57563 -0.56542,0.57563 z"
+       id="path17487-1"
+       style="fill:#f25d23;fill-opacity:1"
+       sodipodi:nodetypes="csssccsssssss"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.20746768;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-1"
+       width="32.953331"
+       height="9.9362431"
+       x="341.17633"
+       y="327.89035"
+       ry="1.6560355"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.34023762px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="355.27094"
+       y="335.27609"
+       id="text17532-8"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan17534-7"
+         x="355.27094"
+         y="335.27609">BLOCK</tspan></text>
+    <path
+       sodipodi:type="star"
+       style="color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path17536-1"
+       sodipodi:sides="3"
+       sodipodi:cx="-1534.6362"
+       sodipodi:cy="-780.51984"
+       sodipodi:r1="18.689751"
+       sodipodi:r2="9.3448753"
+       sodipodi:arg1="1.5707963"
+       sodipodi:arg2="2.6179939"
+       inkscape:flatsided="false"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m -1534.6362,-761.83009 -8.0929,-14.01731 -8.0929,-14.01731 16.1858,0 16.1858,0 -8.0929,14.01731 z"
+       inkscape:transform-center-y="0.65573692"
+       transform="matrix(0.09232356,0,0,0.14033784,512.40669,442.03466)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.20746768;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-8-15"
+       width="32.953331"
+       height="9.9362431"
+       x="378.04346"
+       y="327.89035"
+       ry="1.6560355"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.34023762px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="392.13806"
+       y="335.27609"
+       id="text17532-9-1"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan17534-9-6"
+         x="392.13806"
+         y="335.27609">DNS</tspan></text>
+    <path
+       sodipodi:type="star"
+       style="color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path17536-4-7"
+       sodipodi:sides="3"
+       sodipodi:cx="-1534.6362"
+       sodipodi:cy="-780.51984"
+       sodipodi:r1="18.689751"
+       sodipodi:r2="9.3448753"
+       sodipodi:arg1="1.5707963"
+       sodipodi:arg2="2.6179939"
+       inkscape:flatsided="false"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m -1534.6362,-761.83009 -8.0929,-14.01731 -8.0929,-14.01731 16.1858,0 16.1858,0 -8.0929,14.01731 z"
+       inkscape:transform-center-y="0.65573999"
+       transform="matrix(0.09232356,0,0,0.14033784,549.27381,442.03466)"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.2704519;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-8-1-0"
+       width="55.99876"
+       height="9.9362431"
+       x="414.91058"
+       y="327.89035"
+       ry="1.6560355"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;stroke:#eeeeee;stroke-width:0.30722603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 325.86436,344.2626 179.27732,0"
+       id="path17625-8"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       style="color:#000000;fill:#72afb7;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect18358"
+       width="22.426851"
+       height="9.6115093"
+       x="267.93201"
+       y="413.03711"
+       ry="0"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.14452124px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       x="279.14468"
+       y="419.89938"
+       id="text18360"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan18362"
+         x="279.14468"
+         y="419.89938">SAVE</tspan></text>
+    <rect
+       style="color:#000000;fill:#72afb7;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect18358-5"
+       width="22.426851"
+       height="9.6115093"
+       x="478.68912"
+       y="413.03711"
+       ry="0"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.14452124px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       x="489.90176"
+       y="419.89938"
+       id="text18360-3"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan18362-2"
+         x="489.90176"
+         y="419.89938">SAVE</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7.28201294px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="271.06277"
+       y="294.91846"
+       id="text18617-0-2"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan18619-5-4"
+         x="271.06277"
+         y="294.91846"
+         style="fill:#ffffff">Profile &gt; Edit</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7.28201294px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="487.05353"
+       y="294.91846"
+       id="text18617-0-2-7"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/home/s2e/code/co-pilot.wiki/images/profile_load.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan18619-5-4-0"
+         x="487.05353"
+         y="294.91846"
+         style="fill:#ffffff">Profile &gt; Edit</tspan></text>
+  </g>
+</svg>

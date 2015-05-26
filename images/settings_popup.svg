@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="300"
+   height="149.36977"
+   id="svg6532"
+   version="1.1"
+   inkscape:version="0.48.5 r10040"
+   sodipodi:docname="settings.svg">
+  <defs
+     id="defs6534">
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16249-33-1-6">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16251-4-7-7" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16253-8-9-6" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16255-8-6-9" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16257-0-6-7" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16259-3-3-4" />
+    </filter>
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16237-5-3-6">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16239-8-4-2" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16241-4-5-4" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16243-24-5-9" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16245-5-50-1" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16247-3-4-3" />
+    </filter>
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16237-5-9-9-1">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16239-8-7-2-0" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16241-4-6-7-7" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16243-24-8-3-7" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16245-5-5-7-1" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16247-3-7-6-0" />
+    </filter>
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16237-5-9-7">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16239-8-7-26" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16241-4-6-0" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16243-24-8-4" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16245-5-5-4" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16247-3-7-4" />
+    </filter>
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16249-33-1-6-8">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16251-4-7-7-8" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16253-8-9-6-4" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16255-8-6-9-6" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16257-0-6-7-6" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16259-3-3-4-9" />
+    </filter>
+    <filter
+       color-interpolation-filters="sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter16237-5-3-6-0">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood16239-8-4-2-7" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite16241-4-5-4-9" />
+      <feGaussianBlur
+         stdDeviation="15"
+         result="blur"
+         id="feGaussianBlur16243-24-5-9-7" />
+      <feOffset
+         dx="4"
+         dy="4"
+         result="offset"
+         id="feOffset16245-5-50-1-2" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite16247-3-4-3-8" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="-230.7727"
+     inkscape:cy="259.37065"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1920"
+     inkscape:window-height="1014"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata6537">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-605.77271,-642.36305)">
+    <rect
+       style="color:#000000;fill:#eeeeef;fill-opacity:0.94117647;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect3317-74-6-3-4-2"
+       width="197.09096"
+       height="149.10703"
+       x="708.41217"
+       y="642.44995"
+       ry="2.4024217" />
+    <rect
+       style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;filter:url(#filter16237-5-3-6-0);enable-background:accumulate"
+       id="rect3319-59-1-0-4-1"
+       width="584.31085"
+       height="346.67322"
+       x="-986.16376"
+       y="1529.6216"
+       ry="8.6073484"
+       transform="matrix(0.30722603,0,0,0.36061804,1020.191,108.40248)" />
+    <rect
+       style="color:#000000;fill:#eeeeef;fill-opacity:0.94117647;fill-rule:nonzero;stroke:none;stroke-width:1.97251916;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect3317-8-7-2-8-5-0"
+       width="85.205307"
+       height="149.10703"
+       x="605.77271"
+       y="642.62579"
+       ry="2.4024217" />
+    <rect
+       style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;filter:url(#filter16249-33-1-6-8);enable-background:accumulate"
+       id="rect3319-1-14-0-6-6-1"
+       width="240.32495"
+       height="348.41446"
+       x="-1330.3973"
+       y="1523.2198"
+       ry="8.6505814"
+       transform="matrix(0.30722603,0,0,0.35192892,1020.191,124.91417)" />
+    <path
+       inkscape:connector-curvature="0"
+       style="color:#000000;fill:#002e62;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.97251916;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       d="m 608.29131,642.36305 c -1.33277,0 -2.40352,1.04234 -2.40352,2.33967 l 0,11.3001 85.32481,0 0,-11.3001 c 0,-1.29733 -1.07071,-2.33967 -2.40349,-2.33967 z"
+       id="rect3317-8-0-3-19-7-4-3"
+       sodipodi:nodetypes="ssccsss" />
+    <path
+       inkscape:connector-curvature="0"
+       style="color:#000000;fill:#002e62;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.97251916;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       d="m 710.57068,642.36305 c -1.33279,0 -2.40352,1.04234 -2.40352,2.33967 l 0,11.3001 197.60555,0 0,-11.3001 c 0,-1.29733 -1.07072,-2.33967 -2.40349,-2.33967 z"
+       id="rect3317-8-0-0-3-7-0-0-6"
+       sodipodi:nodetypes="ssccsss" />
+    <g
+       id="g15324-81-5-4-9-8"
+       transform="matrix(0.30722603,0,0,0.30722603,955.07771,731.6772)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-08-56-7-1-7"
+         d="m -1115.2678,-277.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-4-11-7-7-1"
+         d="m -1115.2678,-257.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-0-9-16-1-3-6"
+         d="m -1115.2678,-267.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    </g>
+    <g
+       transform="matrix(0.30722603,0,0,0.30722603,1058.4558,731.6772)"
+       id="g15324-8-7-1-6-2-1">
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-4-2-1-8-7-1"
+         d="m -1115.2678,-277.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-5-5-6-5-5-8"
+         d="m -1115.2678,-257.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path15286-2-0-8-8-4-5-2-3"
+         d="m -1115.2678,-267.24952 30.485,0"
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.5698595;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:7.28201294px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="660.19836"
+       y="651.74658"
+       id="text18617-0-2-9-3-0-6"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan18619-5-4-7-5-0-7"
+         x="660.19836"
+         y="651.74658"
+         style="text-align:start;text-anchor:start;fill:#ffffff">Settings</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7.28201294px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="870.15399"
+       y="651.74677"
+       id="text18617-0-2-7-8-7-0-5"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan18619-5-4-0-6-5-8-9"
+         x="870.15399"
+         y="651.74677"
+         style="text-align:start;text-anchor:start;fill:#ffffff">Settings</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="618.7782"
+       y="674.04407"
+       id="text15021-2-2-5-4-4"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-5"
+         x="618.7782"
+         y="674.04407"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Access Point Name</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.26426855;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-9"
+       width="58.818726"
+       height="9.0322485"
+       x="618.84186"
+       y="676.72791"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="618.7782"
+       y="698.62219"
+       id="text15021-2-2-5-4-4-0-0"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-1"
+         x="618.7782"
+         y="698.62219"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Access Point Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.26426855;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-6"
+       width="58.818726"
+       height="9.0322485"
+       x="618.84186"
+       y="701.30603"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="618.7782"
+       y="717.05579"
+       id="text15021-2-2-5-4-4-0-3-9"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-3-45"
+         x="618.7782"
+         y="717.05579"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Confirm Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.26426855;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-11"
+       width="58.818726"
+       height="9.0322485"
+       x="618.84186"
+       y="719.73969"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="618.7782"
+       y="741.63379"
+       id="text15021-2-2-5-4-4-0-3-3-0"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-3-4-9"
+         x="618.7782"
+         y="741.63379"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Co-Pliot Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.26426855;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-8-4"
+       width="58.818726"
+       height="9.0322485"
+       x="618.84186"
+       y="744.31769"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="618.7782"
+       y="760.06744"
+       id="text15021-2-2-5-4-4-0-3-3-2-1"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-3-4-6-2"
+         x="618.7782"
+         y="760.06744"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Confirm Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.26426855;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-8-1-5"
+       width="58.818726"
+       height="9.0322485"
+       x="618.84186"
+       y="762.75128"
+       ry="1.5053704" />
+    <path
+       style="fill:none;stroke:#eeeeee;stroke-width:0.307226px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 611.44723,690.10414 74.00772,0"
+       id="path17625-82-8-2-7-4"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#eeeeee;stroke-width:0.307226px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 611.44723,733.11579 74.00772,0"
+       id="path17625-82-8-2-7-3-8"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="724.80194"
+       y="674.04407"
+       id="text15021-2-2-5-4-0-6"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-7-3"
+         x="724.80194"
+         y="674.04407"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Access Point Name</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.37010041;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-0-1"
+       width="115.36226"
+       height="9.0322485"
+       x="724.8656"
+       y="676.72791"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="724.80194"
+       y="698.62219"
+       id="text15021-2-2-5-4-4-0-6-2"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-5-4"
+         x="724.80194"
+         y="698.62219"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Access Point Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.37010041;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-4-4"
+       width="115.36226"
+       height="9.0322485"
+       x="724.8656"
+       y="701.30603"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="724.80194"
+       y="717.05579"
+       id="text15021-2-2-5-4-4-0-3-4-2"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-3-8-9"
+         x="724.80194"
+         y="717.05579"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Confirm Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.37010041;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-1-2"
+       width="115.36226"
+       height="9.0322485"
+       x="724.8656"
+       y="719.73969"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="724.80194"
+       y="741.63379"
+       id="text15021-2-2-5-4-4-0-3-3-8-2"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-3-4-1-4"
+         x="724.80194"
+         y="741.63379"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Co-Pliot Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.37010041;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-8-0-2"
+       width="115.36226"
+       height="9.0322485"
+       x="724.8656"
+       y="744.31769"
+       ry="1.5053704" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.90106344px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#1a1a1a;fill-opacity:1;stroke:none;font-family:Noto Sans;-inkscape-font-specification:Noto Sans"
+       x="724.80194"
+       y="760.06744"
+       id="text15021-2-2-5-4-4-0-3-3-2-5-8"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan15023-5-1-3-6-6-6-3-4-6-7-1"
+         x="724.80194"
+         y="760.06744"
+         style="text-align:start;text-anchor:start;fill:#1a1a1a;fill-opacity:1">Confirm Password</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.37010041;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-8-1-2-3"
+       width="115.36226"
+       height="9.0322485"
+       x="724.8656"
+       y="762.75128"
+       ry="1.5053704" />
+    <path
+       style="fill:none;stroke:#eeeeee;stroke-width:0.307226px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 717.47096,690.10414 178.65448,0"
+       id="path17625-82-8-2-7-1-8"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#eeeeee;stroke-width:0.307226px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 717.47096,733.11579 178.65448,0"
+       id="path17625-82-8-2-7-3-6-3"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <rect
+       style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;filter:url(#filter16237-5-9-7);enable-background:accumulate"
+       id="rect3319-59-1-3-4"
+       width="584.31085"
+       height="346.67322"
+       x="-986.16382"
+       y="971.98511"
+       ry="8.6073484"
+       transform="matrix(0.23317346,0,0,0.15323704,968.7979,537.37802)" />
+    <text
+       xml:space="preserve"
+       style="font-size:5.5300684px;font-style:normal;font-weight:bold;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans Bold"
+       x="805.60767"
+       y="696.37842"
+       id="text21960-0"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         x="805.60767"
+         y="696.37842"
+         id="tspan21977-1">Please enter your</tspan><tspan
+         sodipodi:role="line"
+         x="805.60767"
+         y="703.29102"
+         id="tspan25325">current password.</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3;marker:none;visibility:visible;display:inline;overflow:visible;filter:url(#filter16237-5-9-9-1);enable-background:accumulate"
+       id="rect3319-59-1-3-2-1"
+       width="584.31085"
+       height="346.67322"
+       x="-986.16382"
+       y="971.98511"
+       ry="8.6073484"
+       transform="matrix(0.11867047,0,0,0.15578382,730.99582,540.49054)" />
+    <text
+       xml:space="preserve"
+       style="font-size:5.5300684px;font-style:normal;font-weight:bold;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans Bold"
+       x="648.37744"
+       y="703.18689"
+       id="text21960-1-1"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         x="648.37744"
+         y="703.18689"
+         id="tspan22058-7">Please enter your</tspan><tspan
+         sodipodi:role="line"
+         x="648.37744"
+         y="710.09949"
+         id="tspan25321">current password.</tspan></text>
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.26426855;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-8-1-5-0"
+       width="58.818726"
+       height="9.0322485"
+       x="618.13617"
+       y="716.40393"
+       ry="1.5053704" />
+    <rect
+       style="color:#000000;fill:#ffffff;stroke:#cccccc;stroke-width:0.30858722;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect17530-9-1-8-2-8-1-5-5"
+       width="80.201149"
+       height="9.0322485"
+       x="766.67322"
+       y="711.7619"
+       ry="1.5053704" />
+    <rect
+       style="color:#000000;fill:#72afb7;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect18358-5-79-5"
+       width="27.204357"
+       height="9.6115084"
+       x="844.21106"
+       y="725.81274"
+       ry="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:6.14452076px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+       x="857.9032"
+       y="732.67505"
+       id="text18360-3-6-2"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan18362-2-42-0"
+         x="857.9032"
+         y="732.67505">Confirm</tspan></text>
+    <g
+       id="g25400"
+       transform="matrix(0.30722603,0,0,0.30722603,1020.191,-114.36561)">
+      <rect
+         ry="0"
+         y="2750.2749"
+         x="-1197.8354"
+         height="31.284811"
+         width="88.548347"
+         id="rect18358-5-79-5-9"
+         style="color:#000000;fill:#72afb7;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text18360-3-6-2-7"
+         y="2772.6111"
+         x="-1153.2683"
+         style="font-size:20px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans"
+         xml:space="preserve"><tspan
+           y="2772.6111"
+           x="-1153.2683"
+           id="tspan18362-2-42-0-0"
+           sodipodi:role="line">Confirm</tspan></text>
+    </g>
+  </g>
+</svg>
