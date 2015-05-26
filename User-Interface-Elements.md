@@ -79,7 +79,7 @@ An page that displays all the current co-pilot services and allows the trainer t
 
 ![plugins page](https://raw.github.com/wiki/openinternet/co-pilot/images/plugins.png)
 
-#### info
+#### plugins
 
 An info page that gives the current status of the co-pilot device.
 
