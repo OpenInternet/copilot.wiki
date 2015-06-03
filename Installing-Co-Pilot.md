@@ -10,17 +10,17 @@ Co-Pilot is still in its **BETA stages**.
 
 ### Installing and Configuring the Co-Pilot system
 
-* On the co-pilot device clone the co-pilot installation repository. (There is an installation branch of co-pilot's main repository where we are integrating this branch. But, it is not done yet.)
+* On the co-pilot device clone the co-pilot repository.
 
 ```
-https://github.com/OpenInternet/co-pilot_installation.git
+https://github.com/OpenInternet/co-pilot.git
 ```
 
 * Run the installation script from that repository.
 
 ```
-cd  co-pilot_installation
-./prepare-co-pilot
+cd  co-pilot
+./install
 ```
 
 * Restart Co-Pilot
