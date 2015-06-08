@@ -30,7 +30,8 @@ These instructions are for the [BeagleBone Black version of Co-Pilot.](https://w
 ### Step 3: Connect your personal device to the 'copilot' access point
 
 *Add image of a copilot wireless access point from a simple wireless interface.*
-
+- Connect to the **copilot** access point.
+- Type in the password **copilot_pass**.
 
 ### Step 4: Open a web browser and enter **copilot.local:8080**
 You are now at the co-pilot page.
@@ -39,10 +40,16 @@ You are now at the co-pilot page.
 
 ### Step 5: Fill out the initial configuration page
 
-- ...
-- ...
-- ...
+- Access Point Name
+This is the name you would like the Co-Pilot access point to advertise. This will be the wireless network name that you and students use to access Co-Pilot.
 
+- Access Point Password
+This is the password that will have to be typed in to connect to the Co-Pilot access point. Once you have filled out this field, repeat the password in the "Confirm Password" text box below it.
+
+- Co-Pilot Password
+Type in a password that will allow you to access the Co-Pilot interface. This password will be required to create and configure Co-Pilot to create censorship environments. Once you have filled out this field, repeat the password in the "Confirm Password" text box below it.
+
+**NOTE: The setting on this page take place immediately. Once you have submitted this page you will have to reconnect to the wireless access point using the *Access Point Name* and *Access Point Password* you entered here to continue using co-pilot.**
 
 ### Step 6: Create a new "profile" (OPTIONAL)
 
@@ -84,7 +91,7 @@ You are now at the co-pilot page.
 - In the "AP password" text box type in the new password
 - re-type the password in the confirmation text box directly below the "AP password" text box.
 - click the save button at the bottom of the page.
-- Type your devices current "Trainer Password" in the text box that appears and click the submit button.
+- Type your current "Co-Pilot Password" in the text box that appears and click the submit button.
 - Congratulations! You have changed the access point password.
 - You will now need to disconnect from the access point and re-connect with the new password.
 
