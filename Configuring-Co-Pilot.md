@@ -1,0 +1,95 @@
+# Co-Pilot Configuration Guide
+
+## BeagleBone Black Edition
+
+### What You Will Need
+
+- SD Card with Co-Pilot Installed
+We recommend a 16GB class 4 SD card. You can [download the latest Co-Pilot image on our releases page](https://github.com/OpenInternet/co-pilot/releases) and use the [Raspberry-Pi installation instructions](https://www.raspberrypi.org/help/noobs-setup/) to load it on to your SD card.
+
+*You can install Co-Pilot on a variety of unsupported devices by following the [installation instructions](https://github.com/OpenInternet/co-pilot/wiki/Installing-Co-Pilot).*
+
+- Wireless Antenna
+We recommend a [TP-LINK TL-WN722N External Wireless Adapter](http://www.amazon.com/TP-LINK-TL-WN722N-Wireless-Adapter-External/dp/B002SZEOLG)
+
+- BeagleBone Black w/ Power Supply
+These instructions are for the [BeagleBone Black version of Co-Pilot.](https://www.adafruit.com/products/1996)
+
+- A wireless enabled personal computer, phone, or tablet
+
+### Step 1: Attach Wireless Antenna and Ethernet to Co-Pilot
+
+*Add image of connecting a wireless antenna and ethernet to a beaglebone black.*
+
+### Step 2: Plug in your devices power supply.
+
+*Add image of connecting power to a beaglebone black here.*
+
+- Wait 60 seconds for Co-Pilot to power up.
+
+### Step 3: Connect your personal device to the 'copilot' access point
+
+*Add image of a copilot wireless access point from a simple wireless interface.*
+
+
+### Step 4: Open a web browser and enter **copilot.local:8080**
+You are now at the co-pilot page.
+
+*Add image of a web-browser with copilot.local:8080 typed into it.*
+
+### Step 5: Fill out the initial configuration page
+
+- ...
+- ...
+- ...
+
+
+### Step 6: Create a new "profile" (OPTIONAL)
+
+- Under the menu choose the **new** item.
+- target
+- action
+- sub-target
+- Save
+- Choose Co-Pilot
+
+### Step 7: Load a profile (OPTIONAL)
+
+- Under the menu choose the **load** item.
+- ...
+
+### Step 8: Edit your current profile (OPTIONAL)
+
+- Under the menu choose the **edit** item.
+- ...
+
+
+### Step 9: Download your current profile (OPTIONAL)
+
+- Under the menu choose the **edit** item.
+- ...
+
+
+### Step 10: Upload a profile (OPTIONAL)
+
+- Under the menu choose the **load** item.
+- ...
+
+
+### Step 11: Change the wireless password students will use to access co-pilot (OPTIONAL)
+**NOTE: This activity will require you to reconnect to the access point when you have finished.**
+
+- Under the menu choose the **config** item.
+- click on configure
+- In the "AP password" text box type in the new password
+- re-type the password in the confirmation text box directly below the "AP password" text box.
+- click the save button at the bottom of the page.
+- Type your devices current "Trainer Password" in the text box that appears and click the submit button.
+- Congratulations! You have changed the access point password.
+- You will now need to disconnect from the access point and re-connect with the new password.
+
+### Step 9: Check the current status
+
+- Under the menu choose the **status** item.
+- The current access-point name that co-pilot is advertising will be shown next to the "__________" option
+- The profile that is currently in use will be shown next to the "__________" option

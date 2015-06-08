@@ -1,10 +1,12 @@
-## Co-Pilot installation on an Beagle Bone Black (current testing device)
+## Co-Pilot installation on unsupported ARM devices
 
-Co-Pilot is still in its **BETA stages**. 
+Co-Pilot is still in its **BETA stages**.
 
 ### Installing the underlying system.
 
-* Download a [pre-built Kali-Linux ARM build](https://www.kali.org/downloads/) for your device or build your own Kali-Linux image using the [Kali-Arm Build scripts](https://github.com/offensive-security/kali-arm-build-scripts) on a existing Kali device.
+Co-Pilot uses the Kali-Linux ARM distribution as its underlying system.
+
+* Download a [pre-built Kali-Linux ARM build](https://www.offensive-security.com/kali-linux-vmware-arm-image-download/) for your device or build your own Kali-Linux image using the [Kali-Arm Build scripts](https://github.com/offensive-security/kali-arm-build-scripts) on a existing Kali device.
 
 * [Load your Kali-Linux image onto an SD-card.](http://odroid.us/mediawiki/index.php?title=Step-by-step_Ubuntu_SD_Card_Setup) and plug it into your Device.
 
@@ -28,3 +30,7 @@ cd  co-pilot
 ```
 shutdown -r 0
 ```
+
+### Running Co-Pilot
+
+* Follow the [configuration instructions](https://github.com/OpenInternet/co-pilot/wiki/Configuring-Co-Pilot) for running co-pilot.
