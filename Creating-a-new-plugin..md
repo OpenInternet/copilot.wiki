@@ -23,7 +23,7 @@ The executable script that is used to install and configure the package.
 The executable script that is used to start and clean up after the package.
 
 
-* __init__.py
+* \__init\__.py
 An empty file that allows co-pilot to use this folder as a package.
 
 ## How do I write a plugin?
