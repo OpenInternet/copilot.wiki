@@ -102,7 +102,7 @@ Type in a password that will allow you to access the Co-Pilot interface. This pa
 
 - Open the menu in the top left corner and choose the **Load** item.
 
-![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/load_profile.png)
+![Load Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/load_profile.png)
 
 - Click on the name of the profile you would like to load. (In the example above you could load the profile named **yahoo**)
 - You will be redirected to the *Profile Page* to edit or apply the loaded profile.
