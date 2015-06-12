@@ -5,9 +5,9 @@
 ### What You Will Need
 
 - SD Card with Co-Pilot Installed
-We recommend a 16GB class 4 SD card. You can [download the latest Co-Pilot image on our releases page](https://github.com/OpenInternet/co-pilot/releases) and use the [Raspberry-Pi installation instructions](https://www.raspberrypi.org/help/noobs-setup/) to load it on to your SD card.
+We recommend a 8-16GB class 4 SD card. You can [download the latest Co-Pilot image on our releases page](https://github.com/OpenInternet/co-pilot/releases) and use the [Raspberry-Pi installation instructions](https://www.raspberrypi.org/help/noobs-setup/) to load it on to your SD card.
 
-*You can install Co-Pilot on a variety of unsupported devices by following the [installation instructions](https://github.com/OpenInternet/co-pilot/wiki/Installing-Co-Pilot).*
+*You can install Co-Pilot on a variety of unsupported devices by following the [installation instructions](https://github.com/OpenInternet/co-pilot/wiki/Install-Guide).*
 
 - Wireless Antenna
 We recommend a [TP-LINK TL-WN722N External Wireless Adapter](http://www.amazon.com/TP-LINK-TL-WN722N-Wireless-Adapter-External/dp/B002SZEOLG)
@@ -19,24 +19,24 @@ These instructions are for the [BeagleBone Black version of Co-Pilot.](https://w
 
 ### Step 1: Attach Wireless Antenna and Ethernet to Co-Pilot
 
-*Add image of connecting a wireless antenna and ethernet to a beaglebone black.*
+![BeagleBone Black Being connected to an antenna and ethernet jack](https://raw.github.com/wiki/openinternet/co-pilot/images/bbb_eth.png)
+
 
 ### Step 2: Plug in your devices power supply.
 
-*Add image of connecting power to a beaglebone black here.*
+![BeagleBone Black Being connected to power](https://raw.github.com/wiki/openinternet/co-pilot/images/bbb_power.png)
 
 - Wait 60 seconds for Co-Pilot to power up.
 
 ### Step 3: Connect your personal device to the 'copilot' access point
 
-*Add image of a copilot wireless access point from a simple wireless interface.*
 - Connect to the **copilot** access point.
 - Type in the password **copilot_pass**.
 
 ### Step 4: Open a web browser and enter **copilot.local:8080**
 You are now at the co-pilot page.
 
-*Add image of a web-browser with copilot.local:8080 typed into it.*
+![Browser accessing the copilot trainer interface](https://raw.github.com/wiki/openinternet/co-pilot/images/browser_copilot_url.png)
 
 ### Step 5: Fill out the initial configuration page
 
