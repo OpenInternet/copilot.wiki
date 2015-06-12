@@ -1,6 +1,6 @@
 # Tor Browser Bundle Curricula 
 
-## [Level-Up](level-up.cc) Curricula Information
+## [Level-Up](https://www.level-up.cc/about) Curricula Information
 
 |***|***|
 |---|---|
@@ -142,25 +142,10 @@ Additional Resources:
 -   **Is Tor Working?:** [Check here and
     see](https://check.torproject.org/) [9] if Tor Browser is running
     properly on your machine
- 
-
-Except where otherwise noted, content is licensed by
-[Internews](https://www.internews.org/) for attribution to LevelUp.
 
 [![](Using%20the%20Tor%20Browser%20Bundle_files/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/3.0/)
 
  
-
-[About](https://www.level-up.cc/about) • Email: levelup [at] riseup.net 
-
-[PGP
-key](http://pgpkeys.eu/pks/lookup?op=get&search=0x207BFB9591A638BE) •
-Fingerprint: 8EF3 5BB8 8738 1EEB 87D8 CA4C 207B FB95 91A6 38BE
-
-* * * * *
-
-
-
 **Links**\
  [1] https://whatismyip.com\
  [2] http://whatismyipaddress.com\
