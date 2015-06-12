@@ -1,4 +1,10 @@
 
+**Table of Contents**
+
+* [Currently Supported Devices](https://github.com/OpenInternet/co-pilot/wiki/Supported-Devices#currently-supported-devices)
+* [Devices Being Considered for Support](https://github.com/OpenInternet/co-pilot/wiki/Supported-Devices#devices-being-considered-for-support)
+* [Unsupported Devices](https://github.com/OpenInternet/co-pilot/wiki/Supported-Devices#unsupported-devices)
+
 ## Currently Supported Devices
 
 The following devices have been tested and found to work with the Co-Pilot platform.
