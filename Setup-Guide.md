@@ -79,7 +79,7 @@ Type in a password that will allow you to access the Co-Pilot interface. This pa
 
 - Click on the blue plus symbol below that sits below the last rule.
 - A new empty rule will appear.
-- Edit the new rule using the instructions under [creating a new profile]()
+- Edit the new rule using the instructions under [creating a new profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#create-a-new-profile)
 - Click the **Save & Apply** Button.
 - In the Save Dialogue that appears click the **Co-Pilot** button.
 
