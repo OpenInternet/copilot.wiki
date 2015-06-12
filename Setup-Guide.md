@@ -1,4 +1,3 @@
-# Co-Pilot Configuration Guide
 
 **Table Of Contents**
 * [Initial Configuration](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#beaglebone-black-initial-configuration)
