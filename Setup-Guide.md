@@ -61,36 +61,53 @@ Type in a password that will allow you to access the Co-Pilot interface. This pa
 
 ![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
 
-- target
-- action
-- sub-target
-- Save
-- Choose Co-Pilot
+- Give your profile a name in the **Name** text box. Co-Pilot uses this name when saving, loading, and sharing profiles.
+- Using the  **Action** drop-down menu choose how you would like to censor the traffic that you target.
+- Using the **Target** drop-down menu choose a type of traffic to have the action affect. *Currently Co-Pilot only allows you to manipulate participants DNS traffic.*
+- In the **Sub-Target** text-field type in a website address or IP address you would like Co-Pilot to take **Action** on. *(You can type in **\*** to have Co-Pilot target ALL traffic.)*
 
-### Load a profile
-
-
-- Open the menu in the top left corner and choose the **Load** item.
-
-
-![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/load_profile.png)
-- ...
-
-### Edit your current profile
-
-
-- Open the menu in the top left corner and choose the **Edit** item.
-
-![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
-
-- Add or remove rules as discussed in [step six]()
 - Click the **Save & Apply** Button.
 - In the Save Dialogue that appears click the **Co-Pilot** button.
 
 ![Profile Page Save and Apply Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_save_n_apply.png)
 
-### Download your current profile
+### Add a rule to your current profile
 
+- Open the menu in the top left corner and choose the **Edit** item.
+
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
+
+- Click on the blue plus symbol below that sits below the last rule.
+- A new empty rule will appear.
+- Edit the new rule using the instructions under [creating a new profile]()
+- Click the **Save & Apply** Button.
+- In the Save Dialogue that appears click the **Co-Pilot** button.
+
+![Profile Page Save and Apply Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_save_n_apply.png)
+
+### Remove a rule from your current profile
+
+- Open the menu in the top left corner and choose the **Edit** item.
+
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
+
+- Click on the orange minus symbol next to the rule you would like to remove.
+- The rule will disappear from the page immediately.
+- Click the **Save & Apply** Button.
+- In the Save Dialogue that appears click the **Co-Pilot** button.
+
+![Profile Page Save and Apply Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_save_n_apply.png)
+
+### Load a profile
+
+- Open the menu in the top left corner and choose the **Load** item.
+
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/load_profile.png)
+
+- Click on the name of the profile you would like to load. (In the example above you could load the profile named **yahoo**)
+- You will be redirected to the *Profile Page* to edit or apply the loaded profile.
+
+### Download your current profile
 
 - Open the menu in the top left corner and choose the **Edit** item.
 
@@ -101,9 +118,7 @@ Type in a password that will allow you to access the Co-Pilot interface. This pa
 
 ![Profile Page Save and Apply Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_save_n_apply.png)
 
-
 ### Upload a profile
-
 
 - Open the menu in the top left corner and choose the **Load** item.
 
