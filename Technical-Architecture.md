@@ -3,7 +3,8 @@
 * [Configuration Interface](https://github.com/OpenInternet/co-pilot/wiki/Technical-Architecture#configuration-interface)
 * [Plugins](https://github.com/OpenInternet/co-pilot/wiki/Technical-Architecture#plugins)
 
-
+*** DNS Blocking
+#+BEGIN_QUOTE
 ![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/censorship_flow_overview.png)
 
 
@@ -17,12 +18,12 @@ The co-pilot will have a administrative interface that will allow a trainer to c
 ## Plugins
 
 #### DNS
-```
-"The most important feature would be for the tool to be able to block access to websites that trainees use a lot like Gmail, Yahoo, Facebook and Twitter during the training." - Initial Survey
-```
-```
-"I'd love it if there was a DNS redirection feature. This is something so fundamental to the Internet that we don't normally pay attention to it." - Initial Survey
-````
+
+> "The most important feature would be for the tool to be able to block access to websites that trainees use a lot like Gmail, Yahoo, Facebook and Twitter during the training." - Initial Survey
+
+
+> "I'd love it if there was a DNS redirection feature. This is something so fundamental to the Internet that we don't normally pay attention to it." - Initial Survey
+
 
 In the latest co-pilot prototype DNS based blocking is provided by  running [dnschef](https://thesprawl.org/projects/dnschef/) persistantly using a [init script](https://github.com/OpenInternet/co-pilot_installation/blob/706644a1c258f10289e0756a0521203b998389de/templates/chef.conf) and then having it [check](https://github.com/OpenInternet/co-pilot_installation/blob/706644a1c258f10289e0756a0521203b998389de/templates/chef.conf#L33-L36) for a [external configuration file](https://thesprawl.org/projects/dnschef/#external-definitions-file) when restarting. This allows co-pilot to [set a dns blocking profile and then restart dnschef to initialize it.](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/models.py#L160-L174)
 
