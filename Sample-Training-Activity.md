@@ -10,7 +10,7 @@
 |Platforms|[Linux](https://www.level-up.cc/platform/linux) [13], [Mac OS](https://www.level-up.cc/platform/mac-os) [14], [Windows](https://www.level-up.cc/platform/windows) [15]|
 |Summary|Participants will learn how to use the Tor Browser Bundle for anonymity and circumvention.|
 |Credits|Lindsay Beck, Chris Walker,Seamus Tuohy|
-||Last Updated|June 2015|
+|Last Updated|June 2015|
 
 Materials to Prepare:
 =====================
