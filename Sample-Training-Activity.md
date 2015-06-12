@@ -4,7 +4,7 @@
 
 |***|***|
 |---|---|
-|AdIDS Category|[Deepening](https://www.level-up.cc/leading-trainings/training-curriculum/deepening) [10][10]|
+|AdIDS Category|[Deepening](https://www.level-up.cc/leading-trainings/training-curriculum/deepening) [10]|
 |Parent Sub-topic(s):|[Anonymity & Circumvention](https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention) [11][11], [Secure Browsing](https://www.level-up.cc/leading-trainings/training-curriculum/secure-browsing) [12][12]|
 |Duration|30+ minutes|
 |Platforms|[Linux](https://www.level-up.cc/platform/linux) [13][13], [Mac OS](https://www.level-up.cc/platform/mac-os) [14], [Windows](https://www.level-up.cc/platform/windows) [14][15]|
