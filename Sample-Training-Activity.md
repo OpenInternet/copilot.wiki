@@ -6,8 +6,7 @@
 |----|---|
 |AdIDS Category|[Deepening](https://www.level-up.cc/leading-trainings/training-curriculum/deepening)
 [10]|
-|Parent Sub-topic(s):|[Anonymity &
-Circumvention](https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention)
+|Parent Sub-topic(s):|[Anonymity & Circumvention](https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention)
 [11]|
 ||[Secure
 Browsing](https://www.level-up.cc/leading-trainings/training-curriculum/secure-browsing)
