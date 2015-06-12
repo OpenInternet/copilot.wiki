@@ -1,12 +1,12 @@
 
 
-| Name | Supported | Open-Source Software support | Open-Source Hardware | Sub 100$ device | Weight |
+| Name | Supported | Open-Source Software support | Open-Source Hardware | Under 100$ USD | 
 |---|---|---|---|---|---|---|
-| Bananna Pi| :x:|:white_check_mark: | :white_check_mark: |  :white_check_mark: | 48g |
-|Beagle Bone Black |:white_check_mark: |:white_check_mark:|:white_check_mark:|:white_check_mark:|40g|
-|MinnowBoard|:x:|:white_check_mark:|:white_check_mark:|:x:|119g|
-|ODROID-U3|:white_check_mark: |:white_check_mark:|:interrobang:<sup>2</sup>|:white_check_mark:|78g|
-|HummingBoard|:x:|:interrobang:<sup>3</sup>|:x:|:white_check_mark:|48g|
+| Bananna Pi| :x:|:white_check_mark: | :white_check_mark: |  :white_check_mark: |
+|Beagle Bone Black |:white_check_mark: |:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MinnowBoard|:x:|:white_check_mark:|:white_check_mark:|:x:|
+|ODROID-U3|:white_check_mark: |:white_check_mark:|:interrobang:<sup>2</sup>|:white_check_mark:|
+|HummingBoard|:x:|:interrobang:<sup>3</sup>|:x:|:white_check_mark:|
 
 
 1. Pocket sized was determined as 3 12 x 5 1/2 inches or  89 x 140 mm. It was an embarrasingly long search before I realized that there is not a standards organization in the world who would ever care about specifying pocket sized. So, I used the "pocket-sized" moleskin notebook as the guide.
