@@ -1,3 +1,7 @@
+**Table of Contents**
+
+* [Configuration Interface](https://github.com/OpenInternet/co-pilot/wiki/Technical-Architecture#configuration-interface)
+* [Plugins](https://github.com/OpenInternet/co-pilot/wiki/Technical-Architecture#plugins)
 
 ![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/censorship_flow_overview.png)
 
