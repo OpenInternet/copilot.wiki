@@ -5,16 +5,11 @@
 |||
 |---|---|
 |AdIDS Category|[Deepening](https://www.level-up.cc/leading-trainings/training-curriculum/deepening) [10]|
-|Parent Sub-topic(s):|[Anonymity & Circumvention](https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention) [11]|
-||[Secure Browsing](https://www.level-up.cc/leading-trainings/training-curriculum/secure-browsing) [12]|
+|Parent Sub-topic(s):|[Anonymity & Circumvention](https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention) [11], [Secure Browsing](https://www.level-up.cc/leading-trainings/training-curriculum/secure-browsing) [12]|
 |Duration|30+ minutes|
-|Platforms|[Linux](https://www.level-up.cc/platform/linux) [13]|
-||[Mac OS](https://www.level-up.cc/platform/mac-os) [14]|
-||[Windows](https://www.level-up.cc/platform/windows) [15]|
+|Platforms|[Linux](https://www.level-up.cc/platform/linux) [13], [Mac OS](https://www.level-up.cc/platform/mac-os) [14]|, [Windows](https://www.level-up.cc/platform/windows) [15]|
 |Summary|Participants will learn how to use the Tor Browser Bundle for anonymity and circumvention.|
-|Credits|Lindsay Beck|
-||Chris Walker|
-||Seamus Tuohy|
+|Credits|Lindsay Beck, Chris Walker,Seamus Tuohy|
 ||Last Updated|June 2015|
 
 Materials to Prepare:
