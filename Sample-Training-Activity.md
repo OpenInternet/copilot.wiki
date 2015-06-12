@@ -7,7 +7,7 @@
 * [Preparation](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#preparation)
 * [Tor Browser Bundle Hands-On Steps](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#tor-browser-bundle-hands-on-steps)
   * [1. Show the public IP address of the training room's Internet connection](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#1-show-the-public-ip-address-of-the-training-rooms-internet-connection)
-  * [2. TODO: Show the websites blocked by Co-Pilot](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#2-todo-show-the-websites-blocked-by-co-pilot)
+  * [2. Show the websites blocked by Co-Pilot](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#2-show-the-websites-blocked-by-co-pilot)
   * [3. Show the public IP address of the Tor "exit relay"](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#3-show-the-public-ip-address-of-the-tor-exit-relay)
   * [4. Show how the websites blocked by Co-Pilot are now accessible](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#4-show-how-the-websites-blocked-by-co-pilot-are-now-accessible)
   *[5. Show how to select a new path through the Tor network](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#5-show-how-to-select-a-new-path-through-the-tor-network)
@@ -67,7 +67,7 @@ In this exercise, participants will use the Tor Browser Bundle to create an anon
 
 -   Invite participants to visit the site themselves, using their own devices.
 
-2. TODO: Show the websites blocked by Co-Pilot
+2. Show the websites blocked by Co-Pilot
 -----------------------------------------------------
 
 -   In a browser, visit site that you blocked with Co-Pilot
