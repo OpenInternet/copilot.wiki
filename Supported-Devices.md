@@ -1,10 +1,9 @@
 
 
 | Name | Supported | Open-Source Software support | Open-Source Hardware | Sub 100$ device | Pocket Sized<sup>1</sup>   | Weight |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | Bananna Pi| :x:|:white_check_mark: | :white_check_mark: |  :white_check_mark: | :white_check_mark: | 48g |
 |Beagle Bone Black |:white_check_mark: |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|40g|
-
 |MinnowBoard|:x:|:white_check_mark:|:white_check_mark:|:x:|:x:|119g|
 |ODROID-U3|:white_check_mark: |:white_check_mark:|:interrobang:<sup>2</sup>|:white_check_mark:|:white_check_mark:|78g|
 |HummingBoard|:x:|:interrobang:<sup>3</sup>|:x:|:white_check_mark:|:white_check_mark:|48g|
