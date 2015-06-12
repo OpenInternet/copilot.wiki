@@ -147,20 +147,21 @@ Additional Resources:
 
  
 **Links**
- [1] https://whatismyip.com\
- [2] http://whatismyipaddress.com\
- [3] https://www.whatismyip.com\
- [4] http://whatismyipaddress.com/\
- [5] http://www.whatismyipaddress.com\
- [6] https://www.eff.org/pages/tor-and-https\
- [7] https://check.torproject.org\
- [8] https://www.level-up.cc/leading-trainings/training-curriculum/secure-software-update\
- [9] https://check.torproject.org/\
- [10] https://www.level-up.cc/leading-trainings/training-curriculum/deepening\
- [11] https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention\
- [12] https://www.level-up.cc/leading-trainings/training-curriculum/secure-browsing\
- [13] https://www.level-up.cc/platform/linux\
- [14] https://www.level-up.cc/platform/mac-os\
- [15] https://www.level-up.cc/platform/windows\
- [16] https://www.level-up.cc/print/316\
- [17] https://www.level-up.cc/printpdf/316\
+[1]: https://whatismyip.com\
+[2]: http://whatismyipaddress.com\
+[3]: https://www.whatismyip.com\
+[4]: http://whatismyipaddress.com/\
+[5]: http://www.whatismyipaddress.com\
+[6]: https://www.eff.org/pages/tor-and-https\
+[7]: https://check.torproject.org\
+[8]: https://www.level-up.cc/leading-trainings/training-curriculum/secure-software-update\
+[9]: https://check.torproject.org/\
+[10]: https://www.level-up.cc/leading-trainings/training-curriculum/deepening\
+[11]: https://www.level-up.cc/leading-trainings/training-curriculum/anonymity-circumvention\
+[12]: https://www.level-up.cc/leading-trainings/training-curriculum/secure-browsing\
+[13]: https://www.level-up.cc/platform/linux\
+[14]: https://www.level-up.cc/platform/mac-os\
+[15]: https://www.level-up.cc/platform/windows\
+[16]: https://www.level-up.cc/print/316\
+[17]: https://www.level-up.cc/printpdf/316\
+
