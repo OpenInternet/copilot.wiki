@@ -3,26 +3,16 @@
 **Table Of Contents**
 
 * [Curricula Information](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#level-up-curricula-information)
-
 * [Materials to Prepare](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#materials-to-prepare)
-
 * [Preparation](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#preparation)
-
 * [Tor Browser Bundle Hands-On Steps](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#tor-browser-bundle-hands-on-steps)
-
   * [1. Show the public IP address of the training room's Internet connection](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#1-show-the-public-ip-address-of-the-training-rooms-internet-connection)
-
   * [2. TODO: Show the websites blocked by Co-Pilot](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#2-todo-show-the-websites-blocked-by-co-pilot)
-
   * [3. Show the public IP address of the Tor "exit relay"](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#3-show-the-public-ip-address-of-the-tor-exit-relay)
-
   * [4. Show how the websites blocked by Co-Pilot are now accessible](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#4-show-how-the-websites-blocked-by-co-pilot-are-now-accessible)
-
   *[5. Show how to select a new path through the Tor network](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#5-show-how-to-select-a-new-path-through-the-tor-network)
-
   *[6. Ask participants to repeat this exercise, until they demonstrate that they can use the Tor Browser Bundle successfully. Then, explain that:](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#6-ask-participants-to-repeat-this-exercise-until-they-demonstrate-that-they-can-use-the-tor-browser-bundle-successfully-then-explain-that)
-
-*[Additional Resources](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#additional-resources)
+* [Additional Resources](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity#additional-resources)
 
 
 ## [Level-Up](https://www.level-up.cc/about) Curricula Information
