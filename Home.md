@@ -1,5 +1,9 @@
-### Welcome to the co-pilot wiki!
+![Co-Pilot Logo](https://raw.github.com/wiki/openinternet/co-pilot/images/copilot_logo.png)
 
-We will be using this wiki to keep all documentation for the design, development, and use of the Co-Pilot project.
+An easy to use **censorship simulating** access point.
 
-###The current project pages can be found to the right of this text in the "Pages" drop-down box.
+| **About Co-Pilot** | **Trainer Guides** | **Developer Guides** |
+|---|---|---|
+| [about](https://github.com/OpenInternet/co-pilot/wiki/About)|[Setup Guide](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide)|[Installation Guide](https://github.com/OpenInternet/co-pilot/wiki/Install-Guide)|
+|[Glossary](https://github.com/OpenInternet/co-pilot/wiki/Glossary)||[Plugin Guide](https://github.com/OpenInternet/co-pilot/wiki/Plugin-Guide)|
+|||[Technical Atchitecture](https://github.com/OpenInternet/co-pilot/wiki/Technical-Architecture)|
