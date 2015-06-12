@@ -4,8 +4,6 @@
 * [Plugins](https://github.com/OpenInternet/co-pilot/wiki/Technical-Architecture#plugins)
 
 
-### Censorship System
-
 ![Image of trainer configuration interface](https://raw.github.com/wiki/openinternet/co-pilot/images/censorship_flow_overview.png)
 
 ## Configuration Interface
