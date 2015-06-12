@@ -11,7 +11,7 @@
 |Summary|Participants will learn how to use the Tor Browser Bundle for anonymity and circumvention.|
 |Credits|Lindsay Beck, Chris Walker,Seamus Tuohy|
 |license|[Creative Commons Attribution-Share Alike Unported 3.0](https://creativecommons.org/licenses/by-sa/3.0/)|
-|**Source URL:**|https://www.level-up.cc/leading-training/training-curriculum/deepening/using-tor-browser-bundle|
+|Source URL|[Using The Tor Browser Bundle](https://www.level-up.cc/leading-training/training-curriculum/deepening/using-tor-browser-bundle)|
 |Last Updated|June 2015|
 
 Materials to Prepare:
