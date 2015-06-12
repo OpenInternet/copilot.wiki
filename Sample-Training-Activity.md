@@ -2,6 +2,8 @@
 
 ## Level-Up Curricula Information
 
+|Category|info|
+|----|---|
 |AdIDS Category|[Deepening](https://www.level-up.cc/leading-trainings/training-curriculum/deepening)
 [10]|
 |Parent Sub-topic(s):|[Anonymity &
