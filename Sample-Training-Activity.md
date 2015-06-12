@@ -23,14 +23,14 @@ Materials to Prepare:
     quite large, so it's a good idea to prepare this ahead of time,
     especially if you have a slow Internet connection in the training
     room.
--   A Co-Pilot censorship simulating access point kit.
+-   [A Co-Pilot censorship simulating access point kit.](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#what-you-will-need)
 
 Preparation:
 ==================================
 
 - Before the training begins turn on the co-pilot device.
 - If you have not yet configured your Co-Pilot device follow the [configuration instructions](https://github.com/OpenInternet/co-pilot/wiki/Configuring-Co-Pilot) provided on the Co-Pilot wiki.
-- Create a new "censorship" profile that targets a widely known website that participants are likely to have not visited recently. (e.g Disney.com, .gov, hotmail)
+- [Create a new "censorship" profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#step-6-create-a-new-profile-optional) that targets a widely known website that participants are likely to have not visited recently. (e.g Disney.com, .gov, hotmail)
 - Instruct the participants to connect to the access point being provided by Co-Pilot (by default this will be **copilot**.
 
 Tor Browser Bundle Hands-On Steps:
