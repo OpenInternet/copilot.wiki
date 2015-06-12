@@ -48,10 +48,40 @@ environments.
 
 ## Interviews
 
+Follow-up interviews occurred with a select number of trainers and developers identified during the survey phase. These interviews guided both the back and front-end development of the tool.
+
+### Profiles
+
+* sharing profiles is necessary; and a way to centralize profiles that trainers are creating
+* need to be able to easily and quickly switch from one scenario to another
+* profiles to mimic different country environments is useful
+* pre-loaded profiles for specific countries
+
+### Verification of tool
+
+* highly useful for participants to verify tool is working and will work in local environment
+
+### Throttling-specific (varied by trainer)
+
+* useful for specific cases
+* helpful in mimicking the home environment if bandwidth at training location is significantly different
+  * helps avoid the “bait and switch situation”
+  * accurate expectations for tool’s abilities in home environment
+
+### Ethernet
+
+* most concerned if there was a work around if Ethernet connection is not readily available
+
+### Documentation
+
+* explanatory material on basic concepts for the non-technical trainer is necessary (e.g. basic protocol knowledge, http vs https, additional technical terms, etc)
+* specific use-cases and examples
+* generic curriculum built-out
+
 
 ## Think Aloud Testing of Wire-frames
 
-For in-depth outputs of the think-aloud testing process you can [read the issue exploring the direct outcomes of this process](https://github.com/OpenInternet/co-pilot/issues/33).
+A smaller group of trainers were asked to "walk through" paper [wireframes](https://github.com/OpenInternet/co-pilot/issues/18) of the prototype's future interface as if it were a working prototype. For in-depth outputs of the think-aloud testing process you can [read the issue exploring the direct outcomes of this process](https://github.com/OpenInternet/co-pilot/issues/33).
 
 ### General Takeaways
 
@@ -59,7 +89,6 @@ For in-depth outputs of the think-aloud testing process you can [read the issue 
 * disclaimers should be added (specifically regarding any traces of Co-Pilot that may be left behind for both the trainer and trainee)
 * set-up trainer password, access point name and password first; then tutorial on how to create a rule and profile
 * ensure both arrows and numbers in the tutorial can navigate the user back-and-forth
-
 
 ## Technical Requirements
 
