@@ -1,6 +1,6 @@
-# Tor Browser Bundle
+# Tor Browser Bundle Curricula 
 
-## Level-Up Curricula Information
+## [Level-Up](level-up.cc) Curricula Information
 
 |***|***|
 |---|---|
@@ -10,6 +10,8 @@
 |Platforms|[Linux](https://www.level-up.cc/platform/linux) [13], [Mac OS](https://www.level-up.cc/platform/mac-os) [14], [Windows](https://www.level-up.cc/platform/windows) [15]|
 |Summary|Participants will learn how to use the Tor Browser Bundle for anonymity and circumvention.|
 |Credits|Lindsay Beck, Chris Walker,Seamus Tuohy|
+|license|[Creative Commons Attribution-Share Alike Unported 3.0](https://creativecommons.org/licenses/by-sa/3.0/)|
+|**Source URL:**|https://www.level-up.cc/leading-training/training-curriculum/deepening/using-tor-browser-bundle|
 |Last Updated|June 2015|
 
 Materials to Prepare:
@@ -142,11 +144,6 @@ Additional Resources:
     properly on your machine
  
 
-All content on this site is available under a [Creative Commons
-Attribution-Share Alike Unported
-3.0](https://creativecommons.org/licenses/by-sa/3.0/) license by
-multiple authors.
-
 Except where otherwise noted, content is licensed by
 [Internews](https://www.internews.org/) for attribution to LevelUp.
 
@@ -162,11 +159,10 @@ Fingerprint: 8EF3 5BB8 8738 1EEB 87D8 CA4C 207B FB95 91A6 38BE
 
 * * * * *
 
-**Source URL:**
-https://www.level-up.cc/leading-training/training-curriculum/deepening/using-tor-browser-bundle
+
 
 **Links**\
-[1] https://whatismyip.com\
+ [1] https://whatismyip.com\
  [2] http://whatismyipaddress.com\
  [3] https://www.whatismyip.com\
  [4] http://whatismyipaddress.com/\
