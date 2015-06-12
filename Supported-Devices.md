@@ -33,7 +33,7 @@ The following devices have been tested and found to work with the Co-Pilot platf
 
 ## Devices Being Considered for Support
 
-The following devices have *not** been tested with the Co-Pilot platform. But, because they are supported by Offensive Securities Kali-Linux Build System they will be reviewed for support when we get money to purchase them. We would love to know if you install Co-Pilot on these devices so that we know if they will work or not.
+The following devices have *not** been tested with the Co-Pilot platform. But, because they are supported by [Offensive Securities Kali-Linux Build System](https://www.offensive-security.com/kali-linux-vmware-arm-image-download/#) they will be reviewed for support when we get money to purchase them. We would love to know if you install Co-Pilot on these devices so that we know if they will work or not.
 
 ### CompuLab - Utilite & TrimSlice
 
