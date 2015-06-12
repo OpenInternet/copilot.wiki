@@ -1,6 +1,6 @@
 # Co-Pilot Configuration Guide
 
-## BeagleBone Black Edition
+## BeagleBone Black Initial Configuration
 
 ### What You Will Need
 
@@ -33,12 +33,13 @@ These instructions are for the [BeagleBone Black version of Co-Pilot.](https://w
 - Connect to the **copilot** access point.
 - Type in the password **copilot_pass**.
 
-### Step 4: Open a web browser and enter **copilot.local:8080**
-You are now at the co-pilot page.
+### Step 4: Open a web browser and enter "copilot.local:8080"
 
 ![Browser accessing the copilot trainer interface](https://raw.github.com/wiki/openinternet/co-pilot/images/browser_copilot_url.png)
 
-### Step 5: Fill out the initial configuration page
+### Step 5: Fill out the initial settings
+
+![Settings Page](https://raw.github.com/wiki/openinternet/co-pilot/images/config_interface.png)
 
 - Access Point Name
 This is the name you would like the Co-Pilot access point to advertise. This will be the wireless network name that you and students use to access Co-Pilot.
@@ -51,52 +52,97 @@ Type in a password that will allow you to access the Co-Pilot interface. This pa
 
 **NOTE: The setting on this page take place immediately. Once you have submitted this page you will have to reconnect to the wireless access point using the *Access Point Name* and *Access Point Password* you entered here to continue using co-pilot.**
 
-### Step 6: Create a new "profile" (OPTIONAL)
 
-- Under the menu choose the **new** item.
+## BeagleBone Black Advanced Configuration
+
+### Create a new profile
+
+- Open the menu in the top left corner and choose the **New** item.
+
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
+
 - target
 - action
 - sub-target
 - Save
 - Choose Co-Pilot
 
-### Step 7: Load a profile (OPTIONAL)
+### Load a profile
 
-- Under the menu choose the **load** item.
+
+- Open the menu in the top left corner and choose the **Load** item.
+
+
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/load_profile.png)
 - ...
 
-### Step 8: Edit your current profile (OPTIONAL)
-
-- Under the menu choose the **edit** item.
-- ...
+### Edit your current profile
 
 
-### Step 9: Download your current profile (OPTIONAL)
+- Open the menu in the top left corner and choose the **Edit** item.
 
-- Under the menu choose the **edit** item.
-- ...
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
+
+- Add or remove rules as discussed in [step six]()
+- Click the **Save & Apply** Button.
+- In the Save Dialogue that appears click the **Co-Pilot** button.
+
+![Profile Page Save and Apply Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_save_n_apply.png)
+
+### Download your current profile
 
 
-### Step 10: Upload a profile (OPTIONAL)
+- Open the menu in the top left corner and choose the **Edit** item.
 
-- Under the menu choose the **load** item.
-- ...
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_interface.png)
+
+- Click the **Save & Apply** Button.
+- In the Save Dialogue that appears click the **Download** button.
+
+![Profile Page Save and Apply Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_save_n_apply.png)
 
 
-### Step 11: Change the wireless password students will use to access co-pilot (OPTIONAL)
+### Upload a profile
+
+
+- Open the menu in the top left corner and choose the **Load** item.
+
+![Profile Page](https://raw.github.com/wiki/openinternet/co-pilot/images/load_profile.png)
+
+- Click the **Browse...** button.
+- Select the profile you would like to upload using the *file browser* dialogue that appears.
+- The name of your profile will now be displayed. (In the example image below my profile is named *my_profile.config*)
+
+![Upload Profile Name](https://raw.github.com/wiki/openinternet/co-pilot/images/upload_prof_name.png)
+
+- Click the **Upload** button.
+- You will be redirected to the *Profile Page* to edit or apply the uploaded profile.
+
+
+### Change the wireless password students will use to access co-pilot
+
 **NOTE: This activity will require you to reconnect to the access point when you have finished.**
 
-- Under the menu choose the **config** item.
-- click on configure
-- In the "AP password" text box type in the new password
-- re-type the password in the confirmation text box directly below the "AP password" text box.
-- click the save button at the bottom of the page.
-- Type your current "Co-Pilot Password" in the text box that appears and click the submit button.
+- Open the menu in the top left corner and choose the **Settings** item.
+
+![Settings Page](https://raw.github.com/wiki/openinternet/co-pilot/images/config_interface.png)
+
+- In the **Access Point Password** text box type in the new password
+- Re-type the password in the **Repeat Access Point Password** text box that follows.
+- click the **Submit** button at the bottom of the page.
+- Type your current "Co-Pilot Password" in the text box that appears and click the **submit** button.
+
+![Settings Password Confirmation Dialogue](https://raw.github.com/wiki/openinternet/co-pilot/images/settings_pass_confirm.png)
+
 - Congratulations! You have changed the access point password.
-- You will now need to disconnect from the access point and re-connect with the new password.
 
-### Step 9: Check the current status
+*REMINDER: You will now need to disconnect from the access point and re-connect with the new password.*
 
-- Under the menu choose the **status** item.
-- The current access-point name that co-pilot is advertising will be shown next to the "__________" option
-- The profile that is currently in use will be shown next to the "__________" option
+### Check the current status of your Co-Pilot Device
+
+- Open the menu in the top left corner and choose the **Info** item.
+
+![Co-Pilot Information Page](https://raw.github.com/wiki/openinternet/co-pilot/images/info_interface.png)
+
+- The profile that is currently in use will be labeled **Profile:**. In the image above the profile being used is named **yahoo**.
+- The current access-point name that co-pilot is advertising will be labeled **Access Point Name:**. In the image above the profile being used is named **my_copilot**.
