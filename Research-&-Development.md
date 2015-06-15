@@ -55,7 +55,7 @@ environments.
 
 ## Interviews
 
-Follow-up interviews occurred with a select number of trainers and developers identified during the survey phase. These interviews guided both the back and front-end development of the tool.
+Follow-up interviews occurred with a select number of trainers and developers identified during the survey phase. These interviews guided both the back and front-end development of the tool. [An overview of the key findings from this process](https://github.com/OpenInternet/co-pilot/issues/27) can be found below.
 
 ### Profiles
 
