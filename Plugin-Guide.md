@@ -77,7 +77,9 @@ You will then need to add your config file to the configs that it watches. You d
 ```
 config_handle.add_config("MYCONFFILE", "MYSUPERVISORNAME")
 ```
+
 Replace ```MYSUPERVISORNAME``` with the name you gave your program in your ```supervisor.conf``` file. 
+
 Replace ```MYCONFFILE``` with the ```config_file``` value from your configuration file.
 
 ## How do I install a plugin?
