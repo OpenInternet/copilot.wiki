@@ -47,7 +47,38 @@ An empty file that allows co-pilot to use this folder as a package.
 
 ### Creating a config file
 
+#### Example Config
+
+```
+[info]
+name = my_config
+config_file = my_plugin.conf
+target = "website"
+actions = fake
+          block
+# The directory that co-pilot should store your config files in
+directory = /tmp/copilot/
+
+[package]
+pkg_specific001 = this
+pkg_specific002 = that
+another_thing = other
+```
+
 ### Adding a watchdog rule
+
+Currently adding a watchdog rule is the only place where you will need to edit an existing piece of code. This will be streamlined in the future.
+
+To edit this you will first need to open the [watchdog script](https://github.com/OpenInternet/co-pilot/blob/master/bin/watch_config).
+
+You will then need to add your config file to the configs that it watches. You do this by adding the following line into the [main configuration block.](https://github.com/OpenInternet/co-pilot/blob/d200e33c896593314c751301faadd24e6015a8f0/bin/watch_config#L39-L45) 
+
+
+```
+config_handle.add_config("MYCONFFILE", "MYSUPERVISORNAME")
+```
+Replace ```MYSUPERVISORNAME``` with the name you gave your program in your ```supervisor.conf``` file. 
+Replace ```MYCONFFILE``` with the ```config_file``` value from your configuration file.
 
 ## How do I install a plugin?
 
