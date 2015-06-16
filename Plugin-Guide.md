@@ -51,18 +51,21 @@ An empty file that allows co-pilot to use this folder as a package.
 
 ```
 [info]
+# The name of your plugin.
 name = my_config
+
+# The name of the configuration file that Co-Pilot should write to.
 config_file = my_plugin.conf
+
+# The target(s) you would like trainers to be able to choose from.
 target = "website"
+
+# The action(s) you would like trainers to be able to choose from.
 actions = fake
           block
+
 # The directory that co-pilot should store your config files in
 directory = /tmp/copilot/
-
-[package]
-pkg_specific001 = this
-pkg_specific002 = that
-another_thing = other
 ```
 
 ### Adding a watchdog rule
