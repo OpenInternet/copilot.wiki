@@ -9,7 +9,7 @@ An example plugin can be found in [the docs repository](https://github.com/OpenI
 
 * package.conf
 
-The configuration file for the package.
+The configuration file for the package. **REQUIRED**
 
 * supervisor.conf
 
@@ -17,7 +17,7 @@ The supervisor program configuration that you want added to the final supervisor
 
 * config.py
 
-The python file that contains the ```ConfigWriter``` object used to write and validate configs.
+The python file that contains the ```ConfigWriter``` object used to write and validate configs. **REQUIRED**
 
 * install
 
@@ -25,11 +25,11 @@ The executable script that is used to install and configure the package.
 
 * start
 
-The executable script that is used to start and clean up after the package.
+The executable script that is used to start and clean up after the package. **REQUIRED**
 
 * \__init\__.py
 
-An empty file that allows co-pilot to use this folder as a package.
+An empty file that allows co-pilot to use this folder as a package. **REQUIRED**
 
 ## How do I write a plugin?
 
@@ -43,28 +43,60 @@ An empty file that allows co-pilot to use this folder as a package.
 
 ### Creating a supervisor script
 
+Co-Pilot uses [Supervisor](http://supervisord.org) to control starting, stopping, and restarting its plugins. If you create a file named ```supervisor.conf``` in your plugin directory Co-Pilot will append it to the existing supervisor.conf. This file should be a [valid supervisor program configuration section](http://supervisord.org/configuration.html#program-x-section-settings).
+
+#### Example Supervisor Script
+
+```
+[program:myplugin]
+command = /home/www/copilot/copilot/plugins/myplugin/start
+directory = /home/www/copilot/copilot/plugins/myplugin
+user = root
+autostart=true
+autorestart=true
+```
+
 ### Creating a start script
 
 ### Creating a config file
+
+#### The info header
+
+A configuration file must start with an *info header* that looks like the following:
+
+```
+[info]
+```
+
+#### Valid Values
+
+**name:** The name of your plugin.
+
+**config_file:** The name of the configuration file that Co-Pilot should write to.
+
+**target:** The target(s) you would like trainers to be able to choose from.
+
+**actions:**The action(s) you would like trainers to be able to choose from.
+
+**directory:** The directory that co-pilot should store your config files in
+
+#### Required Values
+
+The following values are required.
+
+* name
+* config_file
+* directory
 
 #### Example Config
 
 ```
 [info]
-# The name of your plugin.
 name = my_config
-
-# The name of the configuration file that Co-Pilot should write to.
 config_file = my_plugin.conf
-
-# The target(s) you would like trainers to be able to choose from.
 target = "website"
-
-# The action(s) you would like trainers to be able to choose from.
 actions = fake
           block
-
-# The directory that co-pilot should store your config files in
 directory = /tmp/copilot/
 ```
 
