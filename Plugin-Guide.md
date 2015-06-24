@@ -182,7 +182,50 @@ This function takes a single rule, checks if that rule is valid, transforms and 
 action, target, sub_target = rule[0], rule[1], rule[2]
 ```
 
+###### Example
+[This example is pulled directly from the DNS plugin.](https://github.com/OpenInternet/co-pilot/blob/master/copilot/plugins/dns/config.py#L18-L36)
+```
+action, target, sub = rule[0], rule[1], rule[2]
+_rule, _domain, _address = "", "", ""
+log.debug("Adding rule {0} {1} {2}".format(action, target, sub))
+try:
+    _domain = self.get_dns(sub)
+except ValueError as err:
+    log.warning("Could not add rule. Invalid Target.")
+    raise ValueError(err)
+if action == "block":
+    log.debug("Found a blocking role. Setting address to localhost (127.0.0.1).")
+    _address = "127.0.0.1"
+elif action == "redirect":
+    log.debug("Found a redirection role. Setting address to default AP address (192.168.12.1).")
+    _address = "192.168.12.1"
+_rule = "{0} = {1}\n".format(_domain, _address)
+self._rules.append(_rule)
 
+```
+
+
+##### name
+desc
+###### Args:
+* arg: desc
+```
+ex
+```
+###### Example
+```
+```
+
+##### name
+desc
+###### Args:
+* arg: desc
+```
+ex
+```
+###### Example
+```
+```
 
 
 #### How data is passed to a Plugin
