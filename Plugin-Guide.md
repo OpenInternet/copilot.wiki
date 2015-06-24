@@ -96,6 +96,7 @@ directory = /tmp/copilot/
 
 ### Creating an install script
 
+
 ### Creating a supervisor script
 
 Co-Pilot uses [Supervisor](http://supervisord.org) to control starting, stopping, and restarting its plugins. If you create a file named ```supervisor.conf``` in your plugin directory Co-Pilot will append it to the existing supervisor.conf. This file should be a [valid supervisor program configuration section](http://supervisord.org/configuration.html#program-x-section-settings).
@@ -156,6 +157,8 @@ main
 
 Your plugin will have different configuration file needs than any other program. To handle this we have created a [Python based "configuration writer" class](https://github.com/OpenInternet/co-pilot/blob/master/copilot/models/config.py#L140-L204) that can be customized to write all manner of configuration files. [You can see an example of a customized config writer in the DNS plugin](https://github.com/OpenInternet/co-pilot/blob/master/copilot/plugins/dns/config.py)
 
+#### Minimal Configuration Example
+
 Below is the most minimal example of a config writer plugin. This plugin will take rules that are passed to it and write them directly to the file specified in its profile without modifying them.
 
 ```
@@ -166,6 +169,24 @@ class ConfigWriter(Config):
         super(ConfigWriter, self).__init__()
         self.config_type = "MY_PLUGIN_NAME"
 ```
+
+#### The structure and API for ConfigWriter
+
+##### add_rule
+
+This function takes a single rule, checks if that rule is valid, transforms and formats the rule, and adds that rule to the self._rules list in a way that can be processed by the writer.
+
+###### Args:
+* rule: A list containing the action, target, and sub-target of a rule as three strings.
+```
+action, target, sub_target = rule[0], rule[1], rule[2]
+```
+
+
+
+
+#### How data is passed to a Plugin
+
 
 
 
