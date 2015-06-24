@@ -49,28 +49,9 @@ A plugin must have a unique name. A plugin name should also be descriptive of it
   * start
   * \__init\__.py
 
-### Adding a package configuration file
-
-### Creating an install script
-
-### Creating a supervisor script
-
-Co-Pilot uses [Supervisor](http://supervisord.org) to control starting, stopping, and restarting its plugins. If you create a file named ```supervisor.conf``` in your plugin directory Co-Pilot will append it to the existing supervisor.conf. This file should be a [valid supervisor program configuration section](http://supervisord.org/configuration.html#program-x-section-settings).
-
-#### Example Supervisor Script
-
-```
-[program:myplugin]
-command = /home/www/copilot/copilot/plugins/myplugin/start
-directory = /home/www/copilot/copilot/plugins/myplugin
-user = root
-autostart=true
-autorestart=true
-```
-
-### Creating a start script
-
 ### Creating a config file
+
+The ```package.conf``` file is a configuration file that Co-Pilot uses to load the package and properly integrate its functionality into the Co-Pilot user interface.
 
 #### The info header
 
@@ -111,6 +92,27 @@ actions = fake
           block
 directory = /tmp/copilot/
 ```
+
+
+### Creating an install script
+
+### Creating a supervisor script
+
+Co-Pilot uses [Supervisor](http://supervisord.org) to control starting, stopping, and restarting its plugins. If you create a file named ```supervisor.conf``` in your plugin directory Co-Pilot will append it to the existing supervisor.conf. This file should be a [valid supervisor program configuration section](http://supervisord.org/configuration.html#program-x-section-settings).
+
+#### Example Supervisor Script
+
+```
+[program:myplugin]
+command = /home/www/copilot/copilot/plugins/myplugin/start
+directory = /home/www/copilot/copilot/plugins/myplugin
+user = root
+autostart=true
+autorestart=true
+```
+
+### Creating a start script
+
 
 ### Adding a watchdog rule
 
