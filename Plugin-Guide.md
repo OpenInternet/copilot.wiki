@@ -113,11 +113,60 @@ autorestart=true
 
 ### Creating a start script
 
-**TODO**
+
+```
+#!/bin/bash
+
+# Setting up the config file for my plugin
+readonly config_file="/tmp/copilot/my_plugin.conf"
+
+# In this simple case we just have to specify that we are using a config file when one exists.
+# You can look at the existing plugins for how they read configuration file values.
+start_create_ap() {
+    if [[ -e $(config_file) ]]; then
+        echo "Starting with a custom config."
+        /usr/bin/my_plugin --config $(config_file)
+    else
+        echo "Starting with the default config."
+        /usr/bin/my_plugin
+    fi
+}
+
+# If you have any cleanup of process' that may need to be reset, killed, etc. you will want to clean them up in a trap function
+cleanup() {
+    killall my_plugin_children
+    exit 0
+}
+
+# In this case, this just calls one program
+# More complex programs may need multiple process' run to set them up.
+main() {
+    start_create_ap
+}
+
+# The trap function for killing all process' missed by supervisor gets set.
+trap 'cleanup' EXIT
+
+# The main function that runs your plugin is called.
+main
+
+```
 
 ### Creating a configuration file writer
 
-**TODO**
+Your plugin will have different configuration file needs than any other program. To handle this we have created a [Python based "configuration writer" class](https://github.com/OpenInternet/co-pilot/blob/master/copilot/models/config.py#L140-L204) that can be customized to write all manner of configuration files. [You can see an example of a customized config writer in the DNS plugin](https://github.com/OpenInternet/co-pilot/blob/master/copilot/plugins/dns/config.py)
+
+Below is the most minimal example of a config writer plugin. This plugin will take rules that are passed to it and write them directly to the file specified in its profile without modifying them.
+
+```
+from copilot.models.config import Config
+
+class ConfigWriter(Config):
+    def __init__(self):
+        super(ConfigWriter, self).__init__()
+        self.config_type = "MY_PLUGIN_NAME"
+```
+
 
 
 ### Adding a watchdog rule
