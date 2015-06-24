@@ -35,7 +35,19 @@ An empty file that allows co-pilot to use this folder as a package. **REQUIRED**
 
 ### Naming your plugin
 
+A plugin must have a unique name. A plugin name should also be descriptive of its functionality so that trainers and other developers can identify the service to restart when profiles are behaving incorrectly.
+
 ### Adding the required files for your plugin
+
+* Fork the [Co-Pilot repository.](https://github.com/OpenInternet/co-pilot)
+* Add a folder in the [plugins directory](https://github.com/OpenInternet/co-pilot/tree/master/copilot/plugins) named similarly to the name of your plugin.
+* Add the following blank files to this repository.
+  * package.conf
+  * supervisor.conf
+  * config.py
+  * install
+  * start
+  * \__init\__.py
 
 ### Adding a package configuration file
 
