@@ -184,46 +184,67 @@ action, target, sub_target = rule[0], rule[1], rule[2]
 
 ###### Example
 [This example is pulled directly from the DNS plugin.](https://github.com/OpenInternet/co-pilot/blob/master/copilot/plugins/dns/config.py#L18-L36)
-```
-action, target, sub = rule[0], rule[1], rule[2]
-_rule, _domain, _address = "", "", ""
-log.debug("Adding rule {0} {1} {2}".format(action, target, sub))
-try:
-    _domain = self.get_dns(sub)
-except ValueError as err:
-    log.warning("Could not add rule. Invalid Target.")
-    raise ValueError(err)
-if action == "block":
-    log.debug("Found a blocking role. Setting address to localhost (127.0.0.1).")
-    _address = "127.0.0.1"
-elif action == "redirect":
-    log.debug("Found a redirection role. Setting address to default AP address (192.168.12.1).")
-    _address = "192.168.12.1"
-_rule = "{0} = {1}\n".format(_domain, _address)
-self._rules.append(_rule)
 
 ```
+def add_rule(self, rule):
+    action, target, sub = rule[0], rule[1], rule[2]
+    _rule, _domain, _address = "", "", ""
+    log.debug("Adding rule {0} {1} {2}".format(action, target, sub))
+    try:
+        _domain = self.get_dns(sub)
+    except ValueError as err:
+        log.warning("Could not add rule. Invalid Target.")
+        raise ValueError(err)
+    if action == "block":
+        log.debug("Found a blocking role. Setting address to localhost (127.0.0.1).")
+        _address = "127.0.0.1"
+    elif action == "redirect":
+        log.debug("Found a redirection role. Setting address to default AP address (192.168.12.1).")
+        _address = "192.168.12.1"
+    _rule = "{0} = {1}\n".format(_domain, _address)
+    self._rules.append(_rule)
+```
 
+##### write
+Opens, and clears, the specified config file and writes the header and then all of the rules for this config. You will only want to modify this if you wish to change the fundamental way that your configuration file writes configs.
 
-##### name
+###### Example
+In this example the write function has been re-written to only write rules, and not write the header text to the config file.
+```
+def write(self):
+        self.prepare()
+        log.debug("Opening config file {0} for writing.".format(self.config_file))
+        with open(self.config_file, 'w+') as config_file:
+            for rule in self._rules:
+                self.write_rule(config_file, rule)
+```
+
+##### write_rule(self, config_file, rule):
 desc
 ###### Args:
-* arg: desc
-```
-ex
-```
+* config_file: 
+A file handler for a config file to write to.
+* rule: 
+A string that should be written to the file.
+
 ###### Example
+An example of an alternative write rule function that shows how it can be modified to fit different use cases.
 ```
 ```
 
-##### name
-desc
+
+##### write_header(self, config_file):
+description
+
 ###### Args:
-* arg: desc
-```
-ex
-```
+
+* config_file: 
+A file handler for a config file to write to.
+
 ###### Example
+
+An example of an alternative write header function that shows how it can be modified to fit different use cases.
+
 ```
 ```
 
