@@ -49,7 +49,7 @@ A plugin must have a unique name. A plugin name should also be descriptive of it
   * start
   * \__init\__.py
 
-### Creating a config file
+### Creating a package config file
 
 The ```package.conf``` file is a configuration file that Co-Pilot uses to load the package and properly integrate its functionality into the Co-Pilot user interface.
 
@@ -112,6 +112,12 @@ autorestart=true
 ```
 
 ### Creating a start script
+
+**TODO**
+
+### Creating a configuration file writer
+
+**TODO**
 
 
 ### Adding a watchdog rule
