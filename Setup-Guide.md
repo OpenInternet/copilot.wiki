@@ -36,23 +36,23 @@ These instructions are for the [BeagleBone Black version of Co-Pilot.](https://w
 
 - A wireless enabled personal computer, phone, or tablet
 
-### Step 1: Attach Wireless Antenna and Ethernet to Co-Pilot
+### Step 1: Attach Wireless Antenna and Plug-in Ethernet
 
 ![BeagleBone Black Being connected to an antenna and ethernet jack](https://raw.github.com/wiki/openinternet/co-pilot/images/bbb_eth.png)
 
 
-### Step 2: Plug in your devices power supply
+### Step 2: Plug in power supply
 
 ![BeagleBone Black Being connected to power](https://raw.github.com/wiki/openinternet/co-pilot/images/bbb_power.png)
 
 - Wait 60 seconds for Co-Pilot to power up.
 
-### Step 3: Connect your personal device to the 'copilot' access point
+### Step 3: Connect personal device to the 'copilot' access point
 
 - Connect to the **copilot** access point.
 - Type in the password **copilot_pass**.
 
-### Step 4: Open a web browser and enter "copilot.local:8080"
+### Step 4: Open a web browser and type in "copilot.local:8080"
 
 ![Browser accessing the copilot trainer interface](https://raw.github.com/wiki/openinternet/co-pilot/images/browser_copilot_url.png)
 
