@@ -1,4 +1,4 @@
-![Co-Pilot Logo](https://raw.github.com/wiki/openinternet/co-pilot/images/plugins_logo.png)
+![Co-Pilot Plugin Logo](https://raw.github.com/wiki/openinternet/co-pilot/images/plugins_logo.png)
 
 ## What is a plugin
 
