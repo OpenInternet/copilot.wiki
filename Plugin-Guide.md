@@ -1,12 +1,16 @@
 ![Co-Pilot Plugin Logo](https://raw.github.com/wiki/openinternet/co-pilot/images/plugins_logo.png)
 
-## What is a plugin
+## What is a Plugin?
 
-All the core functionality of Co-Pilot (censorship and networking) is provided plugins that use the Co-Pilot Plugin Interface. This plugin system allows developers to easily add new censorship, surveillance, or networking functionality to Co-Pilot without a deep understanding of Co-Pilots main code base.
+All the core functionality of Co-Pilot (censorship and networking) is provided plugins that use the Co-Pilot Plugin Interface. This plugin system allows developers to easily add new censorship, surveillance, or networking functionality to Co-Pilot without having in-depth knowledge of how Co-Pilot's back-end works or having had experience working with its underlying code-base. 
 
-## What does a plugin consist of
+## Why Plugins?
 
-An example plugin can be found in [the docs repository](https://github.com/OpenInternet/co-pilot/tree/master/docs/example_plugin).
+The Co-Pilot team [[https://github.com/OpenInternet/co-pilot/issues/25][faced continuous requests]] from developers during [Co-Pilots initial research and development](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development) to add different types of functionality to Co-Pilot. Just as the ability to create tailored censorship profiles was critical to the long-term adoption and use of Co-Pilot for trainers, developers saw the ability for outsiders to extend the Co-Pilot software as vital to its long-term viability as a core digital security training tool. In response to this Co-Pilot was re-engineered to include a plugin system at its core.
+
+## What makes up a plugin?
+
+Plugins are made up of 2 configuration files, one installation script, on start-up script, and a small script to allow the plugin to write, and save, its own configuration files. An example plugin can be found in [the docs repository](https://github.com/OpenInternet/co-pilot/tree/master/docs/example_plugin).
 
 ### Required package files
 
@@ -35,6 +39,8 @@ The executable script that is used to start and clean up after the package. **RE
 An empty file that allows co-pilot to use this folder as a package. **REQUIRED**
 
 ## How do I write a plugin?
+
+In order to support developers using the plugin system the Co-Pilot team also created an [[https://github.com/OpenInternet/co-pilot/tree/master/docs/example_plugin][example plugin]], documentation for creating and installing a plugin (found here), and a [[https://github.com/OpenInternet/co-pilot/wiki/Plugin-Guide#restarting-a-plugin-using-the-copilot-user-interface][plugin management menu]] that allows developers to monitor and restart a plugins from the Co-Pilot web interface.
 
 ### Naming your plugin
 
