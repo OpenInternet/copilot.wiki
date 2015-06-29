@@ -251,6 +251,6 @@ The digital security training community is a loosely knit web of individuals fro
 
 # References
 
-[1] [The full text of the needs assessment survey can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
+[1] [A pdf report of the needs assessment survey can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
 
-[2] [The pdf version of this research and development document can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
+[2] [A pdf version of this research and development document can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_research_and_development.pdf)
