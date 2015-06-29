@@ -117,7 +117,7 @@ Internews has developed its [own research design methodology](http://design.inte
 
 ![feedback](https://raw.github.com/wiki/openinternet/co-pilot/images/feedback.png) Throughout the development process the Co-Pilot team conducted formal and informal demonstrations to trainers and in-depth conversations with developers. These activities helped the team continuously evaluate their [prioritization of findings](https://github.com/OpenInternet/co-pilot/milestones?state=closed) from the original research phase.
 
-![document](https://raw.github.com/wiki/openinternet/co-pilot/images//document.png) Once the Co-Pilot device was completed the Co-Pilot team focused on [documenting](https://github.com/OpenInternet/co-pilot/wiki) Co-Pilot's [setup](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide), [use](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity), and [modification](https://github.com/OpenInternet/co-pilot/wiki/Plugin-Guide),  The team also took time to document their research findings to support future development in this area of work (this document).
+![document](https://raw.github.com/wiki/openinternet/co-pilot/images/document.png) Once the Co-Pilot device was completed the Co-Pilot team focused on [documenting](https://github.com/OpenInternet/co-pilot/wiki) Co-Pilot's [setup](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide), [use](https://github.com/OpenInternet/co-pilot/wiki/Sample-Training-Activity), and [modification](https://github.com/OpenInternet/co-pilot/wiki/Plugin-Guide),  The team also took time to document their research findings to support future development in this area of work (this document).
 
 # 5. Major Findings
 
