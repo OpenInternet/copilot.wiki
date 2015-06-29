@@ -1,4 +1,4 @@
-_NOTE: You can download the [*Co-Pilot Graphic Demonstration Guide* here](https://raw.github.com/wiki/openinternet/co-pilot/docs/graphic_demonstration_setup_guide.pdf)_
+_NOTE: You can download the [*Printable Co-Pilot Graphic Demonstration Guide* here](https://raw.github.com/wiki/openinternet/co-pilot/docs/graphic_demonstration_setup_guide.pdf)_
 
 **Table Of Contents**
 * [Initial Configuration](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#beaglebone-black-initial-configuration)
