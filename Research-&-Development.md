@@ -74,21 +74,21 @@ This report summarizes the major findings, limitations, and future recommendatio
 
 ## 3.1. Findings
 
--   ****Adoption:**** Making Co-Pilot valuable to the trainer community
+-   **Adoption:** Making Co-Pilot valuable to the trainer community
 
--   ****Adaption:**** Ensuring the growth and long-term stability of Co-Pilot
+-   **Adaption:** Ensuring the growth and long-term stability of Co-Pilot
 
 ## 3.2. Limitations
 
--   ****Duty of Care:**** Simulating hostile environments without causing trauma
+-   **Duty of Care:** Simulating hostile environments without causing trauma
 
 ## 3.3. Recommendations
 
--   ****Simulations:**** The creation and sharing of accurate reproductions of regional censorship
+-   **Simulations:** The creation and sharing of accurate reproductions of regional censorship
 
--   ****Context Appropriate:**** Supporting the diversity of training environments
+-   **Context Appropriate:** Supporting the diversity of training environments
 
--   ****Documentation:**** Removing trainer uncertainty
+-   **Documentation:** Removing trainer uncertainty
 
 # 4. Research Approach
 
