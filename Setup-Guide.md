@@ -1,26 +1,41 @@
-_NOTE: You can download the [*Printable Co-Pilot Graphic Demonstration Guide* for BeagleBone Black here](https://raw.github.com/wiki/openinternet/co-pilot/docs/graphic_demonstration_setup_guide.pdf)_
-
 **Table Of Contents**
+
 * [Initial Configuration](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#beaglebone-black-initial-configuration)
+
   * [What You Will Need](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#what-you-will-need)
+
   * [Step 1: Attach Wireless Antenna and Ethernet to Co-Pilot](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#step-1-attach-wireless-antenna-and-ethernet-to-co-pilot)
+
   * [Step 2: Plug in your devices power supply](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#step-2-plug-in-your-devices-power-supply)
+
   * [Step 3: Connect your personal device to the 'copilot' access point](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#step-3-connect-your-personal-device-to-the-copilot-access-point)
+
   * [Step 4: Open a web browser and enter "copilot.local:8080"](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#step-4-open-a-web-browser-and-enter-copilotlocal8080)
+
   * [Step 5: Fill out the initial settings](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#step-5-fill-out-the-initial-settings)
 
 * [Advanced Configuration](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#beaglebone-black-advanced-configuration)
+
   * [Create a new profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#create-a-new-profile)
+
   * [Add a rule to your current profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#add-a-rule-to-your-current-profile)
+
   * [Remove a rule from your current profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#remove-a-rule-from-your-current-profile)
+
   * [Load a profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#load-a-profile)
+
   * [Download your current profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#download-your-current-profile)
+
   * [Upload a profile](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#upload-a-profile)
+
   * [Change the wireless password students will use to access co-pilot](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#change-the-wireless-password-students-will-use-to-access-co-pilot)
+
   * [Check the current status of your Co-Pilot Device](https://github.com/OpenInternet/co-pilot/wiki/Setup-Guide#check-the-current-status-of-your-co-pilot-device)
 
 
 ## BeagleBone Black Initial Configuration
+
+_NOTE: You can download the [*Printable Co-Pilot Graphic Demonstration Guide* for BeagleBone Black here](https://raw.github.com/wiki/openinternet/co-pilot/docs/graphic_demonstration_setup_guide.pdf)_
 
 ### What You Will Need
 
