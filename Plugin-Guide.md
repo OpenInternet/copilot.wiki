@@ -1,6 +1,8 @@
 
 ## What is a plugin
 
+All the core functionality of Co-Pilot (censorship and networking) is provided plugins that use the Co-Pilot Plugin Interface. This plugin system allows developers to easily add new censorship, surveillance, or networking functionality to Co-Pilot without a deep understanding of Co-Pilots main code base.
+
 ## What does a plugin consist of
 
 An example plugin can be found in [the docs repository](https://github.com/OpenInternet/co-pilot/tree/master/docs/example_plugin).
