@@ -1,38 +1,38 @@
 **Table of Contents**
 
-[1. Acknowledgements](#1.-Acknowledgements)
+[1. Acknowledgements](#1-Acknowledgements)
 
-[2. About Internews](#2.-About-Internews)
+[2. About Internews](#2-About-Internews)
 
-[3. Executive Summary](#3.-Executive-Summary)
+[3. Executive Summary](#3-Executive-Summary)
 
-[3.1. Findings](#3.1.-Findings)
+[3.1. Findings](#31-Findings)
 
-[3.2. Limitations](#3.2.-Limitations)
+[3.2. Limitations](#32-Limitations)
 
-[3.3. Recommendations](#3.3.-Recommendations)
+[3.3. Recommendations](#33-Recommendations)
 
-[4. Research Approach](#4.-Research-Approach)
+[4. Research Approach](#4-Research-Approach)
 
-[5. Major Findings](#5.-Major-Findings)
+[5. Major Findings](#5-Major-Findings)
 
-[5.1. Adoption: Making Co-Pilot valuable to the trainer community](#5.1.-Adoption:-Making-Co-Pilot-valuable-to-the-trainer-community)
+[5.1. Adoption: Making Co-Pilot valuable to the trainer community](#51-Adoption-Making-Co-Pilot-valuable-to-the-trainer-community)
 
-[5.2. Adaptation: Ensuring the growth and long-term stability of Co-Pilot](#5.2.-Adaptation:-Ensuring-the-growth-and-long-term-stability-of-Co-Pilot)
+[5.2. Adaptation: Ensuring the growth and long-term stability of Co-Pilot](#52-Adaptation-Ensuring-the-growth-and-long-term-stability-of-Co-Pilot)
 
-[6. Limitations](#6.-Limitations)
+[6. Limitations](#6-Limitations)
 
-[6.1. Duty of Care: Simulating hostile environments without causing trauma](#6.1.-Duty-of-Care:-Simulating-hostile-environments-without-causing-trauma)
+[6.1. Duty of Care: Simulating hostile environments without causing trauma](#61-Duty-of-Care-Simulating-hostile-environments-without-causing-trauma)
 
-[7. Recommendations](#7.-Recommendations)
+[7. Recommendations](#7-Recommendations)
 
-[7.1. Simulations: The creation and sharing of accurate reproductions of regional censorship](#7.1.-Simulations:-The-creation-and-sharing-of-accurate-reproductions-of-regional-censorship)
+[7.1. Simulations: The creation and sharing of accurate reproductions of regional censorship](#71-Simulations-The-creation-and-sharing-of-accurate-reproductions-of-regional-censorship)
 
-[7.2. Context Appropriate: Supporting the diversity of training environments](#7.2.-Context-Appropriate:-Supporting-the-diversity-of-training-environments)
+[7.2. Context Appropriate: Supporting the diversity of training environments](#72-Context-Appropriate-Supporting-the-diversity-of-training-environments)
 
-[7.3. Documentation: Removing trainer uncertainty](#7.3.-Documentation:-Removing-trainer-uncertainty)
+[7.3. Documentation: Removing trainer uncertainty](#73-Documentation-Removing-trainer-uncertainty)
 
-[8. Conclusion](#8.-Conclusion)
+[8. Conclusion](#8-Conclusion)
 
 # 1. Acknowledgements
 
@@ -161,7 +161,7 @@ When asked which types of hostile digital environments would be most beneficial 
 
 > "I'd love it if there was a DNS redirection feature. This is something so fundamental to the Internet that we don't normally pay attention to it." - Initial Survey
 
-The Co-Pilot team focused on implementing the “Domain name system (DNS) blocking and redirection” capabilities during the prototype phase. These types of censorship allow a trainer to specify a number of individual URL's (www.google.com) or a range of URL's (for instance, anything ending in .com), and Co-Pilot will subsequently intercept all participant requests for those URL's. If the trainer chooses to **block** a URL, the participant will be unable to find the location of those websites on the Internet. On the other hand, if the trainer choose to **redirect** a URL, the participant's browser will take them to a webpage that lives on Co-Pilot, which displays random images of graffiti from the [March 2014 censorship of Twitter in Turkey](https://web.archive.org/web/20150609002847/http://www.todayszaman.com/news-342851-turkey-becomes-first-country-ever-to-ban-google-dns.html) instead of their desired website.<sup><a id="fnr.1" name="fnr.1" class="footref" href="#fn.1">1</a></sup>
+The Co-Pilot team focused on implementing the “Domain name system (DNS) blocking and redirection” capabilities during the prototype phase. These types of censorship allow a trainer to specify a number of individual URL's (www.google.com) or a range of URL's (for instance, anything ending in .com), and Co-Pilot will subsequently intercept all participant requests for those URL's. If the trainer chooses to **block** a URL, the participant will be unable to find the location of those websites on the Internet. On the other hand, if the trainer choose to **redirect** a URL, the participant's browser will take them to a webpage that lives on Co-Pilot, which displays random images of graffiti from the [March 2014 censorship of Twitter in Turkey](https://web.archive.org/web/20150609002847/http://www.todayszaman.com/news-342851-turkey-becomes-first-country-ever-to-ban-google-dns.html) instead of their desired website.<sup>[1](#footnoteone)</sup>
 
 From the initial project design, the team was aware of the importance for an [open-source project](https://github.com/OpenInternet/co-pilot) to create an environment that would encourage outside contribution, and adaptation by the community. The digital security tool space is littered with examples of [abandoned](http://truecrypt.sourceforge.net/) and [unfunded](https://openintegrity.org/en) projects that trainers and developers alike have previously praised as vital contributions to the space. This has made developers and trainers wary of new tools, and outright avoid projects that do not have avenues where they can engage. Co-Pilot aimed to support all of these needs by actively using its [GitHub issue queue](https://github.com/OpenInternet/co-pilot/issues)  for most project communication during the brainstorming and development phases, the [project wiki](https://github.com/OpenInternet/co-pilot/wiki) for documentation throughout the project, and by maintaining a clear [roadmap of project goals](https://github.com/OpenInternet/co-pilot/milestones) that documented  [milestones for funded development](https://github.com/OpenInternet/co-pilot/milestones?state=closed) and [research based future milestones](https://github.com/OpenInternet/co-pilot/milestones/Version%201.0) to guide thei contributions of other developers.
 
@@ -244,8 +244,13 @@ Beyond this, greater integration of Co-Pilot documentation into the interface it
 
 The digital security training community is a loosely knit web of individuals from across the globe. These individuals work in a range of hostile environments, and have an even wider range of experience and expertise. The Co-Pilot team applied a human-centered methodology to this community in order to develop a tool that they would not only want to use in their trainings, but a tool that they would want to adapt and build upon in the future. The feedback collected from the training community during this process had a deep impact on the design, development, and future path of the Co-Pilot project. The result of this six month project is a tool that meets the functional needs of the digital security training community and is tied deeply into their existing practices.
 
+# Footnotes
+
+<a name="footnoteone">1</a>: Graffiti was used during the March 2014 censorship to share address' of DNS servers which would, unlike the countries DNS servers, provide the correct address for Twitter.
+
 
 # References
 
 [1] [The full text of the needs assessment survey can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
+
 [2] [The pdf version of this research and development document can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
