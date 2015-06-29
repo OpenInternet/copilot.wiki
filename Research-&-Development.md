@@ -1,110 +1,114 @@
 **Table of Contents**
 
-* [Needs Assessment Survey](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development#needs-assessment-survey)
-* [Interviews](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development#interviews)
-* [Think Aloud Testing](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development#think-aloud-testing-of-wire-frames)
-* [Technical Requirements](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development#technical-requirements)
+[1. Acknowledgements](#1.-Acknowledgements)
+[2. About Internews](#2.-About-Internews)
+[3. Executive Summary](#3.-Executive-Summary)
+[3.1. Findings](#3.1.-Findings)
+[3.2. Limitations](#3.2.-Limitations)
+[3.3. Recommendations](#3.3.-Recommendations)
+[4. Research Approach](#4.-Research-Approach)
+[5. Major Findings](#5.-Major-Findings)
+[5.1. Adoption: Making Co-Pilot valuable to the trainer community](#5.1.-Adoption:-Making-Co-Pilot-valuable-to-the-trainer-community)
+[5.2. Adaptation: Ensuring the growth and long-term stability of Co-Pilot](#5.2.-Adaptation:-Ensuring-the-growth-and-long-term-stability-of-Co-Pilot)
+[6. Limitations](#6.-Limitations)
+[6.1. Duty of Care: Simulating hostile environments without causing trauma](#6.1.-Duty-of-Care:-Simulating-hostile-environments-without-causing-trauma)
+[7. Recommendations](#7.-Recommendations)
+[7.1. Simulations: The creation and sharing of accurate reproductions of regional censorship](#7.1.-Simulations:-The-creation-and-sharing-of-accurate-reproductions-of-regional-censorship)
+[7.2. Context Appropriate: Supporting the diversity of training environments](#7.2.-Context-Appropriate:-Supporting-the-diversity-of-training-environments)
+[7.3. Documentation: Removing trainer uncertainty](#7.3.-Documentation:-Removing-trainer-uncertainty)
+[8. Conclusion](#8.-Conclusion)
 
-## Needs Assessment Survey
+# 1. Acknowledgements
 
-### Introduction 
+The Co-Pilot project was made possible through funding from the Knight Foundation, and continuous support and cooperation of Chris Barr and Nina Zenni.
 
-The  Co‐Pilot team conducted an initial needs assessment to ensure the prototype addresses the core issues  digital security trainers face in the field. The survey was sent to 30 members of the digital security  training community and 20 responses were received. **[The full text of the needs assessment survey can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)**
- 
-The main goals of the survey were two‐fold: 
-  1. to better understand the current environment trainers work in with their participants; 
-  2. to collect and receive feedback from trainers regarding what they would like to see in a training aid such as Co‐Pilot. 
- 
-The  feedback  collected from the training community  will directly  impact  the  design  and creation of  the Co‐Pilot. The initial questions in the survey not only provided background information for the Co‐Pilot project, but also gave the developer valuable information in the back‐end infrastructure design.  The information also provided an overview of the current training environment and highlighted specific issues trainers face in the field. 
+Co-Pilot is a product of Internews' Internet and Communications Technology (ICT) program. Co-Pilot was designed by Seamus Tuohy (Sr.  Technologist and Risk Advisor, ICT Programs) and Megan DeBlois (Program Coordinator, ICT Training Programs). Research implementation was led by Megan DeBlois. Technical development was led by Seamus Tuohy.
 
-### Overview of Main Findings	
- 
-The trainers who completed the survey had a variety of important features for Co‐Pilot, but two 
-themes stood out.  Co‐Pilot must be.... 
- 
-#### Easy to setup and use. 
+We are indebted to the trainers and developers who volunteered their deep knowledge and critical feedback during the research phases of the project. For privacy reasons, we will not list all of your here. A special thanks to Internews' Nick Sera-Leyva for his insights as a trainer and his support with the trainer community
 
-When asked what would cause a trainer to use, or not use a tool like co‐pilot the 
-majority wrote that "ease of setup and use" was critical. 
- 
-#### Configurable to a variety of different environments. 
+We would also like to acknowledge the Internews management team, and specifically Jon Camfield for his technical review and inputs during the peer review processes, and his deep commitment during the development phase of the project.
 
-Trainers want to be able to create,  and switch between, custom censorship 
-environments. 
+# 2. About Internews
 
-### High level overview of the results.
+Internews is an international nonprofit organization whose mission is to empower local media worldwide to give people the news and information they need, the ability to connect and the means to make their voices heard. Formed in 1982, Internews has worked in more than 90 countries, and currently has offices in Africa, Asia, Europe, the Middle East, Latin America and North America. With global expertise and reach, Internews trains media professionals and civil society, introduces innovative media solutions, increases coverage of vital issues and helps establish policies needed for open access to information.
 
-#### Trainer Interface Features 
- 
-* Quick & Easy Setup Interface 
-* Censorship Profile Sharing 
+Internews is a pioneer in developing and enhancing information security tools and practices, increasing the use of circumvention and mobile technologies, and improving secure communication channels to ensure journalists, civil society and human rights defenders have access to independent information. Internews has a robust physical and digital security program with staff who provide extensive support on-the-ground and remotely. The program has managed the development, deployment, and scaling of several new circumvention tools (Tor, Psiphon, Lantern), secure mobile technologies (Orweb, Orbot, ChatSecure), and a wealth of resources (LevelUp, SaferJourno, and SAFETAG) to enable and empower individuals and organizations to better identify and resolve their digital vulnerabilities more effectively.
 
-#### Censorship  Features 
+# 3. Executive Summary
 
-* Configurable to a variety of different environments 
-* Domain name system (DNS) filtering and redirection 
-* Uniform Resource Locator filtering 
+Over the first six months of 2015, Internews' ICT programs, with support from a Knight Prototype Fund Grant, developed Co-Pilot; an open source tool that enables a digital security trainer to simulate hostile digital environments.
 
-#### Hardware Considerations 
+**Problem:** The production of high-quality, effective materials for digital security trainings require significant insight, craftsmanship, testing, iteration, and — crucial to its adoption - support and buy-in from the wider training community. Experienced digital security trainers are very discerning about the materials they use to supplement their trainings, and their acceptance of materials will in turn set norms for novice trainers as they join the community.
 
-* Open‐Source 
-* Sub 100$ device 
-* Not Suspicious Looking 
-* Pocket Sized 
-* Light Weight
+**Objective:** Taking this into consideration, the Co-Pilot team adopted a human-centered design approach to develop this tool, engaging digital security trainers in identifying the requirements and barriers that Co-Pilot needed to address in order to be adopted in this community. The outcome of this process was to develop a cross platform tool for embedded devices that would act as both a wireless hotspot for participants as well as a censorship system.
 
-## Interviews
+This process resulted in the successful development of the Co-Pilot tool, which has the following features:
 
-Follow-up interviews occurred with a select number of trainers and developers identified during the survey phase. These interviews guided both the back and front-end development of the tool. [An overview of the key findings from this process](https://github.com/OpenInternet/co-pilot/issues/27) can be found below.
+-   A wireless hotspot that allows trainers to provide a safe environment for participants to explore censorship.
+-   Easy-to-use interfaces that allows trainers to have fine-grained control of censorship environments.
+-   Pre-loaded [DNS](https://www.youtube.com/watch?v=2ZUxoi7YNgs) censorship plugins for [DNS Blocking and Redirection](https://www.youtube.com/watch?v=4WyVqHVyN5E).
+-   A plugin system that allows developers to easily add new censorship and surveillance functionality.
+-   Support for three [embedded hardware platforms for under $100 USD.](https://github.com/OpenInternet/co-pilot/wiki/Supported-Devices)
 
-### Profiles
+This report summarizes the major findings, limitations, and future recommendations that were derived from the human-centered research & design process of Co-Pilot.
 
-* sharing profiles is necessary; and a way to centralize profiles that trainers are creating
-* need to be able to easily and quickly switch from one scenario to another
-* profiles to mimic different country environments is useful
-* pre-loaded profiles for specific countries
+## 3.1. Findings
 
-### Verification of tool
+-   ****Adoption:**** Making Co-Pilot valuable to the trainer community
+-   ****Adaption:**** Ensuring the growth and long-term stability of Co-Pilot
 
-* highly useful for participants to verify tool is working and will work in local environment
+## 3.2. Limitations
 
-### Throttling-specific (varied by trainer)
+-   ****Duty of Care:**** Simulating hostile environments without causing trauma
 
-* useful for specific cases
-* helpful in mimicking the home environment if bandwidth at training location is significantly different
-  * helps avoid the “bait and switch situation”
-  * accurate expectations for tool’s abilities in home environment
+## 3.3. Recommendations
 
-### Ethernet
+-   ****Simulations:**** The creation and sharing of accurate reproductions of regional censorship
+-   ****Context Appropriate:**** Supporting the diversity of training environments
+-   ****Documentation:**** Removing trainer uncertainty
 
-* most concerned if there was a work around if Ethernet connection is not readily available
+The Co-Pilot team determined that an initial needs assessment was a necessary first step in order to ensure that the Co-Pilot prototype addressed the core issues digital security trainers face in the field. The main goals of the initial needs assessment were two-fold:
 
-### Documentation
+-   to better understand the current environment trainers work in; and
+-   to collect and receive feedback from trainers regarding what they would like to see in a training aid (such as Co-Pilot.)
 
-* explanatory material on basic concepts for the non-technical trainer is necessary (e.g. basic protocol knowledge, http vs https, additional technical terms, etc)
-* specific use-cases and examples
-* generic curriculum built-out
+(https://raw.github.com/wiki/openinternet/co-pilot/images/IN-Design.png)
+
+Internews has developed its [own research design methodology](http://design.internews.org/design-research-101/) through its experience in media development in partnership with Reboot, conducting research in different types of information and media ecosystems in Pakistan. The project produced a highly useful practitioner’s guide to research, laying out a clear and cohesive methodology and approach. The team repurposed this comprehensive methodology, and applied it as the development and design framework for Co-Pilot. To ensure that Co-Pilot meet the needs of the digital security trainer community, the first task that the Co-Pilot team took on was to conduct research to better understand the current training environment, trainer needs, what caused trainers to adopt or reject new methods, materials, and tools, and to identify high-need topics to guide Co-Pilot development. The core of this work was done through desk research, surveys, interviews, and user testing using wireframes while informal research continued throughout the entire process. The team’s deep networks in the digital security community were very useful in having the availability and willing participation of a trusted network of experienced digital security trainers to complete surveys, participate in interviews, and explore the interface. The Co-Pilot team's attendance at trainer and developer events also allowed for invaluable face-to-face access to parts of the community around the world that the team could not otherwise afford to meet with in person.
+
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png)
+
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png) The Co-Pilot team conducted desk research on the technical feasibility and exiting training tool landscape. This desk research continued throughout all research phases to supplement information gained in other phases.
+
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png)
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png)
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png)
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png)
+(https://raw.github.com/wiki/openinternet/co-pilot/images/project_approach.png)
+# 4. Research Approach
+
+# 5. Major Findings
+
+## 5.1. Adoption: Making Co-Pilot valuable to the trainer community
+
+## 5.2. Adaptation: Ensuring the growth and long-term stability of Co-Pilot
+
+# 6. Limitations
+
+# 6.1. Duty of Care: Simulating hostile environments without causing trauma
+
+## 7. Recommendations
+
+## 7.1. Simulations: The creation and sharing of accurate reproductions of regional censorship
+
+## 7.2. Context Appropriate: Supporting the diversity of training environments
+
+## 7.3. Documentation: Removing trainer uncertainty
+
+# 8. Conclusion
 
 
-## Think Aloud Testing of Wire-frames
+# References
 
-A smaller group of trainers were asked to "walk through" paper [wireframes](https://github.com/OpenInternet/co-pilot/issues/18) of the prototype's future interface as if it were a working prototype. For in-depth outputs of the think-aloud testing process you can [read the issue exploring the direct outcomes of this process](https://github.com/OpenInternet/co-pilot/issues/33).
-
-### General Takeaways
-
-* any time there is a change to a password, access point name, rule, or profile - there must be a confirmation that the changes have been saved
-* disclaimers should be added (specifically regarding any traces of Co-Pilot that may be left behind for both the trainer and trainee)
-* set-up trainer password, access point name and password first; then tutorial on how to create a rule and profile
-* ensure both arrows and numbers in the tutorial can navigate the user back-and-forth
-
-## Technical Requirements
-
-The co-pilot is a network deep-packet-inspection and manipulation tool. This tool needs to be a self-contained device running software that is light weight and low cost with as low-overhead as possible.
-
-### light weight & low cost:
-
-The specifications of this tool require that it be a self-contained, small, device. We also need to make a device that a trainer can purchase for a reasonable amount of money. These requirements mean that we need to build a tool that is as streamlined as possible. Traffic monitoring and filtering is memory intensive work and as such those components should be re-used from low-level libraries that have had extensive fine tuning. Using existing fine-tuned libraries will allow us to get a working implementation running on smaller, cheaper hardware.
-
-### low-overhead: 
-
-Building off of existing open-source tools will allow us to promote longevity of the tool. Using well known stable open-source tools will allow us to spend more time making the tool useful. By offloading the core functionality to open-source industry standards we will reduce the research and core-dev time of our staff allowing us to spend more money in this line on items outside of  personnel.
+[1] [The full text of the needs assessment survey can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
+[2] [The pdf version of this research and development document can be downloaded here.](https://raw.github.com/wiki/openinternet/co-pilot/docs/co-pilot_needs_assessment_survey.pdf)
