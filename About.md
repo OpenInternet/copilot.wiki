@@ -12,7 +12,7 @@ This process resulted in the successful development of the Co-Pilot tool, which 
 
 - A wireless hotspot that allows trainers to provide a safe environment for participants to explore censorship.
 - Easy-to-use interfaces that allows trainers to have fine-grained control of censorship environments.
-- Pre-loaded [[https://www.youtube.com/watch?v=2ZUxoi7YNgs][DNS]] censorship plugins for [[https://www.youtube.com/watch?v=4WyVqHVyN5E][DNS Blocking and Redirection]].
+- Pre-loaded [DNS](https://www.youtube.com/watch?v=2ZUxoi7YNgs) censorship plugins for [DNS Blocking and Redirection](https://www.youtube.com/watch?v=4WyVqHVyN5E).
 - A plugin system that allows developers to easily add new censorship and surveillance functionality.
-- Support for three [[https://github.com/OpenInternet/co-pilot/wiki/Supported-Devices][embedded hardware platforms for under $100 USD.]]
+- Support for three [embedded hardware platforms for under $100 USD.](https://github.com/OpenInternet/co-pilot/wiki/Supported-Devices)
 
