@@ -6,7 +6,7 @@ All the core functionality of Co-Pilot (censorship and networking) is provided p
 
 ## Why Plugins?
 
-The Co-Pilot team [[https://github.com/OpenInternet/co-pilot/issues/25][faced continuous requests]] from developers during [Co-Pilots initial research and development](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development) to add different types of functionality to Co-Pilot. Just as the ability to create tailored censorship profiles was critical to the long-term adoption and use of Co-Pilot for trainers, developers saw the ability for outsiders to extend the Co-Pilot software as vital to its long-term viability as a core digital security training tool. In response to this Co-Pilot was re-engineered to include a plugin system at its core.
+The Co-Pilot team [faced continuous requests](https://github.com/OpenInternet/co-pilot/issues/25) from developers during [Co-Pilots initial research and development](https://github.com/OpenInternet/co-pilot/wiki/Research-&-Development) to add different types of functionality to Co-Pilot. Just as the ability to create tailored censorship profiles was critical to the long-term adoption and use of Co-Pilot for trainers, developers saw the ability for outsiders to extend the Co-Pilot software as vital to its long-term viability as a core digital security training tool. In response to this Co-Pilot was re-engineered to include a plugin system at its core.
 
 ## What makes up a plugin?
 
