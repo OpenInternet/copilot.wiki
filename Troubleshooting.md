@@ -1,10 +1,11 @@
 **Table of Contents**
 
-
-
 ## Access Point is Missing
 
 "I did everything correctly, but there is still no co-pilot access point."
+
+**First rule of thumb. If this is the first time you have started your device try removing the dongle, restarting, waiting until it has fully booted up, shutting down, inserting the dongle, and then starting the device up again. I don't know why this works on new installs, but it seems to work in a sampling of the cases.**
+
 
 ### Check if device is starting properly
 
@@ -41,11 +42,21 @@ The output should include something like the following.
 
 This output can be parsed as such:
 
-|environment | script|Wi-Fi interface|Internet interface| AP name| Ap password|
+|env | script|Wi-Fi interface|Internet interface| AP name| AP password|
 |---|---|---|---|---|---|
 | /bin/bash | /use/bin/create_ap | wlan0 | eth0 | copilot | copilot_pass|
 
 
+### Check to make sure the proper interfaces have been created.
+
+```
+ip link list
+```
+
+In this list you should see a ```eth0``` interface, a ```wlan0``` interface, a ```ap0``` interface, and a ```mon.ap0``` interface. If any of these interfaces are missing or are incorrectly names (e.g. ```eth1``` instead of ```eth0`` create_ap is not working properly and may need to be re-configured. 
+
+* If the ```eth0``` interface is missing then you are not connected to the Internet and co-pilot will not be able to create the Wi-Fi interface.
+* If you see ```eth1``` instead of ```eth0`` then your device has its network interfaces confgured  differently than the default on co-pilot. you will need to change the [copilot start script](https://github.com/OpenInternet/co-pilot/blob/master/copilot/plugins/create_ap/start#L3) to use the default ethernet interface on your device.
 
 ## Check the logs
 Get the log messages from create_ap. These will show you any errors as well as the standard output of the create_ap service.
@@ -54,3 +65,5 @@ Get the log messages from create_ap. These will show you any errors as well as t
 cat /var/log/supervisor/create_ap-stderr*
 cat /var/log/supervisor/create_ap-stdout*
 ```
+
+You can attach the errors in the logs to the bottom of an issue you create in the [co-pilot bug tracker](https://github.com/OpenInternet/co-pilot/issues). Feel free to file support issues there. Just make sure to tag it with the "support" label so that we know how to respond to your request.
