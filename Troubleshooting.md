@@ -41,7 +41,7 @@ The output should include something like the following.
 
 This output can be parsed as such:
 
-|environment | script|interface to create wireless on|interface to pull internet from| AP name| Ap password|
+|environment | script|Wi-Fi interface|Internet interface| AP name| Ap password|
 |---|---|---|---|---|---|
 | /bin/bash | /use/bin/create_ap | wlan0 | eth0 | copilot | copilot_pass|
 
