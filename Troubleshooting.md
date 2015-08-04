@@ -47,6 +47,8 @@ This output can be parsed as such:
 | /bin/bash | /use/bin/create_ap | wlan0 | eth0 | copilot | copilot_pass|
 
 
+If this looks different than the co-pilot start up script is not properly setting up the create_ap script. 
+
 ### Check to make sure the proper interfaces have been created.
 
 ```
