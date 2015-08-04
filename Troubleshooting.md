@@ -47,7 +47,7 @@ This output can be parsed as such:
 | /bin/bash | /use/bin/create_ap | wlan0 | eth0 | copilot | copilot_pass|
 
 
-If this looks different than the co-pilot start up script is not properly setting up the create_ap script. 
+If this looks different than the co-pilot start up script is not properly setting up the create_ap script. Use the guidance at the bottom of [check the proper interfaces](https://github.com/OpenInternet/co-pilot/wiki/Troubleshooting#check-to-make-sure-the-proper-interfaces-have-been-created) for how to check the startup script. 
 
 ### Check to make sure the proper interfaces have been created.
 
