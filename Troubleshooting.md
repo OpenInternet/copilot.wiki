@@ -4,7 +4,16 @@
 
 "I did everything correctly, but there is still no co-pilot access point."
 
-**First rule of thumb. If this is the first time you have started your device try removing the dongle, restarting, waiting until it has fully booted up, shutting down, inserting the dongle, and then starting the device up again. I don't know why this works on new installs, but it seems to work in a sampling of the cases.**
+
+
+### Common Problems
+
+* Co-PIlot does not have the proper drivers for your Wi-Fi dongle.
+- please [add a support issue to the bug tracker](https://github.com/OpenInternet/co-pilot/issues) if you determine that this is your problem so that we can help you find the proper drivers (if they exist) and document which Wi-Fi dongles are supported, and how to get them running.
+* Your device does not provide enough power to USB devices to run the Wi-Fi Dongle.
+There are solutions for some devices, the occasionally require powered USB hubs or ripping out fuses in your device (a little excessive in my opinion) 
+* Your device tried to set up the wireless interface before it had an Internet  connection on the Ethernet interface. 
+It sometimes helps to restart the device when connected to the Internet so that it gets a lease and the router is quicker to recognize it. (This is PURE speculation, but it seems to work in a chunk of the tests that I have done.) To do this, remove the dongle, restart, wait until it has fully booted up, shut it down, insert the dongle, and then start the device up again.
 
 
 ### Check if device is starting properly
