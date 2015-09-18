@@ -4,4 +4,4 @@ Frequently Asked Questions
 
 
 
-### How do I reset my admin password if I forget it?
+### How do I reset the *trainer administrator password* if I forget it?
