@@ -46,7 +46,7 @@ ps -ef |grep create
 The output should include something like the following.
 
 ```
-/bin/bash /use/bin/create_ap wlan0 eth0 copilot copilot_pass
+/bin/bash /usr/bin/create_ap wlan0 eth0 copilot copilot_pass
 ```
 
 This output can be parsed as such:
