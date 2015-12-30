@@ -64,19 +64,8 @@ install_geoip() {
 The [quickstart tutorial](https://www.bro.org/sphinx-git/quickstart/index.html) states a few basic configuration changes that need to occur for Bro to run.
 
 > n $PREFIX/etc/node.cfg, set the right interface to monitor.
-
-Since CoPilot will repeadedly be turning on and off I am going to put this change in the startup script instead of the installation script.
-
 > In $PREFIX/etc/networks.cfg, comment out the default settings and add the networks that Bro will consider local to the monitored environment.
-
-
-
-> In $PREFIX/etc/broctl.cfg, change the MailTo email address to a desired recipient and the LogRotationInterval to a desired log archival frequency.
-
-
-
-
-and configure bro
+Since CoPilot will repeatedly be turning on and off I am going to put these changes in the startup script instead of the installation script.
 
 ## Creating a Config Writer
 
@@ -115,6 +104,17 @@ TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
 TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
 TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO
 ```
+
+### Add the local network to the bro config
+
+> In $PREFIX/etc/networks.cfg, comment out the default settings and add the networks that Bro will consider local to the monitored environment.
+
+```sh
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO
+```
+
 
 
 ## Creating a supervisor configuration
