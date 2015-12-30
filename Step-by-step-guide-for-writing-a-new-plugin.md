@@ -10,13 +10,32 @@ I am creating a Bro plugin right now tto do byte-sequence based blocking.
 https://www.bro.org/sphinx-git/install/install.html#installing-bro
 * make a function to install Bro
 
+```sh
+readonly BRO_DIR=/opt/bro
+#Install the actual package
+# https://www.bro.org/sphinx/install/install.html
+install() {
+    echo "installing package $PACKAGE_NAME"
+    cd "$SETUP_DIR"
+    git clone --recursive git://git.bro.org/bro
+    git checkout release/2.4
+    git submodule update --recursive --init
+    cd bro
+    # We want to install bro in a known directory
+    ./configure --prefix="$BRO_DIR"
+    make
+    make install
+}
+
+```
+
 
 Bro can use a series of its own plugins. One line caught my eye when installing bro.
 > LibGeoIP is probably the most interesting and can be installed on most platforms by following the instructions for installing libGeoIP and the GeoIP database.
 
 I have some fun ideas about extending bro in the future by adding blocking rules for all content hosted in one country or another based off of an ip address' GeoIP address. I won't be doing this in the current plugin. But, if I was interested I could follow the [geolocation installation instructions](https://www.bro.org/sphinx-git/frameworks/geoip.html#geolocation) with some code like the below.
 
-```
+```sh
 readonly BRO_DB_DIR=/usr/share/GeoIP
 
 # https://www.bro.org/sphinx/frameworks/geoip.html#geolocation
@@ -67,7 +86,8 @@ The [quickstart tutorial](https://www.bro.org/sphinx-git/quickstart/index.html) 
 I use a simple shell script to identify the current wireless name, and then set out node.cfg. 
 
 ### Identify the wireless interface
-```
+
+```sh
 local wlan_name=$(awk "NR==3 {print \$1}" /proc/net/wireless |grep -E "^w.*$" |sed 's/://')
 
 # If we can't find the wireless name in /proc/net/wireless we should fall back.
@@ -85,7 +105,7 @@ fi
 
 ### Set the node.cfg with the correct interface
 
-```
+```sh
 TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO
 TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
 TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO
