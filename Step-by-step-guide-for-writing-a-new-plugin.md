@@ -32,7 +32,7 @@ install() {
 
 ```
 
-It was after actually running this script that I realized that running this on an embedded device takes AGES. But, that cannot really be helped.
+It was after actually running this script that I realized that compiling & installing this on an embedded device takes AGES. But, that cannot really be helped.
 
 
 Bro can use a series of its own plugins. One line caught my eye when installing bro.
