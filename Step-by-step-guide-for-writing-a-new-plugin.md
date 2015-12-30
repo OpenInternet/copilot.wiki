@@ -32,6 +32,8 @@ install() {
 
 ```
 
+* Installing Bro-Plugins
+
 It was after actually running this script that I realized that compiling & installing this on an embedded device takes AGES. But, that cannot really be helped.
 
 
@@ -64,8 +66,50 @@ install_geoip() {
 The [quickstart tutorial](https://www.bro.org/sphinx-git/quickstart/index.html) states a few basic configuration changes that need to occur for Bro to run.
 
 > n $PREFIX/etc/node.cfg, set the right interface to monitor.
+
+This defaults to eth0. Since we do not support wifi bridging at this time this will work fine. If we add wife-bridging we will need to change to be the interface that create-ap creates.
+
 > In $PREFIX/etc/networks.cfg, comment out the default settings and add the networks that Bro will consider local to the monitored environment.
-Since CoPilot will repeatedly be turning on and off I am going to put these changes in the startup script instead of the installation script.
+
+CoPilot uses create_ap to control its Wi-Fi network creation. Create_ap defaults to 192.168.12.0/24 for its local network so we have hard coded that here.
+
+```sh
+define_local_networks() {
+    # Rewrite the local networks config file
+    # 192.168.12.0/24 is the default create_ap local network space.
+    echo '192.168.12.0/24      Private IP Space' > "$BRO_DIR/etc/networks.cfg"
+}
+```
+
+> In $PREFIX/etc/broctl.cfg, change the MailTo email address to a desired recipient and the LogRotationInterval to a desired log archival frequency.
+
+I don't want e-mails going to anyone so I disable that all here.
+
+```sh
+disable_mail() {
+    # Disable all emails
+    sed -i 's/^MailHostUpDown.*/MailHostUpDown = 0/' "$BRO_DIR/etc/broctl.cfg"
+    sed -i 's/^MinDiskSpace.*/MinDiskSpace = 0/' "$BRO_DIR/etc/broctl.cfg"
+    sed -i 's/^MailConnectionSummary.*/MailConnectionSummary = 0/' "$BRO_DIR/etc/broctl.cfg"
+}
+```
+
+
+I want to make sure that logs are rotated quickly, and that logging expires quickly because of the low memory on these devices. 
+
+```sh
+reduce_logging() {
+    # Logging
+    sed -i 's/^LogRotationInterval.*/LogRotationInterval = 600/' "$BRO_DIR/etc/broctl.cfg"
+    sed -i 's/^LogExpireInterval.*/LogExpireInterval = 1/' "$BRO_DIR/etc/broctl.cfg"
+
+    # Stats logging
+    sed -i 's/^StatsLogEnable.*/StatsLogEnable = 0/' "$BRO_DIR/etc/broctl.cfg"
+    # In case we ever decide to enable stats logging I still want it to expire
+    sed -i 's/^StatsLogExpireInterval.*/StatsLogExpireInterval = 1/' "$BRO_DIR/etc/broctl.cfg"
+}
+```
+
 
 ## Creating a Config Writer
 
