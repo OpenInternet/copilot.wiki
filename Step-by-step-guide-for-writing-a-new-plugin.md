@@ -19,11 +19,11 @@ install() {
     echo "installing package $PACKAGE_NAME"
     cd "$SETUP_DIR"
     git clone --recursive git://git.bro.org/bro
+    cd bro
     # We don't want the development version
     # The 2.4 version works in testing.
     git checkout release/2.4
     git submodule update --recursive --init
-    cd bro
     # We want to install bro in a known directory
     ./configure --prefix="$BRO_DIR"
     make
