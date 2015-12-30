@@ -12,12 +12,15 @@ https://www.bro.org/sphinx-git/install/install.html#installing-bro
 
 ```sh
 readonly BRO_DIR=/opt/bro
+
 #Install the actual package
 # https://www.bro.org/sphinx/install/install.html
 install() {
     echo "installing package $PACKAGE_NAME"
     cd "$SETUP_DIR"
     git clone --recursive git://git.bro.org/bro
+    # We don't want the development version
+    # The 2.4 version works in testing.
     git checkout release/2.4
     git submodule update --recursive --init
     cd bro
