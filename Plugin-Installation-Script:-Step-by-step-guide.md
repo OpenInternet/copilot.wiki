@@ -1,4 +1,3 @@
-# IN PROCESS
 This will walk through my process for creating an install script for a Bro plugin. The Bro Plugin was abandoned,  
 I am creating a Bro plugin
 
