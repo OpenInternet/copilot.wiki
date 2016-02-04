@@ -76,15 +76,15 @@ The error page for when something goes wrong with co-pilot.
 
 #### info
 
-An page that displays all the current co-pilot services and allows the trainer to restart them if they are acting up. 
-
-![plugins page](https://raw.github.com/wiki/openinternet/co-pilot/images/plugins.png)
-
-#### plugins
-
 An info page that gives the current status of the co-pilot device.
 
 ![information page](https://raw.github.com/wiki/openinternet/co-pilot/images/info.png)
+
+#### plugins
+
+An page that displays all the current co-pilot services and allows the trainer to restart them if they are acting up. 
+
+![plugins page](https://raw.github.com/wiki/openinternet/co-pilot/images/plugins.png)
 
 #### Not found (404)
 
