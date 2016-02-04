@@ -40,7 +40,7 @@ An empty file that allows co-pilot to use this folder as a package. **REQUIRED**
 
 ## How do I write a plugin?
 
-In order to support developers using the plugin system the Co-Pilot team also created an [[https://github.com/OpenInternet/co-pilot/tree/master/docs/example_plugin][example plugin]], documentation for creating and installing a plugin (found here), and a [[https://github.com/OpenInternet/co-pilot/wiki/Plugin-Guide#restarting-a-plugin-using-the-copilot-user-interface][plugin management menu]] that allows developers to monitor and restart a plugins from the Co-Pilot web interface.
+In order to support developers using the plugin system the Co-Pilot team also created an [https://github.com/OpenInternet/co-pilot/tree/master/docs/example_plugin](example plugin), documentation for creating and installing a plugin (found here), and a [https://github.com/OpenInternet/co-pilot/wiki/Plugin-Guide#restarting-a-plugin-using-the-copilot-user-interface](plugin management menu) that allows developers to monitor and restart a plugins from the Co-Pilot web interface.
 
 ### Naming your plugin
 
