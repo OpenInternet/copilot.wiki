@@ -14,9 +14,9 @@ Plugins are made up of 2 configuration files, one installation script, on start-
 
 ### Required package files
 
-* package.conf
+* plugin.conf
 
-The configuration file for the package. **REQUIRED**
+The configuration file for the plugin. **REQUIRED**
 
 * supervisor.conf
 
