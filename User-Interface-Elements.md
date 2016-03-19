@@ -6,7 +6,7 @@
 
 * This page assists the user in setting up the trainer password or *admin* password for Co-Pilot so they are able to access the trainer interface.
 
-![Image of trainer setup](https://raw.github.com/wiki/openinternet/co-pilot/images/settings.png)
+![Image of trainer setup](https://raw.github.com/wiki/openinternet/co-pilot/images/v1_config_initial.png)
 
 * [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/config.py#L13-L28)
 
