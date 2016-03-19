@@ -18,10 +18,10 @@ Once Co-Pilot has been set-up, this is the login interface the trainer will see 
 
 ### New Profile
 
-This is where the trainer will be able to create a rule or set of rule sets, while testing them out. Once the trainer is satisfied with the rule combinations they have created they are then able to save locally or to a USB.
+This is where the trainer will be able to create a rule or set of rule sets, while testing them out. Once the trainer is satisfied with the rule combinations they have created they are then able to save locally on CoPilot or download to their device.
 
-![New Profile](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_edit.png)
-![New Profile](https://raw.github.com/wiki/openinternet/co-pilot/images/profile_edit_popup.png)
+![New Profile](https://raw.github.com/wiki/openinternet/co-pilot/images/v1_profile_new.png)
+![New Profile](https://raw.github.com/wiki/openinternet/co-pilot/images/v1_profile_filled_out.png)
 
 * [Code for the flask "view"](https://github.com/OpenInternet/co-pilot/blob/73551521eefcdad68d072ca37f45441016c36bca/copilot/views/profile.py#L16-L41)
 
