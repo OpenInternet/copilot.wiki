@@ -4,7 +4,7 @@
 
 This page enables the trainer to setup a unique access point name and password for their training. By connecting to this access point, the trainees are then able to access the censorship environment. 
 
-![Image of trainer setup](https://raw.github.com/wiki/openinternet/copilot/images/v1_config_initial.png)
+![Image of trainer setup](https://raw.github.com/wiki/openinternet/CoPilot/images/v1_config_initial.png)
 
 #### Login
 
